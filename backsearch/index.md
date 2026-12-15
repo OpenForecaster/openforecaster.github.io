@@ -78,6 +78,8 @@ At FutureSim’s daily cadence, we found no leakage that affected any question, 
 
 Aggregate results on model based benchmarks can hide differences, as models can often compensate for weaknesses of the tools they are provided. We now analyze the results returned by search providers across different axes like coverage, recency and relevance.
 
+{% include backsearch-chart.html chart="quality" %}
+
 ### Coverage
 
 <div class="backsearch-table" role="region" aria-label="Share of results by source and provider" tabindex="0" markdown="1">
@@ -101,10 +103,6 @@ We find Perplexity has the most international mix of sites. Most of Perplexity's
 
 We find that Perplexity particularly has a propensity to include duplicate results, i.e. separate results with the same facts. Epochal has the highest uniqueness among the returned 5 results.
 
-<div class="backsearch-pair backsearch-pair--coverage" markdown="1">
-
-{% include backsearch-chart.html chart="duplicates" %}
-
 <div class="backsearch-table" role="region" aria-label="Search volume by provider" tabindex="0" markdown="1">
 
 | Metric | Epochal | Exa | Perplexity |
@@ -115,19 +113,13 @@ We find that Perplexity particularly has a propensity to include duplicate resul
 
 </div>
 
-</div>
-
 Overall, Epochal provides the most distinct search hits per query, and the most words as well. We hypothesise this leads to its improved accuracy and models having to make fewer API calls.
 
 ### Recency
 
-{% include backsearch-chart.html chart="recency" %}
-
 As a proxy for which back-search provider surfaces more up to date news given the <code>to_date</code> constraint, we check how often results from the <code>to_date</code> are included. We find Epochal surfaces the same date’s results more often than Perplexity, with Exa lagging behind significantly.
 
 ### Relevance
-
-{% include backsearch-chart.html chart="relevance" %}
 
 We use GPT-6 Luna to judge the relevance of each search result returned by the providers for the given question. For each provider, we limit to search queries where it returns ≥ 5 results, take the top 5 results for each query, and then compute the % of results GPT-6 Luna marks as relevant. Note that the set of ≥ 5 result queries is different for each provider, and smaller for Exa and Perplexity, which might lead to selection effects. We find that Perplexity and Exa outperform Epochal on this metric.
 
