@@ -10,16 +10,48 @@ permalink: /backsearch/
 <section class="blog-hero">
   <div class="container">
     <h1 class="title">FutureSim as a search benchmark</h1>
+    <p class="authors"><time datetime="2026-12-15">December 15, 2026</time></p>
   </div>
 </section>
 
 <article class="blog-content backsearch-article" markdown="1">
 <div class="container" markdown="1">
 
-We believe back-dated search with time cutoffs will be fundamental infrastructure for LLM training and forecasting. We are excited to see many companies release back-search tools over the last month. Today we are releasing results comparing the back-search tools from [Epochal](https://epochal.com/time-portal), [Exa](https://exa.ai/blog/exa-snapshot), and [Perplexity](https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine) on FutureSim.
+We believe back-dated search with time cutoffs will be fundamental infrastructure for LLM training and forecasting. We are excited to see many companies release back-search tools over the last month. Today we are releasing results comparing the back-search tools from [Epochal](https://epochal.com/time-portal), [Exa](https://exa.ai/blog/exa-snapshot), and [Perplexity](https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine) on [FutureSim]({{ '/futuresim/' | relative_url }}).
+
+<div class="backsearch-scores" data-backsearch-switch>
+<div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
+<button type="button" data-backsearch-show="brier" aria-pressed="true">Brier skill</button>
+<button type="button" data-backsearch-show="accuracy" aria-pressed="false">Accuracy</button>
+</div>
+<div data-backsearch-panel="accuracy" hidden>
+{% include backsearch-chart.html chart="accuracy" %}
+</div>
+<div data-backsearch-panel="brier">
+{% include backsearch-chart.html chart="brier" %}
+</div>
+</div>
+
+## Background
+
+<i>Backtests</i>, which evaluate models on events that have already occurred but are beyond their “knowledge cutoff”, are fundamental to the science and development of forecasting systems. They allow evaluations without having to wait months for live forecasts to resolve. A crucial challenge is that no part of the system should <i>leak</i> information beyond a time cutoff <i>T</i>, which can depend on the question and forecast horizon being tested. In the past, we could not use any standard search API’s, like Google, Exa, etc. because of leakage<i>. </i>
+
+Leakage can compromise evaluations by making forecasting easier than it should be, sometimes turning it into a mere search task. For the OpenForecaster project, we had to use our own local back-search setup, which we built on top of reliably time-stamped offline snapshots from CommonCrawl News, and LanceDB hybrid retrieval. Maintaining this over the last two years was a major painpoint for us and those building on top of our work as local search systems can be hard to setup, require a large amount of storage, and can break guarantees on reproducibility.
+
+<img class="backsearch-diagram" src="{{ '/assets/images/backsearch/futuresim-environment.png' | relative_url }}" alt="Diagram of how FutureSim replays news and collects forecasts over time." width="2104" height="1784" loading="lazy" decoding="async">
+
+Back-tests were particularly challenging for [FutureSim](https://openforecaster.github.io/futuresim/), a benchmark we released in May 2026. FutureSim evaluates how good frontier agents are at updating their world model as new information arrives in the real-world over many months. In FutureSim, we simulate how models would have gotten access to new information every day as it happened in the real world, and allow them to decide which predictions to update. This makes FutureSim a strong, realistic test for LLM continual learning over time, which requires open-ended agentic reasoning to seek information and make bayesian updates. In some of our runs, a single agent makes as many as 15,000 tool calls, launching 100s of subagents and spending over 5M tokens.
+
+## FutureSim as a Search Benchmark
+
+Until recently, we’ve used FutureSim as a benchmark for frontier models in their native harnesses with our own back-search setup. With the recent releases of multiple API’s that offer back-dated search as a service, we are excited to use FutureSim as a way to compare different back-dated search offerings. With FutureSim, we can evaluate both the coverage of the back-search tools proxied by how well agents perform on the overall forecasting task and also if they are prone to leakage.
+
+We use our latest 2026 Q3 evaluation, which tests agents on predicting important events that happened between July to September 2026. We use the best performing models from our last release: Gemini 4 Neon, Carbon and Opus 5.5, at xhigh/high/max reasoning effort respectively, in their native harness. We replace their web search tool, disable internet access in the sandbox, and only provide access to the back-search tools from different providers in each run.
+
+The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and brier score. For the same model, Epochal outperforms Exa and Perplexity by 3-5 accuracy points. Gemini models performed strictly better with Epochal, while Opus 5.5 performed similarly with Perplexity and Epochal.
 
 <section class="futuresim-q2-results backsearch-trajectories" data-futuresim-q2-results data-futuresim-provider-comparison aria-labelledby="backsearch-trajectories-heading">
-  <h2 id="backsearch-trajectories-heading">Forecast scores over time</h2>
+  <h3 id="backsearch-trajectories-heading">Forecast scores over time</h3>
   <div class="futuresim-q2-heading">
     <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecasting model">
       <button type="button" data-futuresim-period="carbon" aria-pressed="true"
@@ -30,42 +62,16 @@ We believe back-dated search with time cutoffs will be fundamental infrastructur
               data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}">Opus 5.5</button>
     </div>
     <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
-      <button type="button" data-futuresim-metric="top1" aria-pressed="true">Accuracy</button>
-      <button type="button" data-futuresim-metric="brier" aria-pressed="false">Brier skill</button>
+      <button type="button" data-futuresim-metric="brier" aria-pressed="true">Brier skill</button>
+      <button type="button" data-futuresim-metric="top1" aria-pressed="false">Accuracy</button>
     </div>
   </div>
-  <div class="futuresim-chart" data-futuresim-chart></div>
+  <div class="futuresim-chart" data-futuresim-chart data-logos="{{ '/assets/logos/' | relative_url }}"></div>
 </section>
-
-## Background
-
-<i>Backtests</i>, which evaluate models on events that have already occurred but are beyond their “knowledge cutoff”, are fundamental to the science and development of forecasting systems. They allow evaluations without having to wait months for live forecasts to resolve. A crucial challenge is that no part of the system should <i>leak</i> information beyond a time cutoff <i>T</i>, which can depend on the question and forecast horizon being tested. In the past, we could not use any standard search API’s, like Google, Exa, etc. because of leakage<i>. </i>
-
-Leakage can compromise evaluations by making forecasting easier than it should be, sometimes turning it into a mere search task. For the OpenForecaster project, we had to use our own local back-search setup, which we built on top of reliably time-stamped offline snapshots from CommonCrawl News, and LanceDB hybrid retrieval. Maintaining this over the last two years was a major painpoint for us and those building on top of our work as local search systems can be hard to setup, require a large amount of storage, and can break guarantees on reproducibility.
-
-Back-tests were particularly challenging for [FutureSim](https://openforecaster.github.io/futuresim/), a benchmark we released in May 2026. FutureSim evaluates how good frontier agents are at updating their world model as new information arrives in the real-world over many months. In FutureSim, we simulate how models would have gotten access to new information every day as it happened in the real world, and all allow them to decide which predictions to update. This makes FutureSim a strong, realistic test for LLM continual learning over time, which requires open-ended agentic reasoning to seek information and make bayesian updates. In some of our runs, a single agent makes as many as 15,000 tool calls, launching 100s of subagents and spending over 5M tokens. <br />
-
-<img class="backsearch-diagram" src="{{ '/assets/images/backsearch/futuresim-environment.png' | relative_url }}" alt="Diagram of how FutureSim replays news and collects forecasts over time." width="2104" height="1784" loading="lazy" decoding="async">
-
-## FutureSim as a Search Benchmark
-
-Until recently, we’ve used FutureSim as a benchmark for frontier models in their native harnesses with our own back-search setup. With the recent releases of multiple API’s that offer back-dated search as a service, we are excited to use FutureSim as a way to compare different back-dated search offerings. With FutureSim, we can evaluate both the coverage of the back-search tools proxied by how well agents perform on the overall forecasting task and also if they are prone to leakage.
-
-We use our latest 2026 Q3 evaluation, which tests agents on predicting important events that happened between July to September 2026. We use the best performing models from our last release: Gemini 4 Neon, Carbon and Opus 5.5, at xhigh/high/max reasoning effort respectively, in their native harness. We replace their web search tool, disable internet access in the sandbox, and only provide access to the back-search tools from different providers in each run.
-
-The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and brier score. For the same model, Epochal outperforms Exa and Perplexity by 3-5 accuracy points. Gemini models performed strictly better with Epochal, while Opus 5.5 performed similarly with Perplexity and Epochal.
-
-<div class="backsearch-pair backsearch-pair--scores" markdown="1">
-
-{% include backsearch-chart.html chart="brier" %}
-
-{% include backsearch-chart.html chart="accuracy" %}
-
-</div>
 
 Qualitatively, we find Epochal gave the agents the most useful evidence per search. Specifically, Exa and Perplexity rank first and filter afterwards, often coming back empty. We noticed that only Epochal searches inside the date window requested by agents (<code>from_date</code> to <code>to_date</code>). With Exa's Snapshot mode on, its start-date filter is ignored and Perplexity does not apply its from\_date filter in Time Machine mode. As a result, Exa was worse when agents asked about recent news.
 
-At FutureSim’s daily cadence, we did not find any evidence of leakage across providers. We perform leakage checks with Opus 5.5 and GPT 6.3 Astra given their native search tools. We specifically prompt them to find the earliest actual date each search result became available, and flag when the date they find is after the result that was returned by any of the providers during the FutureSim run. This methodology is sufficient to flag leakage in clearly leaky tools like Google Search, but might not be enough for narrower cases in the new back-dated search providers. For example, Epochal provides guarantees at a minute level, but FutureSim does not test that level of granularity. We are also looking into stronger ways to audit leakage for future versions.
+At FutureSim’s daily cadence, we found no leakage that affected any question, across all providers. We perform leakage checks with Opus 5.5 and GPT 6.3 Astra given their native search tools. We specifically prompt them to find the earliest actual date each search result became available, and flag when the date they find is after the result that was returned by any of the providers during the FutureSim run. This methodology is sufficient to flag leakage in clearly leaky tools like Google Search, but might not be enough for narrower cases in the new back-dated search providers. For example, Epochal provides guarantees at a minute level, but FutureSim does not test that level of granularity. We are also looking into stronger ways to audit leakage for future versions.
 
 ## More Comparative Analysis
 
@@ -80,7 +86,7 @@ Aggregate results on model based benchmarks can hide differences, as models can 
 | Wikipedia | 2.6% | 3.2% | 0.1% |
 | Yahoo (all sections) | 4.9% | 0.4% | 4.0% |
 | Government (.gov) sites | 1.8% | 1.6% | 2.6% |
-| Live-score sites² | 0.2% | 0.6% | 1.0% |
+| Live-score sites | 0.2% | 0.6% | 1.0% |
 | YouTube | 0.6% | &lt;0.1% | 0.0% |
 | Facebook or Instagram | 0.5% | 0.0% | 0.0% |
 | Reddit | 0.2% | 0.0% | 0.1% |
@@ -88,7 +94,7 @@ Aggregate results on model based benchmarks can hide differences, as models can 
 
 </div>
 
-We find Epochal is the only provider that also returns results from social media and YouTube as well. With the same model, an Epochal run gave its agent 1.4 to 5.9 times as much snippet text as an Exa or Perplexity run.
+We find Epochal is the only provider that regularly returns results from social media and YouTube. With the same model, an Epochal run gave its agent 1.4 to 5.9 times as much snippet text as an Exa or Perplexity run.
 
 We find Perplexity has the most international mix of sites. Most of Perplexity's extra breadth comes from regional news sites, and it has the highest non-English coverage. Alongside major news outlets, Exa's most-used sites include Wikipedia and specialist sports sites. Interestingly, Perplexity almost never returns Wikipedia.
 

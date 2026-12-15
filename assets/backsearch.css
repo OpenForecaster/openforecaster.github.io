@@ -8,6 +8,18 @@
   box-shadow: none;
 }
 
+/* Wide enough for two columns: the text wraps around the diagram. */
+@media (min-width: 700px) {
+  .blog-content .backsearch-diagram {
+    float: right;
+    width: 46%;
+    margin: .4rem 0 1rem 1.6rem;
+  }
+
+  .blog-content p:has(> .backsearch-diagram) { margin: 0; }
+  .blog-content p:has(> .backsearch-diagram) ~ h2 { clear: right; }
+}
+
 .backsearch-chart {
   --plot-height: clamp(9rem, 26vw, 14rem);
   max-width: 660px;
@@ -56,6 +68,33 @@
 .backsearch-provider[aria-pressed='true'] {
   border-color: var(--border);
   background: var(--bg-elev);
+}
+
+.blog-content .backsearch-logo {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+}
+
+.backsearch-scores {
+  max-width: 760px;
+  margin: 1.65rem auto;
+}
+
+.backsearch-scores > .futuresim-leaderboard-tabs {
+  width: fit-content;
+  margin: 0 0 .6rem auto;
+}
+
+.backsearch-scores .backsearch-chart {
+  --plot-height: clamp(11rem, 32vw, 18rem);
+  max-width: none;
+  margin: 0;
 }
 
 .backsearch-chart-body {
@@ -275,7 +314,7 @@
   margin: 1.65rem auto;
 }
 
-.blog-content .backsearch-trajectories h2 {
+.blog-content .backsearch-trajectories h3 {
   margin: 0 0 .65rem;
   font-size: clamp(18px, 2.2vw, 20px);
   letter-spacing: 0;
@@ -322,15 +361,5 @@
     align-items: center;
   }
   .backsearch-pair > .backsearch-chart { --plot-height: clamp(9rem, 17vw, 12rem); }
-  .backsearch-pair--scores > .backsearch-chart { padding-inline: .55rem; }
-  .backsearch-pair--scores .backsearch-chart-body {
-    grid-template-columns: 1.75rem minmax(0, 1fr);
-    gap: .2rem;
-  }
-  .backsearch-pair--scores .backsearch-groups { gap: .3rem; padding-inline: .16rem; }
-  .backsearch-pair--scores .backsearch-bar-label {
-    font-size: clamp(.53rem, .93vw, .77rem);
-    letter-spacing: -.025em;
-  }
   .blog-content .backsearch-pair--coverage :is(th, td) { padding: .6rem .5rem; }
 }

@@ -21,7 +21,7 @@
   const periodButtons = Array.from(root.querySelectorAll('[data-futuresim-period]'));
 
   const SVG_NS = 'http://www.w3.org/2000/svg';
-  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', thinkingmachines: 'thinkingmachines.png' };
+  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', thinkingmachines: 'thinkingmachines.png', epochal: 'epochal.png', exa: 'exa.png', perplexity: 'perplexity.png' };
   /* Thinking Machines has a wordmark, not a symbol: it is drawn larger, as wide as its badge allows. */
   const LOGO_SCALE = { thinkingmachines: 1.3 };
   const minus = (text) => text.replace('-', '−');
@@ -134,7 +134,11 @@
     periodButtons.find((button) => button.getAttribute('aria-pressed') === 'true') || periodButtons[periodButtons.length - 1];
   if (!pressed) return;
   /* What the reader has chosen; it carries over when the period changes. */
-  const selection = { period: pressed.dataset.futuresimPeriod, metric: 'top1' };
+  const pressedMetric = metricButtons.find((button) => button.getAttribute('aria-pressed') === 'true');
+  const selection = {
+    period: pressed.dataset.futuresimPeriod,
+    metric: pressedMetric && pressedMetric.dataset.futuresimMetric in METRICS ? pressedMetric.dataset.futuresimMetric : 'top1',
+  };
   /* The chart or static figure currently in the host: { setMetric, destroy }. */
   let view = null;
 
@@ -205,6 +209,11 @@
       const key = html('span', 'fsim-key', null, button);
       key.style.setProperty('--series', model.color);
       html('span', '', model.name, button);
+      if (providerComparison && LOGOS[model.id]) {
+        const logo = html('img', 'backsearch-logo', null, button);
+        logo.src = logoBase + LOGOS[model.id];
+        logo.alt = '';
+      }
       button.addEventListener('click', () => toggleModel(model.id));
       button.addEventListener('pointerenter', () => setEmphasis(model.id));
       button.addEventListener('pointerleave', () => setEmphasis(null));
