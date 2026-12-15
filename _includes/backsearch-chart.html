@@ -1,7 +1,7 @@
 {% assign data = site.data.backsearch_charts %}
 {% assign chart = data.charts[include.chart] %}
 {% assign scale = chart.max | minus: chart.min | times: 1.0 %}
-<figure class="backsearch-chart{% if chart.groups.size > 1 %} backsearch-chart--grouped{% endif %}" data-backsearch-chart aria-labelledby="backsearch-{{ include.chart }}">
+<figure class="backsearch-chart{% if chart.groups.size > 1 %} backsearch-chart--grouped{% endif %}{% if chart.min > 0 %} backsearch-chart--cut{% endif %}" data-backsearch-chart aria-labelledby="backsearch-{{ include.chart }}">
   <div class="backsearch-legend" role="group" aria-label="Highlight a provider">
     {% for provider in data.providers %}
     <button type="button" class="backsearch-provider backsearch-{{ provider[0] }}" data-backsearch-highlight="{{ provider[0] }}" aria-pressed="false">{{ provider[1] | escape }}<img class="backsearch-logo" src="{{ '/assets/logos/' | append: provider[0] | append: '.png' | relative_url }}" alt="" width="18" height="18"></button>
@@ -15,6 +15,7 @@
       {% endfor %}
     </div>
     <div class="backsearch-plot">
+      {% if chart.min > 0 %}<svg class="backsearch-break" viewBox="0 0 10 22" width="10" height="22" aria-hidden="true"><path d="M5 0V5L9 8.5L1 13.5L5 17V22" /></svg>{% endif %}
       <div class="backsearch-grid" aria-hidden="true">
         {% for tick in chart.ticks %}
         {% assign position = tick.value | minus: chart.min | times: 100 | divided_by: scale %}
@@ -47,7 +48,7 @@
             {% endfor %}
           </div>
           {% endfor %}
-          {% if group.label %}<span class="backsearch-model" aria-hidden="true">{{ group.label | escape }}</span>{% endif %}
+          {% if group.label %}<span class="backsearch-model" aria-hidden="true">{% if group.logo %}<img class="backsearch-logo" src="{{ '/assets/logos/' | append: group.logo | relative_url }}" alt="" width="18" height="18">{% endif %}{{ group.label | escape }}</span>{% endif %}
         </div>
         {% endfor %}
       </div>

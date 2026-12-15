@@ -2,8 +2,9 @@
 layout: default
 title: "FutureSim as a search benchmark"
 description: "Comparing back-dated search providers on FutureSim."
-nav: landing
+nav: futuresim-backsearch
 stylesheet: /assets/backsearch.css
+image: /assets/images/backsearch/social-preview.png
 permalink: /backsearch/
 ---
 
@@ -55,11 +56,11 @@ The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and br
   <div class="futuresim-q2-heading">
     <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecasting model">
       <button type="button" data-futuresim-period="carbon" aria-pressed="true"
-              data-src="{{ '/backsearch/data/gemini-4-carbon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Carbon</button>
+              data-src="{{ '/backsearch/data/gemini-4-carbon.json' | relative_url }}?v={{ site.time | date: '%s' }}"><img class="backsearch-logo" src="{{ '/assets/logos/gemini.svg' | relative_url }}" alt="" width="18" height="18">Gemini 4 Carbon</button>
       <button type="button" data-futuresim-period="neon" aria-pressed="false"
-              data-src="{{ '/backsearch/data/gemini-4-neon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Neon</button>
+              data-src="{{ '/backsearch/data/gemini-4-neon.json' | relative_url }}?v={{ site.time | date: '%s' }}"><img class="backsearch-logo" src="{{ '/assets/logos/gemini.svg' | relative_url }}" alt="" width="18" height="18">Gemini 4 Neon</button>
       <button type="button" data-futuresim-period="opus" aria-pressed="false"
-              data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}">Opus 5.5</button>
+              data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}"><img class="backsearch-logo" src="{{ '/assets/logos/anthropic.svg' | relative_url }}" alt="" width="18" height="18">Opus 5.5</button>
     </div>
     <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
       <button type="button" data-futuresim-metric="brier" aria-pressed="true">Brier skill</button>

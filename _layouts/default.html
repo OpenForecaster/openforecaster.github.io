@@ -17,13 +17,13 @@
   <meta property="og:title" content="{{ page.title | default: site.title }}" />
   <meta property="og:description" content="{{ page.description | default: site.description }}" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="{{ '/assets/images/social_preview.png' | absolute_url }}" />
+  <meta property="og:image" content="{{ page.image | default: '/assets/images/social_preview.png' | absolute_url }}" />
 
   <!-- Twitter Card data -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{ page.title | default: site.title }}" />
   <meta name="twitter:description" content="{{ page.description | default: site.description }}" />
-  <meta name="twitter:image" content="{{ '/assets/images/social_preview.png' | absolute_url }}" />
+  <meta name="twitter:image" content="{{ page.image | default: '/assets/images/social_preview.png' | absolute_url }}" />
 
   <!-- MathJax for LaTeX equations -->
   <script>
@@ -55,12 +55,14 @@
       <a href="#design">Design</a>
       <a href="#experiments">Research</a>
       <a href="{{ '/futuresim/traces/' | relative_url }}">Traces</a>
-      {% elsif page.nav == "futuresim-traces" %}
+      <a href="{{ '/backsearch/' | relative_url }}">Search Benchmark</a>
+      {% elsif page.nav == "futuresim-traces" or page.nav == "futuresim-backsearch" %}
       <a href="{{ '/futuresim/#leaderboard' | relative_url }}">Leaderboard</a>
       <a href="{{ '/futuresim/#questions' | relative_url }}">Questions</a>
       <a href="{{ '/futuresim/#design' | relative_url }}">Design</a>
       <a href="{{ '/futuresim/#experiments' | relative_url }}">Research</a>
-      <a href="{{ '/futuresim/traces/' | relative_url }}" aria-current="page">Traces</a>
+      <a href="{{ '/futuresim/traces/' | relative_url }}"{% if page.nav == "futuresim-traces" %} aria-current="page"{% endif %}>Traces</a>
+      <a href="{{ '/backsearch/' | relative_url }}"{% if page.nav == "futuresim-backsearch" %} aria-current="page"{% endif %}>Search Benchmark</a>
       {% else %}
       <a href="#results">Results</a>
       <a href="#motivation">Motivation</a>

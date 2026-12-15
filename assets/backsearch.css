@@ -1,3 +1,9 @@
+.nav a[aria-current="page"] {
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--text);
+  font-weight: 600;
+}
+
 .blog-content .backsearch-diagram {
   display: block;
   width: auto;
@@ -81,6 +87,11 @@
   object-fit: contain;
 }
 
+.blog-content :is(.backsearch-model, [data-futuresim-period]) > .backsearch-logo {
+  margin-right: .35em;
+  vertical-align: -.22em;
+}
+
 .backsearch-scores {
   max-width: 760px;
   margin: 1.65rem auto;
@@ -140,6 +151,25 @@
 .backsearch-group {
   position: relative;
   min-width: 0;
+}
+
+/* Axis that does not start at zero: a line with a break above the baseline. */
+.backsearch-chart--cut .backsearch-plot::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: calc(var(--plot-height) - 22px);
+  border-left: 1px solid var(--muted2);
+}
+
+.backsearch-break {
+  position: absolute;
+  top: calc(var(--plot-height) - 22px);
+  left: .5px;
+  transform: translateX(-50%);
+  fill: none;
+  stroke: var(--muted2);
 }
 
 .backsearch-groups {
@@ -231,7 +261,7 @@
   inset: calc(100% + .4rem) 0 auto;
   min-width: 0;
   text-align: center;
-  font: .71rem/1.25 system-ui, sans-serif;
+  font: clamp(.62rem, 2.2vw, .875rem)/1.25 system-ui, sans-serif;
 }
 
 .backsearch-chart figcaption {
@@ -240,12 +270,11 @@
   font-size: .88rem;
 }
 
-.backsearch-chart--grouped figcaption { margin-top: 2.15rem; }
+.backsearch-chart--grouped figcaption { margin-top: 2.4rem; }
 
 @media (max-width: 560px) {
   .backsearch-chart-body { grid-template-columns: 1.85rem minmax(0, 1fr); gap: .24rem; }
   .backsearch-axis span { font-size: .6rem; }
-  .backsearch-model { font-size: .62rem; }
   .backsearch-chart figcaption { font-size: .8rem; }
 }
 
@@ -253,6 +282,11 @@
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 560px) {
+  .blog-content .backsearch-table table { font-size: 14px; }
+  .blog-content .backsearch-table :is(th, td) { padding: .6rem .4rem; }
 }
 
 .backsearch-table:focus-visible {
@@ -274,7 +308,7 @@
     position: static;
     grid-row: 1;
     text-align: left;
-    font-size: .73rem;
+    font-size: .82rem;
   }
   .backsearch-chart--grouped .backsearch-bar { min-height: 1.15rem; }
   .backsearch-chart--grouped .backsearch-bar-fill {
@@ -282,6 +316,12 @@
     width: var(--bar-height);
     height: auto;
     border-radius: 0 3px 3px 0;
+  }
+  /* Sideways bars have no axis, so each bar carries the break. */
+  .backsearch-chart--cut .backsearch-plot::before,
+  .backsearch-break { display: none; }
+  .backsearch-chart--cut .backsearch-bar-fill {
+    background: linear-gradient(110deg, transparent 12px, #fff 12px 15px, transparent 15px) var(--provider);
   }
   .backsearch-chart--grouped .backsearch-bar-label {
     inset: 0 auto 0 calc(var(--label-y) + .28rem);
@@ -339,6 +379,14 @@
 @media (max-width: 480px) {
   .backsearch-trajectories .futuresim-leaderboard-tabs { width: 100%; }
   .backsearch-trajectories .futuresim-leaderboard-tabs button { padding-inline: .35rem; }
+  .backsearch-trajectories [data-futuresim-period] {
+    display: grid;
+    justify-items: center;
+    gap: .2rem;
+    padding-block: .4rem;
+    font-size: 12px;
+  }
+  .blog-content [data-futuresim-period] > .backsearch-logo { margin-right: 0; }
   .backsearch-trajectories .fsim-legend { gap: .25rem; }
   .backsearch-trajectories .fsim-legend button { font-size: .73rem; padding-inline: .4rem; }
 }
