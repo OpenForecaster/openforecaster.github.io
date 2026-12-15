@@ -30,17 +30,22 @@
           {% assign height = bar.value | minus: chart.min | times: 100 | divided_by: scale %}
           {% assign label_y = latest | minus: chart.min | times: 100 | divided_by: scale %}
           {% capture name %}{{ data.providers[bar.provider] }}{% if group.label %}, {{ group.label }}{% endif %}: {{ bar.label }}{% endcapture %}
-          {% capture detail %}{{ name }}{% if bar.sample %} ({{ bar.sample }}){% endif %}{% if bar.runs %}. Individual runs: {{ bar.runs | map: 'label' | join: ', ' }}{% endif %}{% endcapture %}
-          <button type="button" class="backsearch-bar backsearch-{{ bar.provider }}" data-backsearch-bar="{{ bar.provider }}" data-detail="{{ detail | strip | escape }}" aria-label="{{ detail | strip | escape }}" style="--bar-height: {{ height }}%; --label-y: {{ label_y }}%">
+          {% if bar.runs %}
+          {% assign n = bar.runs.size %}
+          {% else %}
+          {% assign n = bar.sample | split: ' of ' | last | split: ' ' | first %}
+          {% endif %}
+          <div role="img" tabindex="0" class="backsearch-bar backsearch-{{ bar.provider }}" data-backsearch-bar="{{ bar.provider }}" aria-label="{{ name | strip | escape }} (n = {{ n }})" style="--bar-height: {{ height }}%; --label-y: {{ label_y }}%">
             <span class="backsearch-bar-fill" aria-hidden="true"></span>
             <span class="backsearch-bar-label" aria-hidden="true">{{ bar.label }}</span>
+            <span class="backsearch-n" aria-hidden="true">n = {{ n }}</span>
             {% for run in bar.runs %}
             {% assign dot_y = run.value | minus: chart.min | times: 100 | divided_by: scale %}
             {% assign dot_slots = forloop.length | plus: 1 %}
             {% assign dot_x = forloop.index | times: 100 | divided_by: dot_slots %}
             <span class="backsearch-seed" aria-hidden="true" style="--dot-x: {{ dot_x }}%; --dot-y: {{ dot_y }}%"></span>
             {% endfor %}
-          </button>
+          </div>
           {% endfor %}
           {% if group.label %}<span class="backsearch-model" aria-hidden="true">{{ group.label | escape }}</span>{% endif %}
         </div>
@@ -48,6 +53,5 @@
       </div>
     </div>
   </div>
-  <figcaption id="backsearch-{{ include.chart }}">{{ chart.title | escape }}{% if chart.min > 0 %}<small>Dots show individual runs. The axis starts at {{ chart.min }}{% if include.chart == 'accuracy' %}%{% endif %}.</small>{% endif %}</figcaption>
-  <output class="backsearch-readout" data-backsearch-readout></output>
+  <figcaption id="backsearch-{{ include.chart }}">{{ chart.title | escape }}</figcaption>
 </figure>

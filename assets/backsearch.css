@@ -125,7 +125,6 @@
   background: transparent;
   color: var(--text);
   font: inherit;
-  cursor: pointer;
 }
 
 .backsearch-bar-fill {
@@ -134,11 +133,6 @@
   height: var(--bar-height);
   border-radius: 3px 3px 0 0;
   background: var(--provider);
-}
-
-.backsearch-bar:hover .backsearch-bar-fill,
-.backsearch-bar:focus-visible .backsearch-bar-fill {
-  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .35);
 }
 
 .backsearch-bar-label {
@@ -166,6 +160,26 @@
 .backsearch-bar[data-muted] .backsearch-seed { opacity: .25; }
 .backsearch-bar[data-muted] .backsearch-bar-label { color: var(--muted); }
 
+.backsearch-n {
+  position: absolute;
+  z-index: 1;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: .23rem .4rem;
+  border: 1px solid var(--border);
+  border-radius: .25rem;
+  background: #fff;
+  color: var(--text);
+  font: .7rem/1.1 system-ui, sans-serif;
+  white-space: nowrap;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.backsearch-bar:is(:hover, :focus) { z-index: 1; }
+.backsearch-bar:is(:hover, :focus) .backsearch-n { visibility: visible; }
+
 .backsearch-provider:focus-visible,
 .backsearch-bar:focus-visible {
   outline: 2px solid #1675c8;
@@ -187,19 +201,6 @@
 }
 
 .backsearch-chart--grouped figcaption { margin-top: 2.15rem; }
-
-.backsearch-chart figcaption small,
-.backsearch-readout {
-  display: block;
-  color: var(--muted);
-  font: .7rem/1.35 system-ui, sans-serif;
-}
-
-.backsearch-readout {
-  min-height: 2.7em;
-  margin: .35rem 0 0;
-  text-align: center;
-}
 
 @media (max-width: 560px) {
   .backsearch-chart-body { grid-template-columns: 1.85rem minmax(0, 1fr); gap: .24rem; }
@@ -252,6 +253,12 @@
     left: var(--dot-y);
     bottom: var(--dot-x);
     width: 6px;
+  }
+  .backsearch-chart--grouped .backsearch-n {
+    bottom: auto;
+    left: 35%;
+    top: 50%;
+    transform: translate(-50%, -50%);
   }
   .backsearch-chart--grouped figcaption { margin-top: .75rem; }
 }
