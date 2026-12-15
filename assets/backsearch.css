@@ -1,0 +1,257 @@
+.blog-content .backsearch-diagram {
+  display: block;
+  width: auto;
+  max-width: min(100%, 600px);
+  max-height: 480px;
+  margin: 1.4rem auto;
+  border: 0;
+  box-shadow: none;
+}
+
+.backsearch-chart {
+  --plot-height: clamp(9rem, 26vw, 14rem);
+  max-width: 660px;
+  margin: 1.6rem auto;
+  padding: clamp(.55rem, 2.4vw, 1rem) clamp(.55rem, 2.4vw, 1.15rem) .5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+.backsearch-epochal { --provider: #218c74; }
+.backsearch-exa { --provider: #3742fa; }
+.backsearch-perplexity { --provider: #1e272e; }
+
+.backsearch-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .2rem .55rem;
+  margin-bottom: .95rem;
+}
+
+.backsearch-provider {
+  display: inline-flex;
+  align-items: center;
+  gap: .36rem;
+  padding: .25rem .4rem;
+  border: 1px solid transparent;
+  border-radius: .3rem;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: clamp(.72rem, 2.55vw, .89rem);
+  cursor: pointer;
+}
+
+.backsearch-provider::before {
+  content: '';
+  width: .72em;
+  height: .72em;
+  border-radius: 2px;
+  background: var(--provider);
+}
+
+.backsearch-provider:hover,
+.backsearch-provider[aria-pressed='true'] {
+  border-color: var(--border);
+  background: var(--bg-elev);
+}
+
+.backsearch-chart-body {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: .35rem;
+}
+
+.backsearch-axis,
+.backsearch-grid,
+.backsearch-groups {
+  position: relative;
+  height: var(--plot-height);
+}
+
+.backsearch-axis span,
+.backsearch-grid span {
+  position: absolute;
+  bottom: var(--position);
+}
+
+.backsearch-axis span {
+  right: 0;
+  transform: translateY(50%);
+  color: var(--muted);
+  font: .67rem/1.1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.backsearch-grid {
+  position: absolute;
+  inset: 0 0 auto;
+  border-bottom: 1px solid var(--border);
+  pointer-events: none;
+}
+
+.backsearch-grid span {
+  inset-inline: 0;
+  border-top: 1px solid var(--border);
+}
+
+.backsearch-plot,
+.backsearch-group {
+  position: relative;
+  min-width: 0;
+}
+
+.backsearch-groups {
+  display: grid;
+  grid-template-columns: repeat(var(--groups), minmax(0, 1fr));
+  gap: clamp(.25rem, 2vw, 1rem);
+  padding-inline: clamp(.2rem, 1.5vw, .75rem);
+}
+
+.backsearch-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.08rem, .45vw, .3rem);
+}
+
+.backsearch-bar {
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.backsearch-bar-fill {
+  position: absolute;
+  inset: auto 4% 0;
+  height: var(--bar-height);
+  border-radius: 3px 3px 0 0;
+  background: var(--provider);
+}
+
+.backsearch-bar:hover .backsearch-bar-fill,
+.backsearch-bar:focus-visible .backsearch-bar-fill {
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .35);
+}
+
+.backsearch-bar-label {
+  position: absolute;
+  inset: auto 0 calc(var(--label-y) + .27rem);
+  color: var(--text);
+  font: 600 clamp(.56rem, 2.1vw, .87rem)/1.1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.backsearch-seed {
+  position: absolute;
+  left: var(--dot-x);
+  bottom: var(--dot-y);
+  width: clamp(4px, 1.05vw, 8px);
+  aspect-ratio: 1;
+  transform: translate(-50%, 50%);
+  background: #fff;
+  border: 1px solid #252b2f;
+  border-radius: 50%;
+}
+
+.backsearch-bar[data-muted] .backsearch-bar-fill,
+.backsearch-bar[data-muted] .backsearch-seed { opacity: .25; }
+.backsearch-bar[data-muted] .backsearch-bar-label { color: var(--muted); }
+
+.backsearch-provider:focus-visible,
+.backsearch-bar:focus-visible {
+  outline: 2px solid #1675c8;
+  outline-offset: 2px;
+}
+
+.backsearch-model {
+  position: absolute;
+  inset: calc(100% + .4rem) 0 auto;
+  min-width: 0;
+  text-align: center;
+  font: .71rem/1.25 system-ui, sans-serif;
+}
+
+.backsearch-chart figcaption {
+  margin-top: .65rem;
+  text-align: center;
+  font-size: .88rem;
+}
+
+.backsearch-chart--grouped figcaption { margin-top: 2.15rem; }
+
+.backsearch-chart figcaption small,
+.backsearch-readout {
+  display: block;
+  color: var(--muted);
+  font: .7rem/1.35 system-ui, sans-serif;
+}
+
+.backsearch-readout {
+  min-height: 2.7em;
+  margin: .35rem 0 0;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .backsearch-chart-body { grid-template-columns: 1.85rem minmax(0, 1fr); gap: .24rem; }
+  .backsearch-axis span { font-size: .6rem; }
+  .backsearch-model { font-size: .62rem; }
+  .backsearch-chart figcaption { font-size: .8rem; }
+}
+
+.backsearch-table {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.backsearch-table:focus-visible {
+  outline: 2px solid #1675c8;
+  outline-offset: 2px;
+}
+
+@media (max-width: 430px) {
+  .backsearch-chart--grouped .backsearch-chart-body { display: block; }
+  .backsearch-chart--grouped :is(.backsearch-axis, .backsearch-grid) { display: none; }
+  .backsearch-chart--grouped .backsearch-groups {
+    height: auto;
+    grid-template-columns: 1fr;
+    gap: .75rem;
+    padding-inline: .35rem 2.4rem;
+  }
+  .backsearch-chart--grouped .backsearch-group { grid-template-columns: 1fr; gap: .2rem; }
+  .backsearch-chart--grouped .backsearch-model {
+    position: static;
+    grid-row: 1;
+    text-align: left;
+    font-size: .73rem;
+  }
+  .backsearch-chart--grouped .backsearch-bar { min-height: 1.15rem; }
+  .backsearch-chart--grouped .backsearch-bar-fill {
+    inset: .12rem auto .12rem 0;
+    width: var(--bar-height);
+    height: auto;
+    border-radius: 0 3px 3px 0;
+  }
+  .backsearch-chart--grouped .backsearch-bar-label {
+    inset: 0 auto 0 calc(var(--label-y) + .28rem);
+    display: grid;
+    align-content: center;
+    font-size: .71rem;
+  }
+  .backsearch-chart--grouped .backsearch-seed {
+    left: var(--dot-y);
+    bottom: var(--dot-x);
+    width: 6px;
+  }
+  .backsearch-chart--grouped figcaption { margin-top: .75rem; }
+}

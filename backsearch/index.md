@@ -3,6 +3,7 @@ layout: default
 title: "FutureSim as a search benchmark"
 description: "Comparing back-dated search providers on FutureSim."
 nav: landing
+stylesheet: /assets/backsearch.css
 permalink: /backsearch/
 ---
 
@@ -12,12 +13,12 @@ permalink: /backsearch/
   </div>
 </section>
 
-<article class="blog-content" markdown="1">
+<article class="blog-content backsearch-article" markdown="1">
 <div class="container" markdown="1">
 
 We believe back-dated search with time cutoffs will be fundamental infrastructure for LLM training and forecasting. We are excited to see many companies release back-search tools over the last month. Today we are releasing results comparing the back-search tools from [Epochal](https://epochal.com/time-portal), [Exa](https://exa.ai/blog/exa-snapshot), and [Perplexity](https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine) on FutureSim.
 
-![Brier skill scores on FutureSim by search provider and model.]({{ '/assets/images/backsearch/brier-skill.png' | relative_url }})
+{% include backsearch-chart.html chart="brier" %}
 
 ## Background
 
@@ -27,7 +28,7 @@ Leakage can compromise evaluations by making forecasting easier than it should b
 
 Back-tests were particularly challenging for [FutureSim](https://openforecaster.github.io/futuresim/), a benchmark we released in May 2026. FutureSim evaluates how good frontier agents are at updating their world model as new information arrives in the real-world over many months. In FutureSim, we simulate how models would have gotten access to new information every day as it happened in the real world, and all allow them to decide which predictions to update. This makes FutureSim a strong, realistic test for LLM continual learning over time, which requires open-ended agentic reasoning to seek information and make bayesian updates. In some of our runs, a single agent makes as many as 15,000 tool calls, launching 100s of subagents and spending over 5M tokens. <br />
 
-![Diagram of how FutureSim replays news and collects forecasts over time.]({{ '/assets/images/backsearch/futuresim-environment.png' | relative_url }})
+<img class="backsearch-diagram" src="{{ '/assets/images/backsearch/futuresim-environment.png' | relative_url }}" alt="Diagram of how FutureSim replays news and collects forecasts over time." width="2104" height="1784" loading="lazy" decoding="async">
 
 ## FutureSim as a Search Benchmark
 
@@ -37,7 +38,7 @@ We use our latest 2026 Q3 evaluation, which tests agents on predicting important
 
 The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and brier score. For the same model, Epochal outperforms Exa and Perplexity by 3-5 accuracy points. Gemini models performed strictly better with Epochal, while Opus 5.5 performed similarly with Perplexity and Epochal.
 
-![Forecast accuracy on FutureSim by search provider and model.]({{ '/assets/images/backsearch/accuracy.png' | relative_url }})
+{% include backsearch-chart.html chart="accuracy" %}
 
 Qualitatively, we find Epochal gave the agents the most useful evidence per search. Specifically, Exa and Perplexity rank first and filter afterwards, often coming back empty. We noticed that only Epochal searches inside the date window requested by agents (<code>from_date</code> to <code>to_date</code>). With Exa's Snapshot mode on, its start-date filter is ignored and Perplexity does not apply its from\_date filter in Time Machine mode. As a result, Exa was worse when agents asked about recent news.
 
@@ -45,9 +46,11 @@ At FutureSim’s daily cadence, we did not find any evidence of leakage across p
 
 ## More Comparative Analysis
 
-We now analyze the results returned by search providers across different axes like coverage, recency and relevance.
+Aggregate results on model based benchmarks can hide differences, as models can often compensate for weaknesses of the tools they are provided. We now analyze the results returned by search providers across different axes like coverage, recency and relevance.
 
 ### Coverage
+
+<div class="backsearch-table" role="region" aria-label="Share of results by source and provider" tabindex="0" markdown="1">
 
 | Share of results | Epochal | Exa | Perplexity |
 | --- | --- | --- | --- |
@@ -60,15 +63,19 @@ We now analyze the results returned by search providers across different axes li
 | Reddit | 0.2% | 0.0% | 0.1% |
 | X (Twitter) | 0.0% | 0.0% | 0.1% |
 
+</div>
+
 We find Epochal is the only provider that also returns results from social media and YouTube as well. With the same model, an Epochal run gave its agent 1.4 to 5.9 times as much snippet text as an Exa or Perplexity run.
 
 We find Perplexity has the most international mix of sites. Most of Perplexity's extra breadth comes from regional news sites, and it has the highest non-English coverage. Alongside major news outlets, Exa's most-used sites include Wikipedia and specialist sports sites. Interestingly, Perplexity almost never returns Wikipedia.
 
 We find that Perplexity particularly has a propensity to include duplicate results, i.e. separate results with the same facts. Epochal has the highest uniqueness among the returned 5 results.
 
-![Share of searches with no duplicate results in the top five.]({{ '/assets/images/backsearch/duplicate-free-results.png' | relative_url }})
+{% include backsearch-chart.html chart="duplicates" %}
 
 Overall, Epochal provides the most distinct search hits per query, and the most words as well. We hypothesise this leads to its improved accuracy and models having to make fewer API calls.
+
+<div class="backsearch-table" role="region" aria-label="Search volume by provider" tabindex="0" markdown="1">
 
 | Metric | Epochal | Exa | Perplexity |
 | --- | --- | --- | --- |
@@ -76,19 +83,19 @@ Overall, Epochal provides the most distinct search hits per query, and the most 
 | Mean snippet words returned per query | 2,335 | 1,150 | 683 |
 | Mean queries per run, overall | <b>1,523</b> | <b>1,804</b> | <b>2,126</b> |
 
+</div>
+
 ### Recency
 
-![Share of searches with a result dated on the search cutoff day.]({{ '/assets/images/backsearch/same-day-results.png' | relative_url }})
+{% include backsearch-chart.html chart="recency" %}
 
-As a proxy for which back-search provider surfaces more up to date news given the <code>to_date</code> constraint, we check how often results from the <code>to_date</code> are included. We find Epochal surfaces the same date’s results more often than Perplexity, with Exa significantly lagging behind.
+As a proxy for which back-search provider surfaces more up to date news given the <code>to_date</code> constraint, we check how often results from the <code>to_date</code> are included. We find Epochal surfaces the same date’s results more often than Perplexity, with Exa lagging behind significantly.
 
 ### Relevance
 
-![Share of the first five search results judged relevant for each provider.]({{ '/assets/images/backsearch/top-five-relevance.png' | relative_url }})
+{% include backsearch-chart.html chart="relevance" %}
 
-We use GPT-6 Luna to judge the relevance of each search result returned by the providers for the given question. For each provider, we only limited to search queries where they return ≥ 5 results and then only check the % of results marked relevant in the top 5 for each query.
-
-We find that Perplexity and Exa outperform Epochal on this metric. Note that the set of ≥ 5 result queries is different for each provider, and smaller for Exa and Perplexity, which might lead to selection effects.
+We use GPT-6 Luna to judge the relevance of each search result returned by the providers for the given question. For each provider, we limit to search queries where it returns ≥ 5 results, take the top 5 results for each query, and then compute the % of results GPT-6 Luna marks as relevant. Note that the set of ≥ 5 result queries is different for each provider, and smaller for Exa and Perplexity, which might lead to selection effects. We find that Perplexity and Exa outperform Epochal on this metric.
 
 ## Conclusion
 
@@ -100,3 +107,5 @@ Overall, we anticipate back-dated search will be increasingly important for LLM 
 
 </div>
 </article>
+
+<script src="{{ '/assets/backsearch.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

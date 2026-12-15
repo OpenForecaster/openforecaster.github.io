@@ -1,0 +1,53 @@
+{% assign data = site.data.backsearch_charts %}
+{% assign chart = data.charts[include.chart] %}
+{% assign scale = chart.max | minus: chart.min | times: 1.0 %}
+<figure class="backsearch-chart{% if chart.groups.size > 1 %} backsearch-chart--grouped{% endif %}" data-backsearch-chart aria-labelledby="backsearch-{{ include.chart }}">
+  <div class="backsearch-legend" role="group" aria-label="Highlight a provider">
+    {% for provider in data.providers %}
+    <button type="button" class="backsearch-provider backsearch-{{ provider[0] }}" data-backsearch-highlight="{{ provider[0] }}" aria-pressed="false">{{ provider[1] | escape }}</button>
+    {% endfor %}
+  </div>
+  <div class="backsearch-chart-body">
+    <div class="backsearch-axis" aria-hidden="true">
+      {% for tick in chart.ticks %}
+      {% assign position = tick.value | minus: chart.min | times: 100 | divided_by: scale %}
+      <span style="--position: {{ position }}%">{{ tick.label }}</span>
+      {% endfor %}
+    </div>
+    <div class="backsearch-plot">
+      <div class="backsearch-grid" aria-hidden="true">
+        {% for tick in chart.ticks %}
+        {% assign position = tick.value | minus: chart.min | times: 100 | divided_by: scale %}
+        <span style="--position: {{ position }}%"></span>
+        {% endfor %}
+      </div>
+      <div class="backsearch-groups" style="--groups: {{ chart.groups.size }}">
+        {% for group in chart.groups %}
+        <div class="backsearch-group"{% if group.label %} role="group" aria-label="{{ group.label | escape }}"{% endif %}>
+          {% for bar in group.bars %}
+          {% assign latest = bar.runs | map: 'value' | sort | last | default: bar.value %}
+          {% if latest < bar.value %}{% assign latest = bar.value %}{% endif %}
+          {% assign height = bar.value | minus: chart.min | times: 100 | divided_by: scale %}
+          {% assign label_y = latest | minus: chart.min | times: 100 | divided_by: scale %}
+          {% capture name %}{{ data.providers[bar.provider] }}{% if group.label %}, {{ group.label }}{% endif %}: {{ bar.label }}{% endcapture %}
+          {% capture detail %}{{ name }}{% if bar.sample %} ({{ bar.sample }}){% endif %}{% if bar.runs %}. Individual runs: {{ bar.runs | map: 'label' | join: ', ' }}{% endif %}{% endcapture %}
+          <button type="button" class="backsearch-bar backsearch-{{ bar.provider }}" data-backsearch-bar="{{ bar.provider }}" data-detail="{{ detail | strip | escape }}" aria-label="{{ detail | strip | escape }}" style="--bar-height: {{ height }}%; --label-y: {{ label_y }}%">
+            <span class="backsearch-bar-fill" aria-hidden="true"></span>
+            <span class="backsearch-bar-label" aria-hidden="true">{{ bar.label }}</span>
+            {% for run in bar.runs %}
+            {% assign dot_y = run.value | minus: chart.min | times: 100 | divided_by: scale %}
+            {% assign dot_slots = forloop.length | plus: 1 %}
+            {% assign dot_x = forloop.index | times: 100 | divided_by: dot_slots %}
+            <span class="backsearch-seed" aria-hidden="true" style="--dot-x: {{ dot_x }}%; --dot-y: {{ dot_y }}%"></span>
+            {% endfor %}
+          </button>
+          {% endfor %}
+          {% if group.label %}<span class="backsearch-model" aria-hidden="true">{{ group.label | escape }}</span>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  <figcaption id="backsearch-{{ include.chart }}">{{ chart.title | escape }}{% if chart.min > 0 %}<small>Dots show individual runs. The axis starts at {{ chart.min }}{% if include.chart == 'accuracy' %}%{% endif %}.</small>{% endif %}</figcaption>
+  <output class="backsearch-readout" data-backsearch-readout></output>
+</figure>
