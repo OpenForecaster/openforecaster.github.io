@@ -40,6 +40,25 @@ The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and br
 
 {% include backsearch-chart.html chart="accuracy" %}
 
+<section class="futuresim-q2-results backsearch-trajectories" data-futuresim-q2-results data-futuresim-provider-comparison aria-labelledby="backsearch-trajectories-heading">
+  <h3 id="backsearch-trajectories-heading">Forecast scores over time</h3>
+  <div class="futuresim-q2-heading">
+    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecasting model">
+      <button type="button" data-futuresim-period="carbon" aria-pressed="true"
+              data-src="{{ '/backsearch/data/gemini-4-carbon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Carbon</button>
+      <button type="button" data-futuresim-period="neon" aria-pressed="false"
+              data-src="{{ '/backsearch/data/gemini-4-neon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Neon</button>
+      <button type="button" data-futuresim-period="opus" aria-pressed="false"
+              data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}">Opus 5.5</button>
+    </div>
+    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
+      <button type="button" data-futuresim-metric="top1" aria-pressed="true">Accuracy</button>
+      <button type="button" data-futuresim-metric="brier" aria-pressed="false">Brier skill</button>
+    </div>
+  </div>
+  <div class="futuresim-chart" data-futuresim-chart></div>
+</section>
+
 Qualitatively, we find Epochal gave the agents the most useful evidence per search. Specifically, Exa and Perplexity rank first and filter afterwards, often coming back empty. We noticed that only Epochal searches inside the date window requested by agents (<code>from_date</code> to <code>to_date</code>). With Exa's Snapshot mode on, its start-date filter is ignored and Perplexity does not apply its from\_date filter in Time Machine mode. As a result, Exa was worse when agents asked about recent news.
 
 At FutureSim’s daily cadence, we did not find any evidence of leakage across providers. We perform leakage checks with Opus 5.5 and GPT 6.3 Astra given their native search tools. We specifically prompt them to find the earliest actual date each search result became available, and flag when the date they find is after the result that was returned by any of the providers during the FutureSim run. This methodology is sufficient to flag leakage in clearly leaky tools like Google Search, but might not be enough for narrower cases in the new back-dated search providers. For example, Epochal provides guarantees at a minute level, but FutureSim does not test that level of granularity. We are also looking into stronger ways to audit leakage for future versions.
@@ -109,3 +128,4 @@ Overall, we anticipate back-dated search will be increasingly important for LLM 
 </article>
 
 <script src="{{ '/assets/backsearch.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/futuresim-leaderboard.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

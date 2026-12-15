@@ -16,6 +16,7 @@
   if (!root) return;
   const host = root.querySelector('[data-futuresim-chart]');
   if (!host) return;
+  const providerComparison = root.hasAttribute('data-futuresim-provider-comparison');
   const metricButtons = Array.from(root.querySelectorAll('[data-futuresim-metric]'));
   const periodButtons = Array.from(root.querySelectorAll('[data-futuresim-period]'));
 
@@ -142,8 +143,10 @@
     host.textContent = '';
     host.classList.remove('is-ready', 'is-compact');
     host.classList.add('is-fallback');
-    const image = html('img', '', null, host);
+    const image = period.fallback.top1 ? html('img', '', null, host) : null;
+    if (!image) html('p', '', 'Score data unavailable.', host).setAttribute('role', 'status');
     const setMetric = (metric) => {
+      if (!image) return;
       image.src = period.fallback[metric];
       image.alt = METRICS[metric].title + ' trajectories for agents evaluated on FutureSim ' + period.label + '.';
     };
@@ -192,7 +195,7 @@
     /* ---- toolbar: legend ---- */
     const toolbar = html('div', 'fsim-toolbar', null, host);
     const legend = html('ul', 'fsim-legend', null, toolbar);
-    legend.setAttribute('aria-label', 'Models. Select one to show or hide it.');
+    legend.setAttribute('aria-label', (providerComparison ? 'Providers' : 'Models') + '. Select one to show or hide it.');
     const legendButtons = new Map();
     for (const model of models) {
       const item = html('li', '', null, legend);
@@ -221,18 +224,20 @@
     tooltip.setAttribute('aria-hidden', 'true');
     const live = html('p', 'fsim-visually-hidden', null, host);
     live.setAttribute('aria-live', 'polite');
-    const note = html(
-      'p',
-      'fsim-note',
-      'Hover or tap the chart to read every model on a given day. Select a model name to hide or show it. ' +
-        'Lines are means over seeds.',
-      host
-    );
-    // The sentence about harnesses starts on a line of its own.
-    note.append(
-      document.createElement('br'),
-      'All closed source models are evaluated in their native harness (like Muse Wonder in Muse Code).'
-    );
+    if (!providerComparison) {
+      const note = html(
+        'p',
+        'fsim-note',
+        'Hover or tap the chart to read every model on a given day. Select a model name to hide or show it. ' +
+          'Lines are means over seeds.',
+        host
+      );
+      // The sentence about harnesses starts on a line of its own.
+      note.append(
+        document.createElement('br'),
+        'All closed source models are evaluated in their native harness (like Muse Wonder in Muse Code).'
+      );
+    }
 
     const visibleModels = () => models.filter((model) => !state.hidden.has(model.id));
 
@@ -295,10 +300,10 @@
       const metric = METRICS[state.metric];
       const visible = visibleModels();
       const animate = motionOK && (enter === true || entrance !== 'idle');
-      const width = Math.max(280, Math.round(plot.clientWidth));
+      const width = Math.max(providerComparison ? 220 : 280, Math.round(plot.clientWidth));
       const compact = width < 560;
       const height = compact ? 360 : Math.round(Math.min(540, Math.max(440, width * 0.56)));
-      const badge = compact ? 11 : 16;
+      const badge = providerComparison ? 5 : compact ? 11 : 16;
       host.classList.toggle('is-compact', compact);
 
       let lo = Infinity;
@@ -340,7 +345,7 @@
       const titleX = compact ? 9 : 13; /* half the line box of .fsim-axis-title */
       const margin = {
         top: compact ? 16 : 20,
-        right: compact ? 86 : 128,
+        right: providerComparison ? (compact ? 72 : 86) : compact ? 86 : 128,
         bottom: compact ? 36 : 48,
         left: Math.ceil(titleX * 2 + (compact ? 6 : 12) + tickWidth + tickGap),
       };
@@ -448,18 +453,22 @@
       /* end labels: vendor badge + final value, spread apart where lines converge */
       const labelY = spreadLabels(
         ends.map((end) => y(end.value)),
-        badge * 2 + 3,
+        providerComparison ? 20 : badge * 2 + 3,
         margin.top + badge - 6,
         margin.top + plotHeight - badge + 6
       );
       const endLayer = svg('g', { class: 'fsim-ends' }, chart);
-      const badgeX = lastX + (compact ? 21 : 33);
+      const badgeX = lastX + (providerComparison ? 14 : compact ? 21 : 33);
       ends.forEach((end, order) => {
         const group = staggered(svg('g', { class: 'fsim-end', 'data-series': end.model.id }, endLayer), end.model.id);
         const endY = y(end.value);
         svg('path', { d: 'M' + lastX + ' ' + endY + 'L' + (badgeX - badge) + ' ' + labelY[order], stroke: end.model.color, class: 'fsim-leader' }, group);
         svg('circle', { cx: lastX, cy: endY, r: compact ? 4 : 5, fill: end.model.color }, group);
-        svg('circle', { cx: badgeX, cy: labelY[order], r: badge, stroke: end.model.color, class: 'fsim-badge' }, group);
+        if (providerComparison) {
+          svg('circle', { cx: badgeX, cy: labelY[order], r: badge, fill: end.model.color }, group);
+        } else {
+          svg('circle', { cx: badgeX, cy: labelY[order], r: badge, stroke: end.model.color, class: 'fsim-badge' }, group);
+        }
         const logo = LOGOS[end.model.vendor];
         if (logo) {
           const size = badge * 1.24 * (LOGO_SCALE[end.model.vendor] || 1);
@@ -470,7 +479,7 @@
           { x: badgeX + badge + (compact ? 6 : 8), y: labelY[order], fill: end.model.color, class: 'fsim-end-value' },
           group
         );
-        value.textContent = metric.end(end.value);
+        value.textContent = providerComparison && state.metric === 'top1' ? metric.value(end.value) : metric.end(end.value);
         const title = svg('title', {}, group);
         title.textContent = end.model.name + ': ' + metric.value(end.value) + ' on ' + dayFormat.format(dates[count - 1]);
         group.addEventListener('pointerenter', () => setEmphasis(end.model.id));
@@ -556,7 +565,7 @@
 
     function indexFromEvent(event) {
       const box = chart.getBoundingClientRect();
-      const px = event.clientX - box.left;
+      const px = ((event.clientX - box.left) * geometry.width) / box.width;
       const index = Math.round(((px - geometry.margin.left) / geometry.plotWidth) * (count - 1));
       return { index, y: event.clientY - box.top };
     }
@@ -697,7 +706,7 @@
         show(() => chartView(data, period, !initial));
       })
       .catch((error) => {
-        console.error('FutureSim chart: showing the static figure for ' + period.label + '.', error);
+        console.error('FutureSim chart: unable to load scores for ' + period.label + '.', error);
         if (selection.period !== id) return;
         loaded();
         show(() => fallbackView(period));
