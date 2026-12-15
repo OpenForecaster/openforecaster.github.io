@@ -141,6 +141,7 @@
   color: var(--text);
   font: 600 clamp(.56rem, 2.1vw, .87rem)/1.1 system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
+  text-align: center;
   white-space: nowrap;
 }
 
@@ -274,7 +275,12 @@
   margin: 1.65rem auto;
 }
 
-.blog-content .backsearch-trajectories h3 { margin-top: 0; }
+.blog-content .backsearch-trajectories h2 {
+  margin: 0 0 .65rem;
+  font-size: clamp(18px, 2.2vw, 20px);
+  letter-spacing: 0;
+  scroll-margin-top: 5rem;
+}
 
 .backsearch-trajectories .futuresim-chart {
   padding: .6rem clamp(.35rem, 2vw, .9rem);
@@ -296,4 +302,35 @@
   .backsearch-trajectories .futuresim-leaderboard-tabs button { padding-inline: .35rem; }
   .backsearch-trajectories .fsim-legend { gap: .25rem; }
   .backsearch-trajectories .fsim-legend button { font-size: .73rem; padding-inline: .4rem; }
+}
+
+.backsearch-pair {
+  display: grid;
+  align-items: start;
+  gap: 1rem;
+  margin: 1.6rem 0;
+}
+
+.backsearch-pair > * { min-width: 0; }
+.backsearch-pair > .backsearch-chart { width: 100%; margin: 0 auto; }
+.blog-content .backsearch-pair table { margin: 0; }
+
+@media (min-width: 1024px) {
+  .backsearch-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .backsearch-pair--coverage {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+  }
+  .backsearch-pair > .backsearch-chart { --plot-height: clamp(9rem, 17vw, 12rem); }
+  .backsearch-pair--scores > .backsearch-chart { padding-inline: .55rem; }
+  .backsearch-pair--scores .backsearch-chart-body {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: .2rem;
+  }
+  .backsearch-pair--scores .backsearch-groups { gap: .3rem; padding-inline: .16rem; }
+  .backsearch-pair--scores .backsearch-bar-label {
+    font-size: clamp(.53rem, .93vw, .77rem);
+    letter-spacing: -.025em;
+  }
+  .blog-content .backsearch-pair--coverage :is(th, td) { padding: .6rem .5rem; }
 }

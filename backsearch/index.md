@@ -18,7 +18,24 @@ permalink: /backsearch/
 
 We believe back-dated search with time cutoffs will be fundamental infrastructure for LLM training and forecasting. We are excited to see many companies release back-search tools over the last month. Today we are releasing results comparing the back-search tools from [Epochal](https://epochal.com/time-portal), [Exa](https://exa.ai/blog/exa-snapshot), and [Perplexity](https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine) on FutureSim.
 
-{% include backsearch-chart.html chart="brier" %}
+<section class="futuresim-q2-results backsearch-trajectories" data-futuresim-q2-results data-futuresim-provider-comparison aria-labelledby="backsearch-trajectories-heading">
+  <h2 id="backsearch-trajectories-heading">Forecast scores over time</h2>
+  <div class="futuresim-q2-heading">
+    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecasting model">
+      <button type="button" data-futuresim-period="carbon" aria-pressed="true"
+              data-src="{{ '/backsearch/data/gemini-4-carbon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Carbon</button>
+      <button type="button" data-futuresim-period="neon" aria-pressed="false"
+              data-src="{{ '/backsearch/data/gemini-4-neon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Neon</button>
+      <button type="button" data-futuresim-period="opus" aria-pressed="false"
+              data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}">Opus 5.5</button>
+    </div>
+    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
+      <button type="button" data-futuresim-metric="top1" aria-pressed="true">Accuracy</button>
+      <button type="button" data-futuresim-metric="brier" aria-pressed="false">Brier skill</button>
+    </div>
+  </div>
+  <div class="futuresim-chart" data-futuresim-chart></div>
+</section>
 
 ## Background
 
@@ -38,26 +55,13 @@ We use our latest 2026 Q3 evaluation, which tests agents on predicting important
 
 The best performing run is Gemini 4 Carbon with Epochal, on both accuracy and brier score. For the same model, Epochal outperforms Exa and Perplexity by 3-5 accuracy points. Gemini models performed strictly better with Epochal, while Opus 5.5 performed similarly with Perplexity and Epochal.
 
+<div class="backsearch-pair backsearch-pair--scores" markdown="1">
+
+{% include backsearch-chart.html chart="brier" %}
+
 {% include backsearch-chart.html chart="accuracy" %}
 
-<section class="futuresim-q2-results backsearch-trajectories" data-futuresim-q2-results data-futuresim-provider-comparison aria-labelledby="backsearch-trajectories-heading">
-  <h3 id="backsearch-trajectories-heading">Forecast scores over time</h3>
-  <div class="futuresim-q2-heading">
-    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecasting model">
-      <button type="button" data-futuresim-period="carbon" aria-pressed="true"
-              data-src="{{ '/backsearch/data/gemini-4-carbon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Carbon</button>
-      <button type="button" data-futuresim-period="neon" aria-pressed="false"
-              data-src="{{ '/backsearch/data/gemini-4-neon.json' | relative_url }}?v={{ site.time | date: '%s' }}">Gemini 4 Neon</button>
-      <button type="button" data-futuresim-period="opus" aria-pressed="false"
-              data-src="{{ '/backsearch/data/opus-5.5.json' | relative_url }}?v={{ site.time | date: '%s' }}">Opus 5.5</button>
-    </div>
-    <div class="futuresim-leaderboard-tabs" role="group" aria-label="Forecast score">
-      <button type="button" data-futuresim-metric="top1" aria-pressed="true">Accuracy</button>
-      <button type="button" data-futuresim-metric="brier" aria-pressed="false">Brier skill</button>
-    </div>
-  </div>
-  <div class="futuresim-chart" data-futuresim-chart></div>
-</section>
+</div>
 
 Qualitatively, we find Epochal gave the agents the most useful evidence per search. Specifically, Exa and Perplexity rank first and filter afterwards, often coming back empty. We noticed that only Epochal searches inside the date window requested by agents (<code>from_date</code> to <code>to_date</code>). With Exa's Snapshot mode on, its start-date filter is ignored and Perplexity does not apply its from\_date filter in Time Machine mode. As a result, Exa was worse when agents asked about recent news.
 
@@ -90,9 +94,9 @@ We find Perplexity has the most international mix of sites. Most of Perplexity's
 
 We find that Perplexity particularly has a propensity to include duplicate results, i.e. separate results with the same facts. Epochal has the highest uniqueness among the returned 5 results.
 
-{% include backsearch-chart.html chart="duplicates" %}
+<div class="backsearch-pair backsearch-pair--coverage" markdown="1">
 
-Overall, Epochal provides the most distinct search hits per query, and the most words as well. We hypothesise this leads to its improved accuracy and models having to make fewer API calls.
+{% include backsearch-chart.html chart="duplicates" %}
 
 <div class="backsearch-table" role="region" aria-label="Search volume by provider" tabindex="0" markdown="1">
 
@@ -103,6 +107,10 @@ Overall, Epochal provides the most distinct search hits per query, and the most 
 | Mean queries per run, overall | <b>1,523</b> | <b>1,804</b> | <b>2,126</b> |
 
 </div>
+
+</div>
+
+Overall, Epochal provides the most distinct search hits per query, and the most words as well. We hypothesise this leads to its improved accuracy and models having to make fewer API calls.
 
 ### Recency
 
