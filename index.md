@@ -7,13 +7,25 @@ nav: landing
 
 <section class="landing-hero">
   <div class="container">
-    <h1>Forecasting world events with language models</h1>
+    <h1>Forecasting with Language Models</h1>
   </div>
 </section>
 
 <section class="landing-section" id="projects">
   <div class="container">
     <div class="project-grid">
+      <a class="project-card project-card--featured" href="https://decision-assistants.com/" target="_blank" rel="noreferrer">
+        <figure class="project-media">
+          <img src="{{ '/assets/images/decision-actions.png' | relative_url }}" alt="Forecasts for accepting a job offer, negotiating pay, or asking for more time.">
+          <img src="{{ '/assets/images/decision-assistants.png' | relative_url }}" alt="Brier skill score versus cost per query for Decision Assistants and frontier models.">
+        </figure>
+        <div class="project-body">
+          <h3>Decision Assistants</h3>
+          <p class="project-summary">We train language models to predict the consequences of actions, in free-form natural language, with Reader Outcome Rewards (ROR).</p>
+          <p class="project-authors">Shashwat Goel<sup>*</sup>, Shashwat Chandra<sup>*</sup>, Advay Pal<sup>*</sup>, Albert Catalan-Tatjer, Nikhil Chandak, Jonas Geiping</p>
+        </div>
+      </a>
+
       <a class="project-card" href="{{ '/scaling-data/' | relative_url }}">
         <figure class="project-media">
           <img src="{{ '/assets/images/fig1.png' | relative_url }}" alt="OpenForecaster question generation and training overview.">
