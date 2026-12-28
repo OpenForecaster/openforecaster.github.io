@@ -33,7 +33,7 @@ nav: landing
         <div class="project-body">
           <h3>FutureSim: Replaying World Events to Evaluate Adaptive Agents</h3>
           <p class="project-summary">Evaluates how forecasting agents adapt their beliefs as new information arrives over real-world time.</p>
-          <p class="project-authors">Shashwat Goel<sup>*</sup>, Nikhil Chandak<sup>*</sup>, Arvindh Arun<sup>*</sup>, Ameya Prabhu, Steffen Staab, Moritz Hardt, Maksym Andriushchenko, Jonas Geiping</p>
+          <p class="project-authors">Shashwat Goel<sup>*</sup>, Nikhil Chandak<sup>*</sup>, Arvindh Arun<sup>*</sup>,<br>Ameya Prabhu, Steffen Staab, Moritz Hardt, Maksym Andriushchenko, Jonas Geiping</p>
         </div>
       </a>
 
