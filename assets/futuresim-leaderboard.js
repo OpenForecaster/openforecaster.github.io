@@ -21,7 +21,7 @@
   const periodButtons = Array.from(root.querySelectorAll('[data-futuresim-period]'));
 
   const SVG_NS = 'http://www.w3.org/2000/svg';
-  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', thinkingmachines: 'thinkingmachines.png', epochal: 'epochal.png', exa: 'exa.png', perplexity: 'perplexity.png' };
+  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', moonshot: 'moonshot.png', thinkingmachines: 'thinkingmachines.png', epochal: 'epochal.png', exa: 'exa.png', perplexity: 'perplexity.png' };
   /* Thinking Machines has a wordmark, not a symbol: it is drawn larger, as wide as its badge allows. */
   const LOGO_SCALE = { thinkingmachines: 1.3 };
   const minus = (text) => text.replace('-', '−');

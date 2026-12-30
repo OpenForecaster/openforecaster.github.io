@@ -9,7 +9,9 @@ shows the same means and +-1 std bands as ``futuresim/figures/q3/*.png``.
 The runs are the stitched, one-folder-per-seed copies in ``clean_runs_Q3v8``
 (sim days 2026-06-24 to 2026-09-30, plotted from 2026-07-01 like the figure).
 DeepSeek V4.1 Flash (the undated snapshot) is left out: only the 1017 snapshot
-is shown, as in the Q3 main figure.
+is shown, as in the Q3 main figure. GPT 6.3 Astra is not in the clean folder:
+its two seeds ran with the Haiku 5.5 matcher, so like the main figure this reads
+the copies rescored with DeepSeek V3.2, the matcher every other model ran with.
 
 Usage:
     python scripts/build_futuresim_q3_chart_data.py \
@@ -38,6 +40,14 @@ RESOLUTION_MONTHS = {7, 8, 9}
 # label + metric) and therefore the std bands are identical. Colors are the
 # paper's per-model colors (forecast-sim analysis/src/plot_config.py).
 MODELS = [
+    (
+        # Single runs, no restarts; rescored copies (see the docstring).
+        "gpt-6.3-astra (Codex)", "GPT 6.3 Astra", "gpt-6.3-astra", "openai", "Codex", "#00473A",
+        [
+            f"../exa_runs_Q3v8_rescored_deepseek_v32/codex_aljazeera2026Q3v8_gpt63astra_max_exa_r{i:02d}"
+            for i in range(2)
+        ],
+    ),
     (
         "gpt-6.1-sol (Codex)", "GPT 6.1 Sol", "gpt-6.1-sol", "openai", "Codex", "#00BF8F",
         [f"codex_aljazeera2026Q3v8_gpt61sol_max_exa_r{i:02d}" for i in range(2)],
@@ -73,6 +83,11 @@ MODELS = [
         "inkling-2-small (Claude Code)", "Inkling 2 Small", "inkling-2-small", "thinkingmachines", "Claude Code",
         "#B8860B",
         [f"claude_code_aljazeera2026Q3v8_inkling2small_tinker_exa_r{i:02d}" for i in range(2)],
+    ),
+    (
+        # r01 was restarted at 09-01 and is stitched in the clean folder; r00 was deleted.
+        "kimi-k3.1-pro (Claude Code)", "Kimi K3.1 Pro", "kimi-k3.1-pro", "moonshot", "Claude Code", "#633C2E",
+        [f"claude_code_aljazeera2026Q3v8_kimik31pro_tinker_exa_r{i:02d}" for i in (1, 2, 3)],
     ),
 ]
 
