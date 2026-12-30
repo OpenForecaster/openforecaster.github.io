@@ -63,6 +63,14 @@ MAX_OUTCOMES = 5
 # line-up, in leaderboard order. Keep in sync with build_futuresim_q3_chart_data.py.
 MODELS = [
     (
+        # Not in clean_runs_Q3v8: the copies rescored with DeepSeek V3.2, as on the leaderboard.
+        "GPT 6.3 Astra", "gpt-6.3-astra", "openai", "Codex", "#00473A",
+        [
+            f"../exa_runs_Q3v8_rescored_deepseek_v32/codex_aljazeera2026Q3v8_gpt63astra_max_exa_r{i:02d}"
+            for i in range(2)
+        ],
+    ),
+    (
         "GPT 6.1 Sol", "gpt-6.1-sol", "openai", "Codex", "#00BF8F",
         [f"codex_aljazeera2026Q3v8_gpt61sol_max_exa_r{i:02d}" for i in range(2)],
     ),
@@ -94,6 +102,10 @@ MODELS = [
         # r00 and r01, as on the leaderboard; r02 is in clean_runs_Q3v8 but left out.
         "Inkling 2 Small", "inkling-2-small", "thinkingmachines", "Claude Code", "#B8860B",
         [f"claude_code_aljazeera2026Q3v8_inkling2small_tinker_exa_r{i:02d}" for i in range(2)],
+    ),
+    (
+        "Kimi K3.1 Pro", "kimi-k3.1-pro", "moonshot", "Claude Code", "#633C2E",
+        [f"claude_code_aljazeera2026Q3v8_kimik31pro_tinker_exa_r{i:02d}" for i in (1, 2, 3)],
     ),
 ]
 

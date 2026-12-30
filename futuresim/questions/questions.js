@@ -24,7 +24,7 @@
   const LEAD_DAYS = 7;
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', thinkingmachines: 'thinkingmachines.png' };
+  const LOGOS = { openai: 'openai.svg', anthropic: 'anthropic.svg', deepseek: 'deepseek.svg', zhipu: 'zhipu.png', qwen: 'qwen.svg', meta: 'meta.svg', google: 'gemini.svg', moonshot: 'moonshot.png', thinkingmachines: 'thinkingmachines.png' };
   // Thinking Machines has a wordmark, not a symbol: it is drawn larger, as wide as its ring allows.
   const LOGO_SCALE = { thinkingmachines: 1.3 };
   // How to work the chart, worded for a mouse or for a touch screen.
@@ -976,7 +976,7 @@
     dlg.dayLabel = h('span');
     dayHead.append('Forecasts on ', dlg.dayLabel);
     dlg.dayGrid = h('div', 'fq-day-grid');
-    // Up to five cards to a row; with more agents the rows fill evenly (eight sit four and four).
+    // Up to five cards to a row; with more agents the rows fill evenly (ten sit five and five).
     const agentRows = Math.ceil(data.models.length / 5);
     dlg.dayGrid.style.setProperty('--fq-per-row', Math.ceil(data.models.length / agentRows));
     dayBox.append(dayHead, dlg.dayGrid);
