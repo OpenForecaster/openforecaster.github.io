@@ -1,0 +1,21 @@
+# General evidence — July 12, 2026
+
+Evidence cutoff July 12; all searches were date-capped. Parent handles this bounded review while the sports reviewer is active. Only actual events matching each criterion count, not implications from schedules, political association, advocacy or pundit selection claims.
+
+## q362674 — Trump TN-09 endorsement (tomorrow's forecast date)
+
+**Exact baseline retained: Brent Taylor 0.84, Todd Warner 0.10, Charlotte Bergmann 0.02, Jeremy Thompson 0.015.** Fresh July 10–12 MCP searches on TN-09/Trump/Brent Taylor returned no qualifying new endorsement article; a local exact-keyword search for Trump/Taylor/endorsement variants likewise returned no articles. The best established [July 8 Tennessee Lookout field report](https://tennesseelookout.com/2026/07/08/what-do-we-have-in-common-traveling-the-250-miles-through-tennessees-house-district-9/) says Taylor and Warner lead and Taylor has the state Republican establishment; [WREG July 7](https://wreg.com/news/your-local-election-headquarters/aoc-coming-to-memphis-as-big-names-lend-support-in-9th-district/) records Jim Jordan's endorsement, not Trump's. A campaign's attempts to run in Trump's image do not qualify. No deadline-only probability shift is warranted; the criterion's substantive endpoint is ahead of the August 6 primary. One last broad exact-candidate search is appropriate before finalizing tomorrow if no new evidence appears today, but this file's unchanged values are currently validated.
+
+## q803035 — first imposed STATEWIDE data-centre construction moratorium
+
+**Exact baseline retained: New York 0.66, Maine 0.07, Michigan 0.035, Virginia 0.025, New Hampshire 0.02.** The new [FingerLakes1 July 10 report](https://www.fingerlakes1.com/2026/07/10/auburn-backs-statewide-data-center-moratorium-eyes-local-restrictions/) explicitly says the Responsible Data Center Development Act passed both New York houses on June 4 and asks Hochul to sign a one-year pause; Auburn has only urged the governor to act. Its own resolution does not stop construction, and the council did not enact a local prohibition. This is affirmative evidence of unfinished executive action, not a statewide imposed event. Fresh July 10–12 targeted searches located no signature/order that supersedes it. Do not confuse local freezes, legislative passage or a utility recommendation with the criteria's official statewide moratorium; the qualifying window runs to December 31.
+
+## q666563 — Jo Yong Won talks in Pyongyang, July 1–15
+
+**Exact baseline retained: Zhao Leji 0.28, Cai Qi 0.24, Liu Haixing 0.19, Wang Yi 0.16, Li Qiang 0.06.** A broader alternate-romanization search through July 12 additionally found [Yonhap July 12](https://en.yna.co.kr/view/AEN20260712000200315) reporting **Li Qiang meeting Pak Thae-song in Beijing** for the treaty anniversary. This is a distinct Chinese–North Korean premier meeting, not the requested Li–Jo talks in Pyongyang. Otherwise no new Reuters-reported KCNA identification has been found since yesterday's exact and broad searches. The available records remain the June 30 embassy reception and the July 10/11 Xi–Pak and Xi–Kim diplomatic anniversary events outside the requested Jo/in-Pyongyang structure. No earlier event is relabeled to fit the current July query, and no probability change is made just because the question is at the next forecast date. The actual qualifying window still runs through July 15.
+
+## q149811 — European national emergency because of wildfires
+
+**Exact baseline retained: Portugal 0.30, Greece 0.21, Spain 0.195, France 0.15, Albania 0.06.** No qualifying national declaration was established through July 11 after broad searches. Severe casualties, mobilized UME and security forces, a minister referring to a climate emergency, regional operational measures and requested EU assistance do not automatically constitute a national emergency declaration. Today adds no alleged national declaration to the record and retains existing calibration rather than fabricating a first country.
+
+All four records in the accompanying JSON exactly match the inherited registry. They are evidence-only, to be validated then filtered from redundant submissions.

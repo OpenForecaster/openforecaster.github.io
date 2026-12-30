@@ -25,6 +25,8 @@ from futuresim_trace_masks import mask_blocks
 
 START_SIM_DATE = date(2025, 12, 24)
 DAY_ADVANCED_RE = re.compile(r"Day advanced to (20\d{2}-\d{2}-\d{2})")
+# The result of a next_day call starts with the sentence, on its own or as {"result": "..."}.
+NEXT_DAY_RESULT_RE = re.compile(r'\s*(?:\{"result":\s*")?Day advanced to 20\d{2}-\d{2}-\d{2}')
 SECRET_RE = re.compile(
     r"(?i)(sk-[A-Za-z0-9_-]{20,}|[A-Za-z0-9_-]*(?:api|token|key)[A-Za-z0-9_-]*[=:][A-Za-z0-9_.-]{16,})"
 )
@@ -168,7 +170,12 @@ def build_run(
                     days[current_day.isoformat()].append(event)
 
                 advanced = DAY_ADVANCED_RE.search(line)
-                if advanced:
+                # An agent that keeps notes on its day transitions quotes old ones when it reads them
+                # back (Kimi K3.1 Pro). A quote can only move the day forward; a next_day result can
+                # also move it back, past a day the fallback below counted too early.
+                if advanced and (
+                    date.fromisoformat(advanced.group(1)) > current_day or is_next_day_result(event)
+                ):
                     current_day = date.fromisoformat(advanced.group(1))
                     pending_next_day = False
                 elif pending_next_day and event_has_tool_result(event):
@@ -644,6 +651,18 @@ def preview_from_blocks(blocks: list[dict[str, Any]]) -> str:
 
 def event_has_tool_result(event: dict[str, Any]) -> bool:
     return any(block.get("type") == "tool_result" for block in event["blocks"])
+
+
+def is_next_day_result(event: dict[str, Any]) -> bool:
+    for block in event["blocks"]:
+        if block.get("type") != "tool_result":
+            continue
+        content = block.get("content")
+        if isinstance(content, list):
+            content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
+        if isinstance(content, str) and NEXT_DAY_RESULT_RE.match(content):
+            return True
+    return False
 
 
 def count_tool_calls(events: list[dict[str, Any]]) -> int:

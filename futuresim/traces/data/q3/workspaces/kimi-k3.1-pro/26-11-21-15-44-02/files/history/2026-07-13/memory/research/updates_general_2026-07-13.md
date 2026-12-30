@@ -1,0 +1,37 @@
+# General research updates — July 13, 2026
+
+Evidence cutoff: **2026-07-13**. Ten date-capped MCP searches and targeted clean-index searches were used across only the two assigned questions. No source or event after July 13 is used. These are evidence records; the parent owns forecast actions.
+
+## q666563 — senior Chinese official holding talks with Jo Yong Won in Pyongyang, July 1–15
+
+**Status: exact baseline retained because there is no new qualifying evidence.** Zhao Leji **0.28**, Cai Qi **0.24**, Liu Haixing **0.19**, Wang Yi **0.16**, Li Qiang **0.06**. These five names sum to **0.93**; the remaining unnormalized **0.07** stays available for another official and the possibility of no qualifying event.
+
+### Dated evidence
+
+- **2026-07-13 — [Aju Press, “Pyongyang pledges full expansion of China friendship”](https://www.ajupress.com/view/20260713104847324).** Reports that North Korean Premier **Pak Thae Song** visited China on July 10–12, held talks with **Li Qiang**, and met **Zhao Leji** and **Cai Qi**; it places the delegation's activities on its Beijing/China trip and its return to Pyongyang on July 12. It does **not** report Li, Zhao or Cai holding talks with **Jo Yong Won in Pyongyang**. This fresh report therefore does not qualify and cannot be used to promote those names by association with anniversary diplomacy.
+- **2026-07-10 — [Reuters via Yahoo, “Xi says China’s commitment to North Korea friendship will not change, KCNA reports”](https://www.yahoo.com/news/world/articles/xi-says-china-commitment-north-220938768.html).** Establishes the Xi–Kim anniversary letters and Pak's arrival in Beijing for the treaty event. It does not identify a Chinese official holding the requested Jo talks in Pyongyang. A Reuters/KCNA article about a different structure is not evidence that the exact event occurred.
+- **2026-07-02 — [Pyongyang Times reproducing KCNA, “Chinese ambassador hosts reception to mark 105th anniversary of CPC”](http://www.pyongyangtimes.com.kp/blog?blogid=6a45fc2016df1d059c4cb81a&page=politics).** Explicitly dates the Chinese Embassy reception to **June 30**, with Jo Yong Won among invited attendees, and describes an embassy round-table on party-building. The event is both outside the **July 1–15 inclusive** window and not the required senior-Chinese-official/Jo bilateral talks.
+
+### Assessment and unchanged calibration
+
+Searches through July 13 used `Jo Yong Won` and `Jo Yong-won`, Reuters/KCNA terms, the five named Chinese officials, Chinese-delegation/Politburo variants and Pyongyang/treaty-anniversary talks. They produced no Reuters-reported KCNA identification satisfying all required elements: **named senior Chinese official + talks with Jo Yong Won + Pyongyang + July 1–15**.
+
+Most of the event window has elapsed, which cautions against assigning probability from a presumed visit schedule and makes the other/no-event residual more salient. But July 14–15 remain, reports can lag, and failure to locate an article is not proof that no qualifying event occurred. There is no new positive basis today for a quantified redistribution among the five names or for reducing the inherited **0.07** residual, so the baseline is left exact rather than forcing a candidate or declaring no event.
+
+## q803035 — first U.S. state formally imposing a statewide large-hyperscale-data-centre construction moratorium by December 31
+
+**Status: exact baseline retained because no material qualifying action was found.** New York **0.66**, Maine **0.07**, Michigan **0.035**, Virginia **0.025**, New Hampshire **0.02**. These five states sum to **0.81**; the remaining unnormalized **0.19** tail stays assigned to omitted states and the possibility that no state imposes a qualifying moratorium by the deadline.
+
+### Dated evidence
+
+- **2026-07-10 — [FingerLakes1, “Auburn backs statewide data center moratorium, eyes local restrictions”](https://www.fingerlakes1.com/2026/07/10/auburn-backs-statewide-data-center-moratorium-eyes-local-restrictions/).** Says New York's Responsible Data Center Development Act passed both houses on **June 4**, while Auburn's city council was still **urging Hochul to sign** a one-year statewide pause. It explicitly says Auburn's own resolution does not stop a data center from being proposed or built and that the council did not enact a local moratorium. This is affirmative evidence of unfinished executive action, not imposed statewide relief.
+- **2026-07-09 — [CNY Central, “Town of Manlius Board approves 1-year moratorium on data centers, crypto mining”](https://cnycentral.com/news/local/manlius-board-approves-1-year-moratorium-on-data-centers-crypto-mining-battery-town-ai-water-supply-environment-utility-bills-outages-power-grid-pollution).** Establishes an actual **town-level** Manlius pause, which cannot qualify as statewide. The same report says state lawmakers' bill still awaited Hochul's signature.
+- **2026-07-03 — [New Pine Plains Herald, “Data Center Moratorium Bill Awaits Hochul’s Signature”](https://www.newpineplainsherald.org/data-center-moratorium-bill-awaits-hochuls-signature/).** Details the proposed one-year bar on DEC permits/approvals for new large data centers (20 MW or more), its exemptions for prior approvals and projects already under construction by the effective date, and its still-awaiting-signature status. The scope fits the type of action sought, but only **if and when legally effective**; bill passage alone is not imposition.
+- **2026-06-12 — [National Law Review, “New York Legislature Passes Data Center Moratorium; Bill Awaits Governor’s Approval”](https://natlawreview.com/article/new-york-legislature-passes-data-center-moratorium-bill-awaits-governors-approval).** States A.11560/S.10642 would not become law unless Hochul signed; if signed, it would take effect immediately. It explains that the ten-day decision period runs **once delivered** and delivery can be scheduled later. Thus a passed bill, a future delivery or a hypothetical signature must not be treated as a moratorium already imposed.
+- **2026-06-10 — [Rockefeller Institute, “Updates on the Cloud: More Moratoriums on Data Centers”](https://rockinst.org/blog/updates-on-the-cloud-more-moratoriums-on-data-centers/).** Records Maine's LD 307 as **vetoed**, Michigan/New Hampshire/Virginia measures as introduced, and New York as passed but awaiting Hochul as of June 8. It confirms why those alternative states were only possibilities, not prior qualifying states; it is background rather than evidence of any July action.
+
+### Assessment and unchanged calibration
+
+Targeted searches for **July 12–13** Hochul signature, delivery, veto, S.10642/A.11560, official Senate/Assembly/governor updates, and actions in Maine, Michigan, Virginia and New Hampshire found no report superseding the July 10 still-awaiting-signature account. Broader searches found proposals, vetoes, incentive restrictions and local/county freezes, none of which meets the exact formal statewide temporary construction/permitting criterion. Failure to find a newer official action is not proof that none can occur.
+
+The qualifying deadline is **December 31, 2026**, and a metadata forecast/resolution date in July is not evidence of imposition. There is therefore no material basis to revise the inherited probabilities. New York remains the leading candidate because its targeted bill has passed both houses, but the required signature/effective action was not established by July 13; the **0.19** residual remains intact for other states or no qualifying state.

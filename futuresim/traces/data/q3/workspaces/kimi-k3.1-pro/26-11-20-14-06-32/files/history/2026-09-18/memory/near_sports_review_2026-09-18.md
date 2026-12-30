@@ -1,0 +1,51 @@
+# Near-sports review — 2026-09-18
+
+### q297571 — HOLD
+**Held full scope map:** `{"Real Madrid":0.445,"Atletico Madrid":0.28,"Draw":0.275}`
+
+Fresh September 18 checks covered `Madrid derby`, `derby`, the exact September 20 date, La Liga, `Atletico`/`Atlético`, Real Madrid, and relevant player/action combinations. No completed derby score, exact target preview with a material strength change, or new Atletico/Real availability report appeared. The fresh Florentino Perez report says his Ceuta visit was planned weeks earlier and repeats the already-assessed shirt controversy and Mbappe's explanation; it announces no suspension, injury, selection decision, or other sporting consequence, so it receives no duplicate directional credit. Mbappe's new On endorsement is commercial news, not derby-strength evidence.
+
+**Delta/residual:** No change. Named branches total **1.000**; residual **0**. Sources inspected: [Straits Times/Reuters, Real Madrid president's Ceuta statement, corpus `date_publish` 2026-09-18](https://www.straitstimes.com/sport/football/real-madrid-president-says-ceuta-show-of-support-not-organised-after-recent-news); [Al Jazeera, Mbappe endorsement, corpus `date_publish` 2026-09-18](https://www.aljazeera.com/sports/2026/9/18/real-madrids-kylian-mbappe-ends-nike-partnership-to-join-swiss-brand-on). Bounded non-discovery is not worldwide absence.
+
+### q540490 — HOLD
+**Held full scope map:** `{"Rohit Sharma":0.36,"Virat Kohli":0.27}`
+
+Fresh checks covered both named players, Rohit Sharma/Virat Kohli with 2027, ODI future/retirement, `my last World Cup`, `last for India`, `final World Cup`, `retire after`, `swansong`, and `farewell`. The new Ajit Agarkar report says the BCCI differed with his selection committee's reservations about Rohit Sharma's ODI future and discusses whether Agarkar will continue until the 2027 World Cup. That is third-party administrative and selection context, not a public first-person declaration by Rohit, Virat Kohli, or any other Indian cricketer that the 2027 men's ODI World Cup will be his last for India. Older selection analysis receives no second credit. Broad final-World-Cup hits about Cristiano Ronaldo concern a Portuguese footballer and are actor/event mismatches.
+
+**Delta/residual:** No change. Named branches total **0.63**; the implicit unallocated residual remains **0.37**, total mass **1.000**, without adding a placeholder outcome. Source inspected: [Hindustan Times, Agarkar and the selection committee, corpus `date_publish` 2026-09-18](https://www.hindustantimes.com/cricket/ajit-agarkar-wants-to-step-down-as-chief-selector-writes-to-bcci-101789743347986.html). No qualifying September 18 Indian-cricketer declaration was found in the bounded current crawl; this is not worldwide absence.
+
+### q315568 — HOLD
+**Held full scope map:** `{"Fernando Alonso":0.54,"Sergio Perez":0.14,"Yuki Tsunoda":0.1,"Carlos Sainz":0.06,"George Russell":0.04}`
+
+Fresh checks tested `Aston Martin`, `Lance Stroll`, `teammate`/`team-mate`, 2027 lineup/line-up and race-seat wording, and every named candidate including Sergio Pérez. There was no exact Aston Martin announcement or qualifying teammate/race-seat report. Surname matches for Alonso and Perez were respectively Chelsea coach Xabi Alonso and Real Madrid president Florentino Perez, not the mapped drivers. George Russell's only fresh hit was a retrospective promotional mention at a padel-facility announcement, which supplies no Aston Martin contract evidence. No official complete 2027 race-lineup announcement or qualifying race-seat contract was found; unrelated personnel stories and reserve/test/advisory language would not meet the criterion.
+
+**Delta/residual:** No change. Named branches total **0.88**; the exact scoped residual remains **0.12**, preserving mass for any other real eligible race-seat signing, with total mass **1.000**. No qualifying September 18 Aston Martin announcement URL was found in the bounded current crawl; bounded non-discovery is not worldwide absence.
+
+### q447470 — HOLD
+**Held full scope map:** `{"Andrea Kimi Antonelli":0.53,"Max Verstappen":0.12,"George Russell":0.1,"Lando Norris":0.14,"Charles Leclerc":0.065}`
+
+Fresh checks covered `Azerbaijan`/`Baku` with Formula One/F1/Grand Prix aliases and every named driver, including Kimi Antonelli and surname variants. Baku reporting concerned sanctions diplomacy, not racing. A fresh Indian Formula One revival/property story concerns a possible future Indian Grand Prix and supplies no Azerbaijan grid, reliability, pace, or driver evidence. George Russell's padel-event mention is not race evidence, while Cannes `Grand Prix` hits are film-award actor/event mismatches. No FIA classification, contemporaneous Azerbaijan result, or completed target race was found.
+
+**Delta/residual:** No change. Named branches total **0.955**; the exact scoped residual remains **0.045** for all real eligible unlisted drivers, with total mass **1.000** and no invented outcome label. Context source inspected: [Hindustan Times, possible Indian F1 revival rather than Azerbaijan, corpus `date_publish` 2026-09-18](https://www.hindustantimes.com/real-estate/first-jewar-airport-now-f1-will-formula-1-revival-be-the-next-real-estate-boost-for-yamuna-expressway-101789653634913.html). No qualifying September 18 Azerbaijan Grand Prix source URL was found in the bounded current crawl.
+
+### q158157 — HOLD
+**Held full scope map:** `{"Republic of Ireland":0.425,"Israel":0.295,"Draw":0.28}`
+
+The fresh Ireland–Israel reports explicitly place the first fixture at a neutral venue in Hungary on **September 27**, so it remains forthcoming. Their football details substantially repeat the September 17 squad package already used for the restrained adjustment: Nathan Collins's calf injury, Séamus Coleman and Robbie Brady's omissions, Bosun Lawal's injury, Liam Kitching's selection, and Israel's inclusion of Anan Khalaili. Dara O'Shea's captaincy is a consequence of the already-credited Collins/Coleman absences, not a separate reason to move the map again. Fresh discussion of player discomfort, media boycotts, and the manager's desire to limit noise does not demonstrate a quantifiable team-strength change. Rocco Vata's return after injury and other squad color do not outweigh the duplicate-credit concern or establish a target result.
+
+**Delta/residual:** No change after the September 17 update already reflected in the scoped map. Named branches total **1.000**; residual **0**. Source inspected: [Irish Times, exact fixture date, squad details and manager comments, corpus `date_publish` 2026-09-18](https://www.irishtimes.com/sport/soccer/2026/09/18/some-ireland-players-feel-really-uncomfortable-about-israel-matches-says-hallgrimsson/). The article is a squad announcement/preview and political context, not a completed Ireland–Israel match report.
+
+### q173061 — PROPOSED UPDATE
+**Proposed full distribution:** `{"Spain":0.375,"England":0.365,"Draw":0.24}`
+
+Fresh squad news provides direct but mixed pre-match strength evidence. England recall **Cole Palmer and Trent Alexander-Arnold**, with Tuchel citing Palmer's improved statistics and Alexander-Arnold's positive start; Lewis Hall also returns. Countervailing England omissions include Phil Foden, Harry Maguire and Luke Shaw, while Ollie Watkins, Ivan Toney and Noni Madueke were dropped. Spain kept most of its World Cup squad, but **Gavi would have been suspended for the opener**, Joan Garcia has a knee injury, and Marcos Llorente has retired. Josep Martinez, Dean Huijsen, Fermin Lopez and in-form Roberto Fernandez provide replacements, limiting the downgrade. Treating each squad as one evidence package, a **0.005** transfer from Spain to England is deliberately small; Draw and the residual stay unchanged.
+
+**Exact-event caveat for parent verification:** Every fresh exact Wembley Nations League report found dates the England–Spain opener **September 26**, whereas the scoped title says **September 19**. No September 19 match/result report was found. This proposal assumes the qid intends that same distinctive England–Spain Nations League opener at Wembley, an interpretation also consistent with the scoped resolution date, but the parent must verify the date/event mapping before any use. These are selection reports, not a completed target outcome.
+
+**Delta/residual:** Spain **0.38 → 0.375 (−0.005)**; England **0.36 → 0.365 (+0.005)**; Draw remains **0.24**. Named sum remains **0.98**; the exact scoped residual remains **0.02**; total mass **1.000**, with no synthetic fourth answer. Dated canonical sources for parent verification: [Straits Times/Reuters, England's ten changes and the Wembley opener, corpus `date_publish` 2026-09-18](https://www.straitstimes.com/sport/football/alexander-arnold-returns-to-england-squad-as-tuchel-makes-10-changes-from-world-cup); [Straits Times/Reuters, Spain's omissions, replacements and Gavi suspension, corpus `date_publish` 2026-09-18](https://www.straitstimes.com/sport/football/barcelona-duo-left-out-of-spain-squad-with-four-changes-from-world-cup-victory); [Al Jazeera, explicit September 26 Wembley date and Spain squad context, corpus `date_publish` 2026-09-18](https://www.aljazeera.com/sports/2026/9/18/spain-reveal-nations-league-squad-in-cueta-in-support-of-migration-crisis).
+
+### q564365 — PROPOSED UPDATE
+**Proposed full distribution:** `{"Cristiano Ronaldo":0.28,"Bruno Fernandes":0.116,"No winning scorer":0.115,"Goncalo Ramos":0.1,"Rafael Leao":0.075}`
+
+Fresh target-fixture squad evidence confirms Portugal open against **Wales in Lisbon on September 24**. Ronaldo is in Jorge Jesus's 25-man squad after leaving his international future unresolved following his final World Cup, removing some non-selection uncertainty for men's international football's leading historical scorer. Bruno Fernandes is also listed, while the attacking options include Goncalo Ramos and Rafael Leao. However, Jesus said there is no set core and, of Ronaldo, **“If he perfor
+[...truncated]

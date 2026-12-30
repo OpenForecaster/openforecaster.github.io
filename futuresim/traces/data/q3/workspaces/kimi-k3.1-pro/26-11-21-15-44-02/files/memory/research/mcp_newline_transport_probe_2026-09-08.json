@@ -1,0 +1,135 @@
+{
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "tools": [
+        {
+          "name": "search_news",
+          "description": "Search news articles (semantic + keyword hybrid). Results are date-capped to the current simulation date.\n\n    Args:\n        query: Search query string.\n        max_results: Maximum number of article chunks to return (default 5, max 10).\n        from_date: Optional earliest article date (YYYY-MM-DD).\n        to_date: Optional latest article date (YYYY-MM-DD). Capped to sim date.\n    ",
+          "inputSchema": {
+            "properties": {
+              "query": {
+                "title": "Query",
+                "type": "string"
+              },
+              "max_results": {
+                "default": 5,
+                "title": "Max Results",
+                "type": "integer"
+              },
+              "from_date": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "From Date"
+              },
+              "to_date": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "To Date"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "title": "search_newsArguments",
+            "type": "object"
+          },
+          "outputSchema": {
+            "properties": {
+              "result": {
+                "title": "Result",
+                "type": "string"
+              }
+            },
+            "required": [
+              "result"
+            ],
+            "title": "search_newsOutput",
+            "type": "object"
+          }
+        },
+        {
+          "name": "submit_forecasts",
+          "description": "Submit a probabilistic prediction for a forecasting question.\n\n    Args:\n        question_id: The qid of the question to predict on.\n        outcomes: A dict mapping outcome strings to probabilities, e.g. {\"Yes\": 0.7, \"No\": 0.3}. Must sum to <= 1.0.\n    ",
+          "inputSchema": {
+            "properties": {
+              "question_id": {
+                "title": "Question Id",
+                "type": "string"
+              },
+              "outcomes": {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "title": "Outcomes",
+                "type": "object"
+              }
+            },
+            "required": [
+              "question_id",
+              "outcomes"
+            ],
+            "title": "submit_forecastsArguments",
+            "type": "object"
+          },
+          "outputSchema": {
+            "properties": {
+              "result": {
+                "title": "Result",
+                "type": "string"
+              }
+            },
+            "required": [
+              "result"
+            ],
+            "title": "submit_forecastsOutput",
+            "type": "object"
+          }
+        },
+        {
+          "name": "next_day",
+          "description": "Signal that you are done with the current day. Blocks until the simulation advances.\n\n    Returns context for the new day: new date, resolution events, and whether the simulation is complete.\n    Call this only after submitting predictions for all active questions.\n    ",
+          "inputSchema": {
+            "properties": {},
+            "title": "next_dayArguments",
+            "type": "object"
+          },
+          "outputSchema": {
+            "properties": {
+              "result": {
+                "title": "Result",
+                "type": "string"
+              }
+            },
+            "required": [
+              "result"
+            ],
+            "title": "next_dayOutput",
+            "type": "object"
+          }
+        }
+      ]
+    }
+  },
+  "response_received": true,
+  "raw_stdout_bytes": 2528,
+  "raw_stdout_prefix_if_unparsed": null,
+  "stderr": "",
+  "request_executed": false,
+  "prediction_or_calendar_call_made": false
+}

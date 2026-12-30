@@ -1,0 +1,50 @@
+# July 17 near-term/events review
+
+Evidence cutoff **2026-07-17 inclusive**. Used 17 date-capped `mcp__forecast__search_news` calls (49 returned chunks), the timestamped July 17 local leads, actual `market.csv` criteria/status, and latest-wins across all prediction files before acting. Visible publication/update timestamps were checked; no native web, future-dated evidence, `next_day`, or manual market/prediction edits were used.
+
+**Final: 22/22 reviewed (July 16's 23 less resolved q425213); 1 material update (q988210); 21 deliberate no-ops; 1 accepted submission; 0 failed/duplicate/conflicted/resolved/out-of-scope writes.** All 22 scoped market rows were active. Resolved q425213 was never resubmitted. Excluded q329053/q32938/q524604, all 40 sports questions, all 8 direct-owned questions, and the other parent-owned qids generated no reviews or submissions here.
+
+## Accepted update — q988210 permanent England Test coach
+
+Previous/latest July 14, sum .815:
+
+`Andy Flower .31, Jonathan Trott .24, Stephen Fleming .15, Justin Langer .08, Rahul Dravid .035` (residual .185).
+
+Accepted July 17, sum **.81**, residual .19:
+
+```json
+{"question_id":"988210","outcomes":{"Justin Langer":0.32,"Stephen Fleming":0.23,"Jonathan Trott":0.18,"Richard Dawson":0.055,"Mike Hesson":0.025}}
+```
+
+API receipt: `Prediction recorded for question 988210` with that exact payload; all probabilities are finite and nonnegative.
+
+- July 17 **BBC** quotes Flower explicitly saying he has ruled himself out after talks with the ECB, preferring his current franchise roles: https://www.bbc.com/sport/cricket/articles/cj63ee3xp8yo .
+- July 17 **iNews** says Flower had been the ECB's first choice and that the ECB is now pivoting to **Justin Langer as top target**. Its reported replacement ranking rates Langer and Fleming 4/5, Trott and Richard Dawson 3/5, Hesson and Tom Moody 2/5: https://inews.co.uk/sport/cricket/england-next-test-coach-andy-flower-eight-options-4653493 . The Times independently describes Langer as now high on the ECB list: https://www.thetimes.com/sport/cricket/article/andy-flower-rules-out-england-test-coach-job-justin-langer-x8f97crxk .
+- Fleming is available and interested, but reports say no formal ECB approach yet. Langer also has IPL/Hundred commitments and has not accepted an appointment. This is therefore a substantial field redistribution, **not a claim that a permanent selection occurred**. Flower and the now-unlisted Dravid were removed from the named payload; real shortlisted alternatives Dawson and Hesson replace them. Residual covers no permanent July-window appointment and unlisted/reversal possibilities.
+
+## Priority no-ops
+
+- **q927657 — Hussein al-Salama .80 retained; distribution sum .90.** Three English/Arabic exact-name searches found no new official Syrian government or SANA report identifying the National Security Bureau appointee. North Press via Nabd repeats that al-Salama was appointed to national security, while separate reporting names **Abdul Qader al-Tahhan to General Intelligence**, a different office; neither supplies the required official/SANA confirmation. The July 14–15 accounts still support al-Salama as the substantive prior, but there was no qualifying new announcement to justify an age-only increase before the July 19 resolution point. Old/general-intelligence variants were not treated as the target post.
+- **q249565 — named-commander distribution retained, sum .865.** July 17 Al Jazeera describes Fedorov's dismissal, continuing protests, Syrskii's disputed leadership, and Zelensky's reportedly non-final decision, but no permanent commander appointment: https://www.aljazeera.com/news/2026/7/17/has-ukraines-zelenskyy-created-a-rival-by-sacking-his-defence-minister . Kyiv Post reports Fedorov had proposed **Andrii Hnatov** to replace Syrskii and that Zelensky refused; The Insider reports **Mykhailo Drapatyi** publicly backing Fedorov's reforms. Budanov's crisis talks with Zelensky concern damage control, not a commander appointment. These competing candidate signals do not establish a new front-runner or public permanent appointment. Acting defence minister **Yevhen Khmara** is a different, expressly out-of-scope office; protests alone were not converted into probability.
+- **q149811 — Portugal .86 retained, sum .945.** The national Portuguese government's July 3 state of alert applied across **mainland Portugal July 3–6** because of rural-fire risk, activating nationwide emergency readiness, movement/activity restrictions and coordination structures. This supports the functional nationwide emergency interpretation; no wider July 1–17 search produced a well-sourced competing national wildfire declaration that displaces it. Regional incidents and weather alerts were not treated as separate national declarations. Source: https://www.theportugalnews.com/news/2026-07-03/government-declares-state-of-alert-across-mainland-portugal-due-to-fire-risk/1049851 .
+- **q107175 — existing distribution retained, sum 1.** July 17 Euronews reports an EU–Djibouti status-of-forces/security agreement strengthening existing **Aspides and Atalanta** missions. It does not announce a new multinational coalition by a country, and joining/expanding an existing mission is excluded. Houthi/piracy threats are harbingers, not the target formation: https://www.euronews.com/2026/07/17/eu-bolsters-red-sea-mission-amid-reports-houthis-may-shut-bab-el-mandeb .
+- **q817209 — existing distribution retained, sum .845.** A fresh exact government/joint-demining search returned no articles. No two-government statement establishing an actual joint Iran mine-clearance project was found; diplomatic analysis or an Iranian treaty obligation alone does not qualify.
+- **q56802 — Pakistan .45 retained; distribution sum 1.** The visible-July-17 Reuters update still reports Pakistan's private red-line warning over attacks on Saudi Arabia, not the specified private request following a Saudi appeal to help restrain the Houthis. A new July 17 Reuters report instead says **Iran** asked the Houthis to prepare to close the Red Sea route: https://www.japantimes.co.jp/news/2026/07/17/world/iran-houthis-red-sea-close/ . Neither reports the target event in the required **August 1–September 17 Reuters source window**. No repeat increase on yesterday's channel evidence.
+- **q442417 — Noul mainland-landfall provinces retained, sum .91.** Two exact current typhoon searches produced no Noul formation/track/landfall report. NMC-syndicated July 16–17 weather bulletins describe monsoon rain and winds, including southern/coastal rain, but give no Noul track point or mainland landfall. Guangdong rain was not mistaken for a typhoon landfall and no Hainan inference was made.
+- **q683823 / q772343 — both retained (sums 1 and .0375 respectively).** No government announcement of a complete sole-plant drought shutdown by August 2 (q683823), or entire-fleet shutdown announced during August 1–13 (q772343), was found. Current drought/heat items and Iran's Bushehr damage are not qualifying government cooling-water shutdown plans; localized curtailments are not whole-fleet declarations.
+- **q605397 — existing distribution retained, sum .805.** No July 16–17 report of an actual **Section 338** invocation was found. Today's Canada tariff threat supplies no such statutory basis; the proposed Senate Russia-oil tariffs likewise are not a Trump Section 338 measure. Section 301/122/232 analogues remain nonqualifying.
+- **q882554 — Electoral branch .70 retained, sum .855.** July 17 RTVE confirms formal negotiations are scheduled to **open August 1**, with CNE reform first and judicial/TSJ reform also on the agenda. No first formal round has concluded and agreed a comprehensive overhaul yet: https://www.rtve.es/noticias/20260717/dinorah-figuera-chavismo-comprometido-entregar-poder-si-pierde-elecciones/17160791.shtml .
+
+## Other deliberate no-ops (literal current criteria)
+
+- **q872064:** July 1–August 5 official cumulative state flood/landslide deaths; a fresh exact official-toll search returned none. Today's Himachal weather warning has no cumulative toll and does not displace the July 12 distribution.
+- **q339902:** direct US strikes on Iran-aligned groups during **July 22–29**, still future. Today's report is an Iranian/IRGC attack on a US command centre in Syria, the wrong actor/direction and outside the strike window.
+- **q490094:** WHO's September 10–16 province-specific weekly Ebola surge assessment remains future. Current body-transport spread warnings are not that weekly result; existing Ituri evidence is retained without a same-direction refresh.
+- **q576510:** Minnawi's **August 1–10 Al Jazeera-reported announcement** of a named RSF field commander's death remains future; no qualifying current lead.
+- **q720892:** July 17 Jewish Insider reports AIPAC removed donation access for some lawmakers; it does **not** report a Republican Senate candidate/ally asking AIPAC not to campaign on their behalf. Named candidate distribution retained: https://jewishinsider.com/2026/07/aipac-ends-fundraising-for-endorsees-who-voted-to-end-israel-aid/ .
+- **q685197:** fresh PPP campaign material again says general AJK elections are **July 27** and lists rallies, not an official complete August 10 district polling set. No district combination was inferred from campaign travel.
+- **q788295:** September 12–27 actual hunger-strike suspension by one of the four named Tunisia detainees remains future; Sonam Wangchuk items are irrelevant analogues.
+- **q423956:** September Hungarian parliamentary vote removing a former Orban minister's immunity specifically for an embezzlement investigation remains future; current complaints/allegations and unrelated investigations do not qualify.
+- **q48050:** answer is the winning Beijing humanoid's **robot name** from opening-day 100m official/contemporaneous results; no actual race/result evidence in current leads.
+- **q163032:** official Senegalese FSF permanent suc
+[...truncated]

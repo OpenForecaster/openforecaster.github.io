@@ -1,0 +1,17 @@
+"""Additional targeted searches for the remaining markets in the day's local archive."""
+import sys,re
+sys.path.insert(0,'memory')
+from today import *
+patterns={
+    "racket":r'sindhu|sivasangari|siva sangari|ve(er|ir) chotrani|abhay singh|noor zaman|eain yow|anahat |satomi watanabe|alex lau|women.s squash|men.s squash|squash (?:men|women|single)',
+    "football":r'(?:football|soccer).{0,85}(?:asian games|asiad|iran.{0,8}china|uzbekistan|saudi arabia.{1,24}korea|korea.{1,19}saudi arabia)|(?:china|iran|south korea|saudi|uzbekistan|vietnam).{0,55}(?:men.s (?:football|soccer)|quarter.final (?:on |against )|group [bcd] (?:table|play|match|fixture|opener))|(?:china|iran|korea|saudi arabia).{0,18}(?:goal draw|men.s group|last eight|round of 16)|eom ji|lee young.jun|u.23 men|u.23 football',
+    "politics":r'flotilla.{0,36}(?:arrest|tunisia|strike|health|solidarity)|wael n|naouar|henchiri|boughdiri|channoufi|diplomatic status|representative office|diplomats in ramallah|(?:dutch|netherlands|ireland|canada|britain|belgi\w+|france).{0,50}(?:jerusalem|consulate|sanction.{0,30}israel|settlement (?:good|produce|import|trade|ban)|israel.{0,25}sanction)|(?:foreign ministry|envoy|ramallah|settlement goods|consulate|israel.{0,10}diplomat).{1,40}(?:dutch|britain|netherlands|canada|ireland|belgi\w+)|dutch.{0,19}(?:ban|ramallah)|(?:morocc\w+|rni party|pam party).{0,40}(?:prime minister|election|votes|polling)|la?k[jg]aa|mansouri|baraka|benkirane|chaouki|artemis accord|signatory.{1,29}artemis|nasa.{1,40}(?:sign|accord)|space (?:cooperat|exploration)|lunar exploration|munich.{1,50}olympic|olympic.{0,80}(?:berlin|munich|rhine|dosb)|olympia.{0,35}bewerbung|dosb|rhein.ruhr',
+    "law":r'christa pike|tennessee.{0,45}(?:execution|death row|lethal injection)|(?:chatgpt|openai|tiktok|kalshi).{0,90}(?:settlement|litigation|attorney|court|complaint|suit|lawsuit|injunction|safety|sixth|fourth|suing|sues)|(?:settle\w*|litigation|attorney|court|complaint|sues|lawsuit|injunction|gambling|suing|petition).{0,90}(?:openai|chatgpt|tiktok|kalshi)|(?:kalshi|polymarket|prediction market).{0,88}(?:ban|appeal|gambling)|(?:sixth|fourth) circuit|secretaries.{1,20}chatgpt',
+    "sport":r'medley|yiting|yu zidi|wenxi|narita mio|mio narita|breaststroke|ohashi|q[in]+ haiyang|zhihao|watanabe|49\s*kg|mirabai|song gum|wan.ling|puripol|boonson|shuhei tada|nishioka|kiryu|zhijian|men.s 100[ -]m|100m (?:dash|sprint|gold)|puyo puyo|kurihara|(?:asian games|asiad).{0,45}esports|javelin|pathirage|nadeem|yash vir singh',
+    "sport2":r'(?:tuchel|de la fuente|rice|rashford|kane|yamal|palmer|pedri|mbappe|de bruyne|ronaldo|portugal|wales|ireland|israel|turkey|france|italy|belgium|guler).{0,56}(?:injur|replac|withdraw|doubt|line.up|coach|nations league|squad|selection|start(?:ing)? (?:xi|eleven)|opt.out|illness|training)|squad.{0,40}(?:england|spain|portugal|belgium|france|ireland|israel)|wembley|joao felix|goncalo ramos|cristiano ronaldo|ruben neves|kevin de bruyne|hallgrimsson|troy parrott|ferran torres|bruno fernandes|fernando alonso|tsunoda|aston martin|jak crawford|antonelli|(?:baku|azerbaijan).{0,22}(?:practice|grand prix|formula 1|gp)|russell.{0,45}penalty|(?:last|final|retir\w+).{0,45}(?:world cup|2027 odi|rohit|kohli)|(?:jadeja|rohit|kohli|bumrah|shami).{0,65}(?:retir|world cup|last odi|2027)'}
+data=[(i,a,norm(a["title"])+" "+norm(a["content"])) for i,a in unique()]
+for k,regex in patterns.items():
+ p=re.compile(regex)
+ for i,a,b in data:
+  m=p.search(b)
+  if m:print(i,k,m.group()[:37],a['title'][:75])

@@ -1,0 +1,13 @@
+# Calibration — 2026-09-22
+
+- Immutable opening verified from `pre_transition_2026-09-22.json`: 26 active and 226 resolved.
+- New official outcomes and authoritative maps are preserved in the transition baseline; below-listed outcomes do not authorize editing history.
+
+- **423956** resolved to **Balazs Hanko**; previous forecast: `{"No qualifying minister": 0.69, "Peter Szijjarto": 0.1, "Janos Lazar": 0.05, "Bence Tuzson": 0.035, "Janos Boka": 0.025}`.
+
+- Official cumulative metrics at the September 22 opening: **accuracy 35.3%, Brier Skill Score 0.187, TW-score 2575.16**. q423956's latest official Brier contribution was **-0.49** and TW contribution **-52.48**. Use those official reported figures rather than a hand-calculated approximation; the harness scoring implementation controls.
+- The outcome exposes two distinct weaknesses: `No qualifying minister` was over-weighted late in a still-active window, and Hanko was not among the named alternatives. The .10 implicit residual could not compensate for the .69 no-event branch. Bounded lack of discovery near a metadata deadline should limit confidence in a no-event branch, especially when a question contains multiple discrete actors and an actual later event remains possible. Future report checks must include current and former education/culture ministers and other unlisted actors rather than recycling only familiar corruption-case names. Do not infer Hanko from the now-known result for any active question or apply an operational-vote label to a different target.
+- Past surprises and TW-score history do not justify arbitrary amendments to unrelated active forecasts. Dates and bounded non-discovery are not completed outcomes.
+- Two current, exact updates are transported and reconciled: q300850, where new current 200m medley context warrants a restrained .035 rise for Yu Zidi, and q832291, where current target-weight entry reporting eliminates all three Chinese branches and supports Ri Song-gum .78 versus Chanu .10 plus residual .12. A pending schedule or completed shorter-distance event is not the pending final result.
+- All three scoped reports are complete: near sports has six exact holds; global has six holds and a .010 transfer from Fouzi Lekjaa to Fatima Ezzahra El Mansouri; later sports has nine holds and a .020 reduction for France, reallocated equally to Belgium and Türkiye. The Tunisia team/individual, Ohashi 100m/200m, Puyo/other-esports and Formula One announcement/race-target distinctions were preserved. Four total updates and 22 retained maps cover all 26 active questions. No external-search evidence or late-discovery claim has been used.
+- No 2026-09-22 closing transition has been called.

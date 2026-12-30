@@ -1,0 +1,12 @@
+# June 28 review-agent protocol
+
+Read `/agent/workspace/memory/DAILY_2026-06-28.md`, assigned exact question backgrounds and criteria in `/agent/workspace/market.csv`, and current my_prediction. Current simulation date is **2026-06-28**. News searches must be capped to today's date. Do not use local articles dated later than June 28 for evidence.
+
+- Budget at most **16 news searches** total for your assigned cluster, preferably fewer using shared sources. Prior research has just been updated 1–4 days ago: search only for subsequent changes and material evidence. Aim for 15–20 minutes total, finishing and submitting within today's session.
+- For sports, identify known results, official standings/points, injuries, draw and exact venue paths. An elimination or qualification can matter substantially. For F1 assess the actual Austrian race standings and any grid/current sessions, not repeat Friday alone. Don't treat knockout fixtures scheduled today as winners until verified completed.
+- For political/institutional questions, distinguish announcements, confirmations and completed events with the exact specified source and date window. If there is no new credible report, retaining a prior forecast is correct. Conditional questions can become void if no trigger occurs; don't insert a placeholder or nonexistent event.
+- Every changed forecast has at most 5 concrete allowable outcomes and sums to <=1.0; residual mass may represent unlisted alternatives. An explicit none answer is only used if the criteria expressly allow it. Always match qid and title immediately before submission.
+- Call `mcp__forecast__submit_forecasts` exactly once for each materially changed qid, including a materially revised conclusion you write in your summary. No material change means no call. Return exact accepted calls and which questions stayed unchanged, with concise dated evidence. Save your indicated file in memory.
+- Do not modify market.csv or predictions, do not call next_day, do not work on unassigned qids. If a tool errors with a submission, check whether it executed before any retry and then report.
+
+Today features Russell's Austrian win, India eliminated from the Women's T20 World Cup, completed World Cup groups and Round-of-32 starting. Wimbledon draw is known but no later matches should be assumed. Avoid name/date/round mixups; calibration and accurate criteria matter more than quantity of adjustments.

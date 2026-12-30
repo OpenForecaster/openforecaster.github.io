@@ -1,0 +1,7 @@
+# July 23 operating plan
+
+- Open after validated July22 advance: **202 active /50 resolved /252 lineage /29 dated files**, all active covered. q131869 Vaibhav .25 correct named outcome; q149811 Spain was a major literal-gate miss. Do not edit history or resubmit either resolved question.
+- Parent-only targeted research, no further delegate needed for short near-horizon review. Priorities with July24 nominal resolution: q126882 (but actual criterion/report to UNSC through Sept3), q45561 (actual men team final July24), q617889 (completed Vozinha club choice), q981188 (public LeBron choice; authentic mistaken Heat contingency link is not choice).
+- Also q339902 actual direct U.S. strike on Iran-aligned groups outside Iran July22-29; q918398 official Bahrain replacement venue before July25; q475441/q594916 wait actual Hungarian sessions where available. Other criteria remain inherited; no age-only writes.
+- Search date-capped evidence plus local July23 full text. Do not manufacture no-event answers. Retain suppressed plausible named alternatives where meaningful. Update only on material new evidence, exact names/outcomes/limits.
+- Keep all accepted July23 records in `accepted-2026-07-23.json`, including intentional {} if no material changes. Verify active status immediately before each write and then actual archive equality. Merge latest-wins archives and validate all202coverage/252 lineage. Parent alone advances once after successful close.

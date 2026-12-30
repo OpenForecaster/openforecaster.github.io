@@ -1,0 +1,12 @@
+# August 12 validation corrections
+
+This records genuine open-day validation corrections; it does not authorize changing any sealed forecast or historical artifact.
+
+1. The independently typed scoped-distribution check initially used invalid JSON leading-decimal notation. This was corrected in the new, not-yet-PASS verifier; no forecast was changed.
+2. Its manual transcription shortened `Shifa International Hospital` and `Shaukat Khanum Memorial Cancer Hospital`. The typed constants were corrected after a direct difference report; the actual registry and unchanged receipt-compatible forecast were never edited.
+3. A literal criterion lookup for q225772 initially expected the separate word `permanent`. The actual criterion says `completed transfer`, with club announcements corroborated by reliable reporting. The check and current parent semantic note now use the actual wording. No outcome, weight, receipt or evidence record was changed.
+4. Parent closeout summaries temporarily conflated q418046 with another Cincinnati question and q969395 with a later golf tournament. Direct raw criteria establish: **q418046 is the conditional player who defeats Medvedev in a Cincinnati men's singles match**, with walkovers/pre-match withdrawals excluded; **q969395 is the 2026 St Jude Championship**. The original supporting evidence records and submitted distributions for both questions were already semantically correct. The parent calibration/semantic notes were corrected before independent signoff and before closure; no forecast was rewritten.
+5. A phrase in the new semantic note called the Senegalese federation a Senate-federation. It now correctly says Senegalese Football Federation. The raw appointment criterion was separately checked.
+6. The prior-verification schema uses `authenticated_prior_verification_nested_august9_raw_files` and corresponding August 8 keys. The new check was corrected to read those exact existing fields, not to modify the authenticated prior report.
+
+The underlying forecasts remain eight changes, 24 scoped exact holds, 139 total unchanged active questions and 147 covered active questions. No PASS file was created by any failed verifier attempt. A material dictionary update would have required new evidence, a dispatch and reconciliation; none was necessary for these closeout-note or verifier corrections. Imminent current criteria were read from raw `market.csv` rather than inferred from compacted summaries, nominal dates or news text.

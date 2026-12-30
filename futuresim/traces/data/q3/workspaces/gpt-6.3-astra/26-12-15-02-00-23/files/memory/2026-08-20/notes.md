@@ -1,0 +1,32 @@
+# August 20
+
+Reconciled the 252 market records against all preceding submissions and today's receipts. 136 resolved, 116 active and covered. Zero new IDs, date or title changes, or forecast discrepancies. Verified 26 revisions against the official log, eight new leaders. Saved forecast, revision and resolution CSVs. Screened 3218 rows of daily articles with 384 candidate matches and follow-up local checks. 24 date-capped searches, 88 results. Search keys below refer to sources.json. Local numbers index the August 20 archive in today.py. 303 searches remain for 41 days through September 30. Use local results and focus on changes.
+
+## Results
+
+The displayed cumulative score rose by 216.74 to 2728.21. Rounded individual contributions sum to 216.75. Three of five leading picks correct. Savinho joined Spurs, Wahab won and Alcaraz confirmed his US Open return. Sinaloa governor and US designation both missed despite more than 85% confidence. Calibration now 74/135 correct among scored resolutions versus 84.58 expected. In particular, 90%+ picks have been correct only 15/22 times. Watch for selection of unexpected outcomes and distinguish a report of interest, a commitment and the exact event in the question.
+
+## Football
+
+- 248237,767460. The Standard, MEN, Sky via Stretty (0) report the £60m+£5m bid and agreed personal terms, still work on final fee, United 91.5% for Baleba. BBC and Standard both say talks are advancing, TEAMtalk says player interested (1). Savinho resolved Spurs, and ESPN (5b) also mentions Marmoush. Tottenham now 84.5% conditional on departure. 588637. Slightly less likely Spurs still go after Jackson, Villa now 77.9%.
+- 388162. Manchester City becomes favorite for Allan Elias 71.6% conditional on a sale after Savinho exit. Reported by Santi Aouna, ESPN, ge and Estadão (5,5b). No formal offer per ge, Palmeiras reluctant, previously rejected Villa €25m plus €5m. Newcastle and Napoli older interest.
+- 20480,127253. Football365 cites Ornstein and Romano, TNT cites Corriere dello Sport and AS (10). Martinelli rejected Galatasaray, doubtful for Turkey. Napoli has initiated dialogue and Inter considering a move. Juventus swap speculative. Jesus initially unwilling to move to Napoli, PL goal record motivation. Everton 24.7% and Ipswich 17.3% have reportedly contacted Arsenal. Reports share sources. No official announcement.
+- 222955,876325,875467. FootballWhispers (40) reports Lille coach confirms Bouaddi talks and medical preparations at £85m. BBC reports Chelsea told Enzo he is no longer for sale after Aug 14 deadline, but City still interested (also 831 and 964). High conditional City probability if he moves, lower probability of the deal itself for the size question. See fees.py for sensitivity. Rogers 48.4%, Fernandez 24.1%, Barcola 22.3%.
+- 97251,72132. Football365, Picks & Parlays, Easyodds, Statz and OffshoreSportsbooks (6,16). Blended normalized bookmaker prices and prior estimates in weekend.py, United over Hull 67.7%, Forest home win 42.0% over Leeds. Reuters 900 quotes Carrick on Rashford. 568969. Irish Times 264 reports Parrott arrival for Betis with a likely starting role over Cucho. 564365. Arab News 359 reports Ronaldo still rehabbing after missing two games. Modest reduction as game is in September.
+- No new Fabinho report (8,8b). No additional AIPAC confirmation (7). No firm bid for Hadjam (37) and Porto interest was already in yesterday's numbers. Current secondary articles appear to echo same source.
+
+## Tennis
+
+- 260735,372528. Official tournament and WTA (72,72b), Tennis Majors with further corroboration (73,73b,73c), AFP and Reuters 163/1045. All R4 outcomes, plus Pegula over Anisimova and Cobolli over Paul in QF are fixed in tennis.py. No later QF confirmed. Pegula took medical timeout. Swiatek-Rybakina match estimate 58.4% from Kalshi. Fils against Tirante 76.6% is my judgment. Title chances Swiatek 24.6%, Fils 23.6%.
+- 891014,408930,608158. Alcaraz confirmed US Open per 218,2169 and the resolution, still has missed four months. Sinner back training but unclear on right knee per Il Mattino and Adnkronos citing Gazzetta (26). uso.py varies both prospects, Sinner 29.2%, Alcaraz 18.1%. Tiafoe beat Auger-Aliassime, Nakashima through, Paul lost QF. Sabalenka fell to Bejlek, repeated R4 exits. Swiatek now leads New York by 21.6% to 18.4%. No new mixed draw in (77) beyond the 11 pairs already fixed in Aug 17 mixed.py.
+
+## Other
+
+- 48050. CGTN and CCTV via Sohu, reporting on Honor training (3,3b) confirm Flash (闪电, also translated as Lightning) entered 100m, claimed testing around 10 seconds over full 100m. Use one name for this robot. Unitree Superman speed claim is peak only (645), no comparable entry confirmation. Honor Flash 52.7%.
+- 22056,354508. World Athletics Aug 20 and FloTrack (36) confirm both fields. Dos Santos leads season with 46.48 and won all three clashes with Warholm who recently ran 46.61 and 46.63. Now 52.1% to 38.5%. Alfred unbeaten, Jefferson-Wooden sole loss in 200, last year 10.66 here. New 100m estimates in weekend.py. Both Tina and Tia Clayton entered.
+- 261941,30434. Reuters 874 says field cut after two attempts then reduced from six to four. attempts.py estimates volatility effect using prior win weights and formats with four to six attempts. Smaller adjustments for men. No fresh Yan result (95). 315568. Verstappen renewed at Red Bull through 2030 (284,571,932), Krack waiting for Alonso who says he is undecided (109). Tsunoda substitutes for Racing Bulls (979). Alonso 82.9%.
+- 490094. Straits Times 881 reports weekly growth in North Kivu and Haut-Uele roughly double the pace in Ituri and high growth off a small base in Tshopo. Move North Kivu ahead for mid-September weekly surge, with Ituri still having most total cases. 224345. Sarawak schools close for a second time (991), worsening Kalimantan fires (394,860). Malaysia now 59.3%. Only a formal national declaration in window qualifies. 874244. Reuters 989 says Kremlin has no information yet on a Witkoff/Kushner visit.
+ 
+## August 21
+
+Reconcile Baleba and Marmoush. Priorities include IndyCar practice and qualifying order, Zandvoort sprint qualifying, Cincinnati QFs, any AIPAC and Fabinho news, entry changes in Beijing and Silesia, Lausanne results, active transfers and US Open mixed doubles draw. Check actual row numbers each day. Budget search calls carefully. Save new daily scores, run review_day.py --export then export_results.py. Call next_day once.

@@ -1,0 +1,26 @@
+# August 9
+
+Read all 252 questions and prediction history. No new IDs, date changes or prior discrepancies. 158 open, all covered. 15 revisions verified against the official log and exported. Scanned 1,372 articles for mentions (348 candidate matches). 30 date-capped searches, 68 hits, 638 remaining. Search keys in sources.json and local article numbers for today.py.
+
+## August 9 resolution
+
+259947. Raúl Fernández 11.3% won despite a bad start and a crash in the sprint. Martín took pole and the sprint and led the forecast at 46.3%. Final skill −0.07, TW −3.65, cumulative 1308.95. Normalized the accent difference between the result and the submitted name in scores.json. 43 of 93 scored top picks correct, vs 55.16 expected, see calibration.txt. Treat warm-up and sprint setbacks cautiously when longer-run or earlier pace remains strong.
+
+## Near deadlines
+
+- 772343. Major change. RFI and Digi24 (11) cite today's Romanian energy ministry. After river works, level rose 4 cm instead of falling 4 cm and last reactor expected to have at least nine more days, past Aug 13. Intervention durability remains uncertain. Hungarian PM explicitly updated the shutdown plan late Aug 1, announcing complete shutdown on Aug 2 (11f AP, Reuters, DW). Paks actually kept one turbine operating (11e), making interpretation ambiguous given the separate July planning question and Aug 11 listed resolution. Bulgaria operating normally, Aug 7 minister estimated 1.5 weeks remaining at current levels (11d). Hungary 55.3%, Romania 33.4%, Bulgaria 8.8%. Check for revised national announcements.
+- 754377. Inter Miami and Leagues Cup sites (12,12b) plus AP 1126 confirm 2–1 loss vs Monterrey without Messi and Dallas with six points along with Charlotte, Columbus and Cincinnati. LAFC five. Model includes all matchday five results and Seattle 3–0 on day six. Just 1.88% simulated qualification, 1.60–2.18% over sensitivity range. Phase One 98.1%. Re-run leagues_cup.py with remaining seven games. Miami to host León Aug 12. Messi return uncertain, already allowed for MLS race.
+- 918938. Marca and Romano via FT, TEAMtalk and Mundo Deportivo (23). PSG has personal terms confirmed but no written bid yet. PSG 92.3% for destination, watch formal terms. 459381. TMW via TEAMtalk and FrenchFootballWeekly (49) point to AC Milan and Inter, Liverpool cold. €40m asking price remains hurdle. Inter 26%, AC Milan 22.1%.
+- 112235,517488,422179,311120. No useful new hits on Golan recognition (0,0b), Shakhtar (5), Norwegian fund (24) or Spanish Super Cup (106). 604201. AP and eTurboNews (50) island pollution, no newly confirmed mainland spill. 882554. Efecto Cocuyo and El Diario (25) continue to cover both electoral and Supreme Court changes, no final agreement. 970733,984539,764491 unchanged, no recent hits (1,3,65).
+- 229258. Reuters 565, AFP and NBO (52), Last Word and SportyTrader (52b). Alexandrova ousted Sabalenka in three sets, Svitolina beat Anisimova 6–2 6–4, Gauff dropped four games and Rybakina had to recover from 0–3 in the third. Fernandez vs Osaka and Eala vs Bencic not yet reported. Swiatek 24.5%, Gauff 20.6%, Rybakina 20.1% from toronto.py with mild H2H and form adjustment. 260735,608158. Small reduction in Sabalenka title estimates for Cincinnati and US Open to 22.4% and 24.5%, respectively.
+
+## August 15 and later
+
+- 616886,628038. AP and Punch (57), Flashscore and SuperSport (57b). Cameroon beat Nigeria 1–0, Malawi beat Ghana 2–1. Both winners also topped their groups. wafcon.py freezes the semis and gives credit for multiple wins over more highly rated opposition with extra form uncertainty. Morocco 50.2%, Malawi 20%, Cameroon 15.8%, Algeria 14%. Malawi–Morocco final 38.8%, Algeria–Morocco 31.2%. Check prices and team news.
+- 113668,40115. Fightbook (53) odds −225/+190 and −335/+275 imply 66.8% and 74.3% no-vig. MMA Fighting and FreeTips favor Dern. Revised Dern to 65.8%, Makhachev 73.7%. 969395. Golf News Net (58) field confirmed 69 players minus Berger. Scheffler 18.8%, Cameron Young 6.9% after losing ground at Wyndham (Reuters 809). Added world No. 4 Matt Fitzpatrick. 292136. Hindustan Times (14) supports existing England view, shootout split in London already known.
+- 565579. Reuters economist poll Aug 7 via MarketScreener (29) quarterly GDP +0.5%, external demand +0.3pp, consumption +0.5% and investment +0.4%. Net exports to 52.3%, domestic demand 32.1%, individual components also possible in resolution.
+- 225772. TEAMtalk quoting Romano and O'Rourke (32) Tottenham advancing on Savinho, City still seek replacement, fee unresolved. Spurs 84.2%. 248237. Romano via Football FanCast (33) confirms Baleba pressing for Man United, high valuation and injury risk, no agreement. 75.5% conditional on a transfer.
+
+## August 10 priorities
+
+Verify Golan result. Revisit Cernavoda and Paks, Shakhtar, Ferran, Alabama primary, Spence, Omani spill, Venezuelan dialogue, Spanish Super Cup and Miami standings. Check Toronto QFs and evening R4, WAFCON previews, revised Pan Pacific entry lists, injuries, Cincinnati withdrawals and August 12 draws. Consider earlier stale forecasts as local coverage permits. 638 searches across 52 days left, about 12/day. Use local articles before global search, preserve searches for late decision days, and re-map row numbers from each day's CSV.

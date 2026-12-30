@@ -184,7 +184,9 @@ def _prompt_days(prompts: list[tuple[float, str, int]], previous_day: date | Non
     """The simulation day each prompt of one root session opens.
 
     A session's first prompt ("Begin forecasting...") names no date: it is the day before the next
-    prompt's, which also holds for a session that resumed a run part-way through.
+    prompt's, which also holds for a session that resumed a run part-way through. It is never before
+    the run's start or the previous session's last day: GPT 6.3 Astra's harness states the first day
+    again ("Simulation advanced to 2026-06-24") ten minutes into it.
     """
     stated = []
     for _, text, _ in prompts:
@@ -195,7 +197,7 @@ def _prompt_days(prompts: list[tuple[float, str, int]], previous_day: date | Non
         if day is None:
             following = stated[index + 1] if index + 1 < len(stated) else None
             if following is not None:
-                day = following - timedelta(days=1)
+                day = max(following - timedelta(days=1), previous_day or start_date)
             elif days:
                 day = days[-1] + timedelta(days=1)
             elif previous_day is not None:

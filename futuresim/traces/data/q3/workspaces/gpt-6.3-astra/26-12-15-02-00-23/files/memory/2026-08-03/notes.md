@@ -1,0 +1,27 @@
+# August 3
+
+All 252 rows and all prior prediction files checked. No new IDs, date changes, missing open forecasts or discrepancies. Three more resolved. Fritz (57.2%) and ICRC (37.6%) led, Eala (18.5%) came back against Pegula. +29.14 TW to 1134.30, 36 correct top predictions in 75 scored events. Calibration remains too aggressive for transfer rumors and ambiguous public announcements. Full result verification matches ICRC to its long name. Verified 23 revisions against the harness, all 176 open questions covered. Scanned 2649 local articles, 31 capped searches with 96 hits, 825 remaining. The keys below refer to sources.json. Local article numbers refer to today.py.
+
+## High impact
+
+- 920782. Cricket World with PCB update (20). At stumps after day two, West Indies 344 and Pakistan 266/2, just 78 behind with eight wickets in hand. Babar and Shafique put on 168. See test.py and test.txt. Central simulation has Pakistan 62.3% and draw 22.6%, with draw near 42% on flatter pitch or more substantial rain. Submitted Pakistan 61.6%, draw 24.1%, West Indies 14.3%.
+- 772343. Reuters 872, Irish Times 360, VG and Portfolio (11). Despite weekend reports of shutdown, last Paks turbine in Hungary still operating at about 10% plant output, with water level stabilizing near minimum. July 30 announcement predates this question's window. August 1 update could still qualify. Adevarul, HotNews and Realitatea (11b) say Cernavoda's remaining unit has about five days plus 2 to 4 days with emergency measures according to director Romeo Urjan. That fits Aug 11, though subject to changes in the Danube. Romania 76.9%, Hungary 20.2%.
+- 737715. CZTV, Zhejiang Daily and China News (45). Chinese model projects Aug 8 landfall around southern Zhejiang and northern Fujian. More northerly scenarios remain possible. Wenzhou 27.3%, Ningde 19%, Taizhou 18.4%. Monitor daily.
+- 817209. Al-Monitor (9), Al Jazeera 462. Iranian Foreign Minister indicates bilateral maritime negotiations with Oman near completion. Wider agreement only, no announcement of specific project. Oman 84.9%. 246629. Irish Times 338 documents restart of UAE trade and flights and thaw in relations. UAE 41.2%, Kuwait 28.6% for embargo.
+- 946660. Youm7 and Newsroom Arabic (19) confirm Aug 4 hearing and describe life as maximum for manufacturing and trafficking plus lesser use charge with three-year maximum. Life 53.8%, acquittal 19.6%. 883794. Newsweek, Political Wire (40) final Michigan polling mostly +11 to +16 and implied market probability near 98%. El-Sayed 96.6%. Held Hamilton in Kansas after AP (3). 687277. July manufacturing employment index up from 49.7 to 52.8 (44, Haver, Manufacturing Dive). Lower manufacturing and put financial activities 21.7% for biggest job losses. Check ADP and ISM services.
+
+## Football and motorsport
+
+- 810891. Reports via Sabah (4,4b,4c) of initial Trabzonspor agreement and planned travel Wednesday. President denies completed deal, Saudi reports suggest a major salary gap. Trabzonspor 71.2%. 72574. FirenzeViola (22) says Solomon still prefers Florence, no new bid, West Ham very interested but player disinclined to Championship. Fiorentina 40.6%, West Ham 14.1%. 918938. Moretto via Sport (23) on talks planned and PSG optimism for Torres. No formal offer yet, PSG 82.9% conditional. 222955. Plettenberg via Goal and Sky Germany coverage (35) reports player terms agreed, Lille negotiations ongoing. City 87.3%. Hold on Rodri given disputed terms (42).
+- 754377. Sports Mole, SI, MLS and InterHeron (12). Messi back, Suárez suspended, favorable first match at home. See leagues_cup.py for 30–45% chance to make last eight with four of 18 MLS entrants advancing. Allow some weight for listed date Aug 12, submitted 70% Phase One. 277370. Celtic FC, BBC, Independent (154,154b) confirmed Celtic drew Austrian champions LASK with return leg away. Lower UCL to 57%.
+- 616886 and 628038. CAF and Flashscore (57). Morocco 0–0 Senegal, Algeria 2–0 Kenya, Group A finishes Morocco then Algeria. Updated wafcon.py and goal difference variation wafcon_contrast.py. Nigeria 33.8%, Morocco 26.6%. Most likely final Ghana, Nigeria 13%. Algeria, Nigeria now 8.4%. Check Group B.
+- 259947. MotoGP and Silverstone (46) describe points race, Bezzecchi returning after surgery, 11 different winners in 11 races. Márquez 22.8%, Martín 19.3%, Ogura 18.4% on form since Jerez.
+
+## Tennis
+
+- 855662,372528,891014 and 408930. AS and ORM (134) report Alcaraz training outdoors with increased intensity and stronger hitting, Cincinnati 86.5% for planned return, 13.2% title and 19.5% US Open. Local 454, 288 and 1097. Fritz beat Jódar 7–6 6–4 in DC despite earlier fitness concerns. Fritz 36.1% to go deepest among American men at US Open. Shelton confirms Cincinnati.
+- 229258 and 260735. AFP 288, Al Jazeera 454, 879 and (52). Eala beat Pegula 4–6 6–4 6–0. Pegula has little turnaround time for Canada and weather disruptions. Toronto simulation now 7.1% for Pegula, blended to 8.2%. Sabalenka 24.1%. Reduced Pegula a little at Cincinnati too.
+
+## August 4
+
+Check resolutions, day three in the Test, Dolphin, WAFCON Group B results, Toronto results and withdrawals, US primaries, remaining reactors, Salah, Solomon and Rodri, Leagues Cup, ADP timing, Ye Win Oo, UKAD, Kate departure. No persuasive updates for Shehadeh (0,0b), Sudan (1), Ye Win Oo (41) or Parker (86). Retain search budget by using local articles first and spending in proportion to live market count. Reuse models by QID.

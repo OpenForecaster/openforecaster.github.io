@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Add each run's token counts, model calls and wall-clock time to a trace viewer manifest.
 
-    python3 scripts/build_futuresim_run_usage.py --data-dir futuresim/traces/data/q3 --runs-root <runs>
+    python3 scripts/build_futuresim_run_usage.py --data-dir futuresim/traces/data/q3 --runs-root <runs> [--runs-root <more runs>]
 
-A run in <data-dir>/manifest.json whose folder (its `source_run`) is under --runs-root gets
+A run in <data-dir>/manifest.json whose folder (its `source_run`) is under a --runs-root gets
 
     "tokens": {"main": {...}, "subagents": {...}, "other": {...}}
     "wall_clock": {"seconds": ..., "restarts": ..., "restart_wait_seconds": ...}
@@ -129,7 +129,11 @@ class RunLog:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--data-dir", required=True, type=Path, help="Trace data root (holds manifest.json).")
-    parser.add_argument("--runs-root", required=True, type=Path, help="Folder of runs that the manifest's source_run is under.")
+    parser.add_argument(
+        "--runs-root", required=True, action="append", type=Path,
+        help="Folder of runs that the manifest's source_run is under. Repeat it for runs in more than one folder; "
+        "a run is looked up in each, in order.",
+    )
     args = parser.parse_args()
 
     manifest_path = args.data_dir / "manifest.json"
@@ -172,11 +176,14 @@ def main() -> None:
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def find_agent_dir(runs_root: Path, run: dict[str, Any]) -> Path | None:
+def find_agent_dir(runs_roots: list[Path], run: dict[str, Any]) -> Path | None:
     if not run.get("source_run"):
         return None
-    agents = sorted(path for path in (runs_root / run["source_run"] / "agents").glob("*") if path.is_dir())
-    return agents[0] if len(agents) == 1 else None
+    for runs_root in runs_roots:
+        agents = sorted(path for path in (runs_root / run["source_run"] / "agents").glob("*") if path.is_dir())
+        if agents:
+            return agents[0] if len(agents) == 1 else None
+    return None
 
 
 def read_log(agent_dir: Path, first_day: date) -> RunLog | None:

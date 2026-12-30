@@ -1,0 +1,15 @@
+# Persistent forecasting notes
+
+## Resolution/calibration lessons through 2026-07-04
+- Five early resolutions include four candidate-list omissions and one success: Philadelphia 76ers (Jaylen Brown destination), Dmitry Medvedev (funeral attendance), Utah Jazz (Trey Alexander two-way), versus correct September (football resumption) and Michigan (Cyclospora). Do not pretend the five most obvious outcomes exhaust an open field. Preserve meaningful residual mass; specifically search fresh named alternatives rather than relying on 2025/incumbent information or generic favourite lists. Never force five names to sum1 unless the actual set is exhaustive. A candidate omitted only by the five-name cap can still be live in residual; document that clearly.
+- Summer League participation is not a two-way contract. Actual transaction reports matter; nominal dates do not create signings. Older official tables missing a state outbreak need not disprove better current state-specific data; q633052 Michigan .92 resolved correctly.
+- Completed reports and exact date / source / event windows trump scheduled/live matches and future-dated snapshots. Likewise, F1 sprint/main qualifying is not Sunday race; GDP/jobs/data releases for a previous month are not the required later-month report; an acting/nominated/considered officeholder is not parliament's actual elected successor.
+- Headline lexical matches can be wrong by topic or geography: existing Yemen coalition != newly announced navigation coalition; concessions/fees in Hormuz != joint sea-mine-clearance project; Maysak != Bavi/Noul; US campus investigations != UK nationwide FOI ranking; outgoing player sale != record incoming Premier League fee.
+
+## Workspace operating procedure
+- Date is simulation date, not host OS date. Filter every article by actual `date_publish <= today`; inspect contradictory visible publication lines as well.
+- `market.csv` and `predictions/` are read-only authoritative records. Merge every prediction file chronologically latest-per-qid, including same-day accepted submissions; `market.csv.my_prediction` may be stale.
+- All Python reading archives/records/possibly untrusted data runs with `python -I`, using null-safe `(a.get('title') or '')`, `(a.get('content') or '')`.
+- Every active qid has an effective forecast; unchanged forecasts don't need age-only resubmission. Submit exactly one distribution per call, max five real outcomes, finite nonnegative values, sum<=1. No placeholders or synthetic no-event outcomes for conditional questions; `None` only when criteria truly support it.
+- Reconcile actual accepted tool output and current records, never assume an agent's tool call succeeded. Delegate disjoint scopes; save concise per-day ledgers under `memory/`, not full agent transcripts. At close validate accepted exact equality, all-active coverage, unique qids, names, ranges/sums, then call next_day once. If advance errors, inspect new date archive before retrying.
+- Local-first research, target current results/gates and bright new named leads. Normal days aim ~20 searches; sports-heavy days up to~30 rather than refreshing unchanged long-dated fields.

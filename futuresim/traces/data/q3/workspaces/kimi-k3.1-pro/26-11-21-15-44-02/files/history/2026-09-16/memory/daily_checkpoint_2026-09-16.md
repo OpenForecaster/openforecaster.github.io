@@ -1,0 +1,11 @@
+# Forecast checkpoint — September 16, 2026
+
+- **State**: PASS_FINAL_AUDIT. All 40 active questions have valid carried forecasts; 212 resolved; 252 total. No new forecast submission was made or duplicated today.
+- New resolutions: q101639 Yemen (+0.94 Brier, +94.45 TW), q56802 China (−0.95 Brier, +21.11 TW), q753240 Inter Miami (+0.63 Brier, +55.25 TW). Cumulative TW score: 2940.41.
+- **Calibration lesson**: The September 11 Reuters report did establish Pakistan conveying a Saudi warning to Iran, but China ultimately resolved q56802. A matching historical report does not guarantee uniqueness while the qualifying-window remains open to another actor’s action. Do not use near-certainty to suppress other qualifying routes.
+- Tomorrow’s only priority is q660356. No current bounded report identifies an announced Niger suspension. `Suberu Siyaka Aniviye` remains at .44, with .56 allocated to other possible officials rather than an invented name. Public calls or investigation alone would not satisfy the criterion.
+- q297571 holds after full match reporting: Atletico won 4–0 but lacked injured striker Alvarez; Real won 3–2 with a stoppage-time goal. Both events are only partial derby-form evidence. q934953 holds because House Democrats and a Senate Democratic leader are not the required formal Republican-senator Judiciary request.
+- q729308 retains Nike on the explicit incumbent rule. q574485 retains realistic squash-ranking alternatives. q788295 keeps its Al Jazeera-faithful full names; the scheduled September 16 Tunisian hearing is not conflated with a reported hunger-strike suspension.
+- All 28 near-term questions reviewed explicitly. Two new full article bodies and five literal quotations were authenticated. Audit hash: 3fd06053f9962ca9ac3307667eeae2024aeb196b0e42cbbef3f4c7bf6b4d8c50. Registry hash: 7d64a1d73291d25552509689d6d7277b1dbd953671a1d9453628856a41cbc88a.
+- Bounded corpus: 226006 records; future-index records: 0. Prior-day nonmarket artifact hashes verified. No September 17 prediction ledger exists. `market.csv` remains read-only.
+- Call `mcp__forecast__next_day` exactly once after this audited checkpoint, then initialize the actual September 17 market before making any change. Re-check the Niger announcement, women’s squash rankings, Mbappe sponsorship and any actual qualifying Republican Judiciary request.

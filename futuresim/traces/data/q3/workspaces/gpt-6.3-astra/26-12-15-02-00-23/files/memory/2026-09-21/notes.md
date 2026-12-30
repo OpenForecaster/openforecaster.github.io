@@ -1,0 +1,23 @@
+# September 21
+
+Reconciled the market and 89 previous daily logs. 252 questions, 225 resolved, 27 active and covered. No new or edited titles or dates. Both new results were second choices, with no simulator credit for one former name. TW −18.47 to 4833.99, accuracy 50.8%, Brier skill 0.359. Calibration 128 top matches vs 135.38 expected across 224 forecasted resolutions. Today’s eight revisions and all exports verified against log 90. 19 unchanged. Scanned 2818 articles with 138 matches in scan_news.py and 203 in 2026-09-15/topics.py, followed by topical checks and a historical archive search for swimming and Berlin. Used 2 capped searches (10 hits) on Hungary. 8 left for Sep 22–30. Forecast sensitivities are in updates.py.
+
+## Resolutions
+
+- 224082. Yu Zidi second pick at 39.6%, won 200 IM with a 2:06.10 Asian record. Her improvement across strokes exceeded the forecast.
+- 25611. AJ 364 and Reuters 967 confirm the man charged, Vincent Brown, was formerly known as Vincent Bajinya, our second pick at 21.8%. Official Brier skill −0.18 matches a 0% probability. Keep official figures, note mismatch in resolutions.csv via score_notes.json. Prefer exact current names from the resolving source when possible.
+
+## Revisions
+
+- 423956. Searches 0 and s. Promotions.hu (Sep 20) and Telex (Sep 21) describe three Sep 22 immunity cases for defamation, outside these criteria. The committee action was a 3–3 tie resulting in a recommendation against suspension. Blikk Sep 16 and Független Nemzet Sep 18 cover Molnár saying no formal request yet for Hankó. Hírnavigátor and Propeller are fragments of a single Sep 14 Index story on Fidesz's conditional willingness concerning both Balázs Hankó and Miklós Seszták. No confirmation of an embezzlement vote. Allow later or unreported action. Hankó 39.7%, no qualifying minister 24.8%, Seszták 18.3%.
+- 788295. Times of Israel 250 covers further arrests after protests and singles out Naouar as critical. Largely overlaps AJ yesterday. Small adjustment to 76.1%, no confirmed suspension. Check AJ Sep 22.
+- 300850. AJ 360, Reuters 191/837 and HT 1563. Yu Zidi 2:06.10, 0.40 off world record, ahead of Yu Yiting 2:07.99 and Mio Narita 2:10.40. Healthy, confirmed for Sep 23 400 IM, no 4x200 free relay. Allow partial transfer of her gain over our updated 200 IM estimate. Yu 93.2%, Ke 4.1%.
+- 190556. Reuters 837 (same wire in 191) says Dong Zhihao and Shin Ohashi tied for 100 breaststroke gold ahead of Qin. Dong has won a 200m world title but missed the national trials final, and Qin did not swim that race at trials. The 100m result is consistent with the earlier AFP preview of Qin vs Ohashi. Model uncertainty as to Chinese 200m selection. Ohashi 72.3%, Dong 11.0%, Watanabe 9.0%, Qin 4.0%.
+- 173061. Irish Times 564 confirms Rice, Palmer, Rashford, Mainoo and Livramento out. Garner, Gibbs-White in. Rice matters most. Reuters 964 Spain coaching continuity. Forecast the actual Wembley match on Sep 26, despite Sep 19 in the title. Spain 44.9%, England 27.7%, draw 27.4%.
+- 158157. Irish Times 539 rules out Vale and McGrath with Phillips added. Partial adjustment already made Sep 20. Israel 40%, Ireland 33.5%, draw 26.5%. 246,527,530,918 cover dispute and boycott calls with no confirmed team refusal. 815451. Reuters 907 Dimarco and Cristante replaced by Ruggeri and Ricci, rest of Mancini changes already covered. 205 Mbappé confirmed as captain. Italy down to 19.2%, France 44%. Use actual opening scores Sep 25.
+- 944956. Berlin election result, 260 and 406. Coalition and future backing for bid uncertain. Modest reduction in Berlin chance to 3.7% as an indirect estimate. Munich 63.3%, Rhine-Ruhr 33%. No direct DOSB update.
+
+## Watch list
+
+- 259249. HT 1670 India vs Japan Sep 22 is a team tie, can inform individual form. 807 and 983 Thai player Opatniputh provisionally suspended, unclear individual spot. 889545 no China score located. Check Korea vs Saudi Sep 22. 935351. AJ 380 general campaigning before vote Sep 23. 88025. Watch Dutch sanctions Sep 22. 482 is about US and ICC, 246 concerns football federation only. 133827. 465 British Columbia suing in California does not qualify as a US state plaintiff. 540490 no qualifying direct quote found by text deadline, watch up to Sep 26. 44,48,310 no new Kalshi decision.
+- Check Chanu and Ri preview, Yu Zidi, Tunisia, Korea soccer stage, Sindhu team tie, Netherlands, and Artemis tomorrow. Conserve 8 searches for 9 days. Aim for NASA invitations and current signatories Sep 23, Asian Games 100m Sep 24, DOSB and Baku Sep 25, combined squash finalists Sep 26, China knockout bracket and latest PM or court news. Reallocate if local news suffices. Newest questions and dates via review_day.py.

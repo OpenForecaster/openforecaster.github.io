@@ -1,0 +1,8 @@
+# Late-July parent checks — July 14, 2026
+
+All four records produced genuine changes. Exact source arrays and rationales are in the paired JSON file.
+
+- **q131869:** ICC/Sportstar/Indian Express confirm the July 23 Zimbabwe T20I squad has no Samson. Abhishek and Sooryavanshi are the likely opening pair; Kishan is first-choice keeper, Iyer captain and Tilak Varma vice-captain. The prior Samson probability is removed rather than forecasting a player who is not in the squad.
+- **q249565:** The Economist-relayed report says Zelensky did not back Fedorov's push to dismiss Syrskii. Separate parliamentary reports float Budanov for Defence Minister, not military commander. That reduces Budanov to 0.20 and leaves a real 0.60 probability of other generals or no permanent appointment meeting the required condition.
+- **q872064:** Maharashtra's 105 weather-related deaths since January is not the required July 1 flood/landslide baseline. Its current 12 deaths over July 8-13 include causes needing a stricter classification filter. Assam's reported first-wave toll is three and impacts have widened; Kerala's current Wayanad landslide toll is seven. These support modest changes without pretending an inconsistent media tally is a uniform official cross-state total.
+- **q981188:** Rich Paul says James has all the information and is deliberating. Shams emphasizes Cleveland/Miami/Philadelphia, while rival executives and local reporting still frame Cleveland versus Golden State. Cleveland 0.54, Warriors 0.19, Heat 0.10, 76ers 0.075, Timberwolves 0.045 leave 0.05 for Denver and other live possibilities. No team choice has been announced.

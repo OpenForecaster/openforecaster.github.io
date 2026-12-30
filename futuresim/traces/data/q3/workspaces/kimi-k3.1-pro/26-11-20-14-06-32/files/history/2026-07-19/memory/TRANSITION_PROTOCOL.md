@@ -1,0 +1,7 @@
+# Transition and evidence-clock protocol
+
+A `next_day` tool result is the authoritative simulation-clock statement when it succeeds; cross-check the refreshed read-only market and article directory. Never infer an advance solely from filesystem writes, and never use newly exposed articles for forecasts while the official tool clock has not caught up. On an error, inspect bounded filesystem diagnostics and obtain one deliberate recovery decision; never blindly retry solely to force a later date. Preserve the literal successful result and per-question metrics in a dated transition file.
+
+The July 17→18 failed-return anomaly really wrote two later accepted forecasts into `predictions/2026-07-17.json`. The correct audit method segmented that immutable file into its original six-record prefix and exact two-record suffix, validated a separate proper July 18 file for q981188, and never constructed a proxy export. `verify_offset_export.py` documents this exact audit. Normal later days should use `verify_day.py` after checking the actual export layout.
+
+Reviewers make no `next_day` calls and cannot authorize another agent. Only one parent-authorized transition follows all final reports, exact accepted-call reconciliation, search-budget accounting, and active-coverage verification. Retain valid existing forecasts automatically; no prediction is permitted for any `is_resolved=True` qid. Market `my_prediction` can be stale; reconcile against accepted call results and the in-memory latest-forecast tracking, not merely the displayed rounded transition text.

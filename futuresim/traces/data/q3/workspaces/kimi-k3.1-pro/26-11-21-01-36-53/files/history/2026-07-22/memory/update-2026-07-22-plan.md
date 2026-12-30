@@ -1,0 +1,9 @@
+# July 22 operational plan
+
+- Open **204 active /48 resolved /252 lineage /28 dated files**, all active questions covered. No July 22 archive yet. q872064 truth Assam, Brier +0.57/TW +20.87; cumulative TW 697.83. Do not resubmit it or any other resolved qid.
+- Two questions explicitly flagged as resolving July 23: q131869 (India's first T20 half-century) and q149811 (national wildfire emergency). Exact criteria/source gates control.
+- Sports owned q131869,q617889,q981188,q45561,q875467. Check official XI/scorecard versus practice, actual Vozinha move, LeBron deleted press-link evidence/current official decision, gymnastics roster/status, and official Rogers signing/remaining highest-fee horizon. Accepted file `accepted-2026-07-22-sports.json`.
+- Event owned q339902,q149811,q126882,q107175,q971524,q202511. New Houthi claim of attacks on two Saudi tankers is escalation, not itself direct US participation. Myanmar president Min Aung Hlaing's Thai itinerary != military chief Ye Win Oo's first overseas visit. Accepted `accepted-2026-07-22-near.json`.
+- Focus field owned q685197,q883794,q238968,q33659,q946660. Fresh AJK election analysis, current primary evidence, Infantino UN speculation versus actual first straw-poll field, physical Shehadeh archive confirmation, precise Sarah Khalifa court/charges evidence. Accepted `accepted-2026-07-22-fields.json`.
+- Parent other material current-source/dependency audits, especially Rogers-related cross-question links. No off-desk writes, no native web, no prediction/market edits. Date-capped search/local evidence only.
+- Merge actual accepted desk records only; assert disjointness, exact archive equality, valid names/outcome counts/probabilities, all 204 active coverage. Advance once only after successful close. Expected 29 dated prediction files after first accepted July 22 submission.

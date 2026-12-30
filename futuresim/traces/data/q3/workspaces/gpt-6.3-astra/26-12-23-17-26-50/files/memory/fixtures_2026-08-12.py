@@ -1,0 +1,30 @@
+"""Aug 12, 208 and 483. Messi return uncertain. Suarez banned all six games. Messi and De Paul played (111,111n). Fixtures from 111f, 102k. All team strengths, probabilities,
+and margins below are forecasting assumptions. Future results can replace draws."""
+import numpy as np
+from itertools import product,combinations
+from math import prod
+from collections import Counter
+
+def mls():
+ def points(win,draw):return [(3,win),(1,draw),(0,1-win-draw)]
+ for w in (-.18,-.12,-.06,0):
+  # Nashville at DC, Miami vs Columbus, Nashville vs Miami,
+  # Nashville at Red Bulls, Miami at Philadelphia. Include a shared strength shock.
+  games=[[(1,1.)],[(1,1.)],points(.395-.7*w,.243),points(.43-w/3,.245),points(.61+w,.22)]
+  leads=ties=wins_tied=rev=0.
+  for draw in product(*games):
+   p,pr=zip(*draw)
+   n=(p[0],p[2],p[3])
+   m=(p[1],{0:3,3:0,1:1}[p[2]],p[4])
+   a=(39+sum(n),12+n.count(3));b=(37+sum(m),11+m.count(3))
+   # League uses wins followed by goal difference (+21 vs +13).
+   leads+=prod(pr)*((a>b)+.97*(a==b))
+   ties+=prod(pr)*(a[0]==b[0])
+   wins_tied+=prod(pr)*(a==b)
+   # NE 29, only a perfect 4 wins can beat 39 and 37 with a head-to-head to play.
+   # 41 points and 13 wins must edge both. Chicago max 35.
+   c=(41,13)
+   rev+=prod(pr)*(.47*.54*.44*.39)*(c>max(a,b))
+  print('Nashville leads Miami',w,round(leads,4),'tie',round(ties,4),'tied after wins',round(wins_tied,4),'NE est',round(rev,5))
+
+if __name__=='__main__':mls()

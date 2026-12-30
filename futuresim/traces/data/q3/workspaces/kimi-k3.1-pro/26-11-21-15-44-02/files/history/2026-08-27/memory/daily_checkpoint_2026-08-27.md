@@ -1,0 +1,36 @@
+# Daily checkpoint — 2026-08-27 (post-audit, pre-transition)
+
+## Market reconciliation, receipts and coverage
+
+- The refreshed market contains **252 total / 88 active / 164 resolved** questions. Newly resolved q162316 (**Liverpool**), q450664 (**Chelsea**) and q876325 (**Manchester City**) were removed from the active registry; no new active questions appeared. Destination truths inform related fee research but do not reveal transfer amounts.
+- Initialization verified the frozen August 26 closure and nonmarket artifacts, carried **88 valid active forecasts**, and created a **19-question near-term review scope** for nominal resolution dates August 28–September 6. Initialization registry SHA-256: `ec2b0e878ec7bd5f942293a614a760bae9104f02a9a68fbd19ebb7a2d05aff26`.
+- Every scoped question received a fresh bounded local-corpus review and an explicit parent rationale. The other 69 active forecasts remain valid carryovers. The external-news quota remains exhausted and was neither retried nor circumvented.
+- Genuine `predictions/2026-08-27.json` contains **exactly four accepted receipts**: q120116, q921981, q875467 and q790870. Receipt-ledger SHA-256: `113fe4ec4ab300598ebf76be20f08fc04fc704ae2f7883fba989ddf67b3401fd`. Registry after strict receipt reconciliation: `bbc1a49871634e09a71f5a703857901a902d39decedce68d816b1e826cb26f41`. The remaining **84 active forecasts are unchanged** from August 26.
+
+## Four material updates
+
+- **q120116 Norway’s reigning monarch at the beginning of August 29:** Harald V **`.565`**, Haakon VIII **`.435`** (was `.91`/`.088`). The palace now describes the 89-year-old king’s condition as “very serious” after deterioration during hospital treatment for a bloodstream infection. Haakon and Queen Sonja withdrew from all engagements; the prime minister cancelled a Germany trip; the parliament president cut short an Iceland visit; bishops returned to Oslo. These signals sharply increase near-term mortality risk, but Harald remains legally sovereign while alive and has ruled out abdication. Regency itself is not accession.
+- **q921981 Kremlin-announced SCO bilateral on Ukraine:** Recep Tayyip Erdoğan **`.30`**, Narendra Modi **`.24`** (was `.19`), Xi Jinping **`.17`**, Sadyr Japarov **`.055`**, Masoud Pezeshkian **`.03`**, with `.205` residual. India has now formally scheduled a Modi–Putin SCO bilateral, and Putin hoped it would take place on the sidelines. However, the complete report centers bilateral trade and economic cooperation, not explicitly Ukraine, and is not a qualifying Kremlin Ukraine-war announcement. The increase is therefore deliberately modest.
+- **q875467 highest Premier League incoming transfer fee:** Bradley Barcola **`.36`**, Enzo Fernández **`.35`**, Morgan Rogers **`.20`** (was `.92`), Elliot Anderson **`.015`**, with `.075` residual. Rogers’s completed £117m British record remains authenticated. Liverpool and Manchester City are now disclosed destinations for Barcola and Fernández respectively, but fee uncertainty remains material: Barcola’s report separates just over €116m guaranteed from an approximately €140m add-on package, while Fernández’s £120m figure was Chelsea’s prior valuation rather than an authenticated final fee. Al Jazeera’s post-window completed-transfer reporting and fee basis remain unknown. Neither a package nor a valuation is treated as confirmed payable consideration.
+- **q790870 Iran-linked Treasury bank designation:** Bank of China **`.035`** (was `.008`), Industrial and Commercial Bank of China **`.025`**, China Construction Bank **`.015`**, Bank Muscat **`.025`**, Emirates NBD **`.018`**, with `.882` residual. Fresh full-body reporting says the US threatened an unspecified “major financial institution” over dealings with Tehran and explicitly discusses action against a major Chinese bank. This supports a conditional China-bank reweighting, **not a claim that any designation has occurred**. A large residual remains for no qualifying designation or a different institution.
+
+## Fifteen near-term holds and literal guards
+
+- **q127253 Gabriel Jesus / q20480 Martinelli:** no new official permanent destination. The Martinelli search returns only the already-incorporated August 25 Al Hilal report, whose terms were unfinished.
+- **q205592 FAO:** no August category-price release or September FAO release was found.
+- **q224345 haze:** 3.4 million Indonesians face respiratory risk and schools have closed, but these severe effects and official firefighting are not a formal September 1–5 state-of-emergency declaration. The president also expressed hope that fires could be controlled within one to two weeks.
+- **q2260/q409386 Sydney:** no fresh elite men’s or women’s field information was found in the bounded search.
+- **q284913 La Liga / q568969 Betis–Madrid scorer:** no fresh result or lineup evidence supersedes yesterday’s modest updates or establishes a future opening scorer.
+- **q335239 Raam / q591807 Ghana:** no qualifying Raam second-slate announcement or Ghana coaching appointment was found; bounded silence is not proof of silence elsewhere.
+- **q490094 Ebola:** the UN’s severe national outbreak and funding report does not identify the province required by WHO’s future September 10–16 weekly assessment.
+- **q668636 Monza / q79046 Villa–Arsenal:** no new race-order or team-availability evidence warrants repricing.
+- **q673971 MAGA Inc.:** no new state-specific advertising commitment with the required announcement and FEC backing was identified.
+- **q712131 Gaza:** Katz’s renewed threat concerns evacuation from particular kite/balloon launch areas or neighborhoods. Smotrich’s named plan concerns Judaization of the Negev and Galilee. Neither is a named September plan to remove Gaza’s entire Palestinian population; localized proposals are expressly excluded.
+
+## Validation and transition state
+
+- Date-capped corpus: **170,552 eligible records**, **94 future/undated records excluded at initialization**, **0 future-index records**. Search output is discovery only; all material changes use complete source bodies and literal passages.
+- Parent review: **PASS**, all **19** scoped qids, four proposed changes and 15 explicit unchanged forecasts. **10 complete source bodies / 21 exact literal quotations** were verified directly against SQLite. Parent-review SHA-256: `0b33de2e909382cef9831eb67e83024232f9cc0c8bb151456d0dc381548b5534`.
+- Daily Beast bodies containing concatenated unrelated stories were handled by authenticating the exact Harald passage and using the directly relevant URL, not unrelated headlines or duplicated bodies as independent corroboration.
+- Shared auditor SHA-256: `cee3d554dbb524c685b78e6e78803646f2f334498c5db7e97d5c1983643e5534`. Final general audit: **PASS**, exactly **4 actual receipts / 4 material changes / 84 unchanged active forecasts**. Audit SHA-256: `ed9f4da925a348cd7fab55e06dfbbe90bc8e8544c855408b28b158a8e4685618`.
+- No `next_day` call has occurred today. Before the one permitted transition, a one-shot August 27 closure must verify market counts, all 88 active distributions, exact receipt equality, every unchanged carried prediction, all 19 near-term rationales and sources, corpus caps, frozen August 26 artifacts, and absence of August 28 ledger/articles. **The closure artifact does not yet exist at the time of this checkpoint.**

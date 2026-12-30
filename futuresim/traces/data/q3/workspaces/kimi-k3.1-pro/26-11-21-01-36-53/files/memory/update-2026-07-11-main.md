@@ -1,0 +1,42 @@
+# July 11 main-desk review
+
+Evidence cutoff **2026-07-11**. July10 closed with exact13-unique-qid validation and one advance. Open **230 active,22 resolved,230/230 covered,252 lineage qids,17 prediction files**.
+
+## Resolution feedback (never edit resolved records)
+- **q457239 truth Argentina**. Argentina .80/Switzerland .20,Brier **+.92**,TW **+73.51**. Correct favourite preserved before an actual quarterfinal result.
+- **q66613 truth Zhejiang**. Last forecast Zhejiang .49/Fujian .40/Guangdong .025/Hainan .003/Guangxi .002,Brier **+.58**,TW **+18.28**. The NMC northern-track flip helped without claiming an achieved landfall before the report.
+- **q846335 truth Linda Noskova**. Muchova .54/Noskova .46,Brier **+.42**,TW **-1.46**. Wrong final-day favourite but an informative non-extreme two-player distribution retained strong positive Brier.
+- **q902592 truth Khosla Group**. Mittal/Grousbeck .48/Khosla .32,Brier **+.31**,TW **+7.42**. Reporting had identified front-runners,not NFL approval;keeping Khosla a substantive second option helped.
+- Cumulative metrics:22 resolved,accuracy4.4%,BrierSkill .030,TW **209.73**.
+
+## Operations and ownership
+- All active questions retain effective forecasts;do not age-only refresh. Current-news triage saved213 candidates in `news-priority-2026-07-11.json`. Verify actual publication timestamps and results before using.
+- July12 gates:q742225 WimbledonSinner–Zverev final and q897546 GermanMotoGP Sunday main race. Sports desk owns them plusWorldCup/post-quarterfinal/sports/awards,races and cricket;scope subsequently extended to the distinct hard-court q443143,q608158,q260735,q855662 only. Near desk owns q362674,q666563,q803035,q442417,q107175,q339902,q872064,q149811.
+- Parent owns market capitalisation/LeBron/transfers/appointments/institutional and other nondelegated material leads,final manifest and close audit.
+## Near/events reconciliation
+Near desk reviewed8/8 scoped questions with9 searches and made **zero submissions**:nothing met the material-change threshold. q362674's TrumpTN9 gate remains **BrentTaylor .75/ToddWarner .14/CharlotteBergmann .02/JeremyThompson .01/KevinYoung .005** with no actual endorsement. q666563'stalks occurredJune30despiteJuly1–2 publication,so they fail the actualJuly1–15 and Reuters/KCNA gate;retainLiuHaixing .42/CaiQi .20/WangYi .14/WangWentao .07/WangYajun .04. q803035 retains the parent-corrected NY .60 prior,not BGOV'ssupersededenactment inference. NoqualifyingNoulmainlandlandfall,newRedSea coalition,July22–29USproxy strike ornationalwildfireemergency was found. q872064 retainsGujarat .28withoutaddingincompatible generic/June/cause totals. All8latest-per-qid forecasts match.
+
+## Parent research and accepted updates
+- **q329053 accepted:** July11 contemporaneous market-value roundup visibly published15:25AbuDhabi reports **Nvidia $5.109tn,Apple$4.631tn,Alphabet$4.332tn,Microsoft$2.860tn**,ranking unchanged. Nvidia widened its lead over Apple by roughly$478bn/10.3%,versus about5.8%onJuly9. Accepted **Nvidia .84/Apple .125/Alphabet .025/Microsoft .005**,sum .995. Six days remain and a relative double-digit swing remains possible;this is not treated as settled.
+- **q981188 accepted:** RichPaul onJuly11 explicitly says he does not yet know James's team and there is no update;alleged'done deals'are unconfirmed hearsay. CurrentKalshi market reporting nevertheless provides new relative calibration:Cleveland48%,Miami22%,GoldenState15%,Philadelphia11%,withCleveland leadingandGSWhigher than our prior. Blend with authoritative team-reporting rather than copy the market:**Cleveland .44/Miami .225/GoldenState .12/Philadelphia .12/Minnesota .025**,sum .930,residual .070 forDenver/other actual teams. No public choice has occurred.
+- **q617889 accepted:** July10 AfricaSoccer reportsCearáinterest,but talks are explicitly exploratory and just-over-50%scoping,not a completed move. OGlobo/Record/Marca still support advancedInterMiami discussions. Modestly liftCearáto .065 and reduceInterMiami to .57;retainAvaí .075/Athletic-MG .025/SportRecife .025,sum .760. No signing,official announcement or negotiation-is-resolution inference.
+- **q846721 no-op:** Infobae confirmsRochaMoya is on leave and Congress designated**YeraldineBonillaValverde** interim;latest distributionalreadygivesher .93/Rocha .07. The new investigation report does not changeAugust21officeholderexpectations.
+- Priority no-ops:q934953 Election Assistance Commission firings are not aSeptember Republican request to investigateDonaldTrumpJr's foreign business;q882554 Delcy's Foxinterview/permission anecdote is not a completedformalgovernment-opposition agreement to overhaul a branch;q490094 a US humanitarian worker testing positive does not identifyWHO's requiredSeptember10–16 weekly-surge province;q934/q970/q238 currentUSbody/UNSC headlines concern other offices and metrics. No materialupdates.
+
+## Sports reconciliation
+- Sports desk reviewed **37/37 active scoped qids**,with **14 targeted searches**; **12 material updates accepted** and exactly matched to actual prediction records,with **25 deliberate no-ops**, **0 failed submissions** and **0 duplicate sports writes**. Detailed accepted payloads,timestamp-valid evidence and exact retained distributions are in `update-2026-07-11-sports.md`.
+- Tomorrow's unresolved Wimbledon final remains **q742225 Sinner .79/Zverev .21**. No champion is claimed before Sunday's actual final. German MotoGP **q897546** concerns the Sunday main race,not the completed sprint: Marc Márquez has pole and the sprint win, while Bezzecchi's fracture/withdrawal is priced; accepted **Marc .66/Alex .10/Di Giannantonio .075/Ogura .06/Raul Fernandez .04**,sum .935.
+- England's completed **2–1 AET** win over Norway and Bellingham's brace were incorporated without inventing an Argentina completed score or scorer. q457239 established Argentina's advancement;targeted searches did not yield a timestamp-valid completed score/scorers report. World Cup paths and scoring questions were updated separately.
+- Accepted World Cup distributions: q439898 Argentina .55/England .45; q241292 France .325/Spain .315/Argentina .225/England .135; q201629 Mbappe .42/Messi .375/Kane .075/Bellingham .07/Dembele .04; q581542 Mbappe .32/Messi .32/Dembele .115/Bellingham .12/Haaland .02.
+- Haaland is eliminated on seven goals while Mbappe/Messi have eight;Dembele's Ballon d'Or/Boot identity is not confused. Tour stage8 winner Merlier informs future flat stage11,q24813,without claiming stage11 finished. AP's Iván Herrera injury-replacement report removes Ohtani from q607314 All-Star Game MVP candidates;there is a large genuine field residual.
+- Alcaraz's Montreal withdrawal and Noskova's Wimbledon title update distinct future hard-court fields without treating Cincinnati as medical clearance or fabricating Noskova's DC entry. q443143 retains its prior as no verified Noskova DC entry was found; q855662 accepted Cincinnati .65/US Open .18/DC .01/Los Cabos .005.
+
+## Parent final reconciliation correction
+- q592683 is the **third-place playoff winner among semifinal losers**,not a title/semifinal market. The stale June24 open-field sum .295 had a .705 residual after only four teams remained eligible. With SF qualification weights France .44,Spain .56,Argentina .45,England .55 and approximately balanced loser-vs-loser playoff matchups,reallocate across **only those four real teams**: accepted **Spain .30/Argentina .265/France .24/England .195**,sum **1.000**. Argentina's playoff-qualification weight correctly uses its **.45 semifinal-loss** probability,not its .55 probability of advancing. FIFA's actual July18 result governs;all unlisted teams are impossible and no synthetic answer was invented.
+
+## Exact close
+- Expected updates reconciled: **16 unique qids = 3 initial parent + 1 parent reconciliation + 12 sports**. Near desk made0 writes. Accepted manifest and actual`predictions/2026-07-11.json`match exactly;latest-wins lineage covers every active qid. Total targeted searches today: **27** (parent4+near9+sports14). No `market.csv`or prediction record was edited;no resolved qid was resubmitted.
+- Validator output: `CLOSE PASS date=2026-07-11; accepted=16; daily_unique=16; active=230; covered=230; lineage=252`. There are **18 dated prediction files**,and each distribution has1–5 real outcomes with sum<=1. Tomorrow gates retained/updated as above. Advance exactly once only after this close audit.
+
+
+

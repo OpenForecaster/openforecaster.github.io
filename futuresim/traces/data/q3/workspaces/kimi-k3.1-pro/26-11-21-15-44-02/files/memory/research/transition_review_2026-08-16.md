@@ -1,0 +1,9 @@
+# August 16 transition and current-day record
+
+Actual simulation date is **2026-08-16**, established by one genuine `mcp__forecast__next_day` call after August 15's 21-file raw closure PASS had been read back and all 21 current, 24 historical and 21 August 14 raw hashes recomputed. Authenticated August 15 closure SHA: `66561c15054029e41681dfec8de30ffa11c7f8bde43b3f0791f370dd051908f0`.
+
+Before using new-truth results to form an active update, membership was read from current `market.csv`: **252 unique / 134 active / 118 resolved**. Exactly **279786, 616886, 969395** left active. The 137 August 15 rows were filtered through actual membership to create 134 covered forecasts, SHA `772642aa141a7a47823a9b882383fdc96540c5180e91f7bcf33983f1eafec6e0`; no added uncovered active question and no resurrection of a resolved question. `scope_2026-08-16.json` contains 11 actual imminents through August 18 plus carried q875467 = 12.
+
+The arrival tool reports resolved Arsenal (Shield), Cameroon (WAFCON) and Scottie Scheffler (St Jude), with cumulative **18.7% accuracy, .108 Brier skill, TW 1515.78**. Its St Jude scoring view displayed rounded Sungjae .10/Aberg .06; this is not a license to change the actual exact forecast ledger's .105/.055. Arrival results are histories, not newly acquired permission to alter another active question.
+
+**No later next_day call has occurred since arrival on August 16.** This closed transition is preserved. Current scope review, empty-receipt merge/audit and typed validation are recorded separately and do not manufacture an external-agent review claim. All 134 active forecasts continue from the actual membership initialization; no forecast was submitted today because zero material updates were supported. Raw-file closure guard remains pending at document time.

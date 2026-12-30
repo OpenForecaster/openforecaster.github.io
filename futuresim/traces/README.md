@@ -13,12 +13,30 @@ Each root contains a manifest, per-day raw trace shards, workspace history, and
 summary overlays. The day shards are gzip-compressed
 (`runs/<agent>/<run>/<date>.json.gz`) and the viewer decompresses them in the
 browser. Q1 is generated from `official_runs_complete` with
-`scripts/build_futuresim_official_trace_data.sh`. Q3 is generated from the 20
-leaderboard runs in `clean_runs_Q3v8` with:
+`scripts/build_futuresim_official_trace_data.sh`. Q3 is generated from the 25
+leaderboard runs, 23 of them in `clean_runs_Q3v8`, with:
 
 ```bash
 scripts/build_futuresim_q3_trace_data.sh
 ```
+
+GPT 6.3 Astra's two runs are not in `clean_runs_Q3v8` yet. Both ran in one go
+in `exa_runs_Q3v8`, with the Haiku 5.5 answer matcher where every other run had
+DeepSeek V3.2, and the leaderboard scores them from copies rescored with
+DeepSeek V3.2 (`exa_runs_Q3v8_rescored_deepseek_v32`). The script puts each
+of them together in a temporary folder of links, its agent folder from where it
+ran and its scores from the rescored copy, so the viewer's trajectory chart
+shows the leaderboard's scores. Their harness states the first day a second
+time ("Simulation advanced to 2026-06-24") ten minutes into it, and the first
+prompt's day is never taken to be before the run's start.
+
+In a Claude Code transcript the day changes at the result of a `next_day`
+call ("Day advanced to <date>"). The same sentence quoted anywhere else, in a
+note the agent reads back or in the summary a compaction writes, can only move
+the day forward. Kimi K3.1 Pro keeps notes on its day transitions, and before
+this rule a note read back on a later day put that day's work under the note's
+day; it also moved 822 entries of Inkling 2 Small r00, whose day text was
+redone for the 24 days that changed.
 
 That one script writes the shards, the workspaces and the summaries. Q3 starts
 on `2026-06-24` and caps raw text fields at 10,000 characters, as Q2 does. It
@@ -46,7 +64,9 @@ differs from Q1 and Q2 in seven ways:
   over the cap, with search results and article scans: GPT 6.1 Sol r00 (209 MB
   in files under 1 MB), GPT 6.1 Sol r01 (260 MB) and GLM 5.3 Flash r05
   (30.06 MB). Two more lose one file each, an article database of 1.4 GB
-  (Gemini 4 Carbon r00, Gemini 4 Neon r01). A run's workspace manifest records
+  (Gemini 4 Carbon r00, Gemini 4 Neon r01), and Kimi K3.1 Pro loses the article
+  scans over 1 MB of r01 (four files, 20.6 MB) and r03 (one, 1.3 MB). A run's
+  workspace manifest records
   the count and size of everything that was
   left out under `data_files_left_out`, and the viewer shows that next to the
   file count. Markdown is exempt because most agents write their notes in it,
@@ -66,8 +86,9 @@ differs from Q1 and Q2 in seven ways:
   run's `model_calls` says how many requests to the model each of the three
   made, the ones that compact the context included. Claude Code logs such a
   request as a marker without its tokens and reports them only in the total a
-  process prints when it exits. Three runs had compactions in a process that
-  was stopped before that (Claude Opus 5.5 r00 and r01, Inkling 2 Small r00):
+  process prints when it exits. Six runs had compactions in a process that
+  was stopped before that (Claude Opus 5.5 r00 and r01, Inkling 2 Small r00,
+  and all three Kimi K3.1 Pro runs, with 40 to 75 each):
   their `tokens` leave those compactions out, and `uncounted_compactions` says
   how many they are and how many tokens of context they summarised.
   `scripts/build_futuresim_run_usage.py` reads all of it from the session logs
@@ -82,13 +103,15 @@ differs from Q1 and Q2 in seven ways:
   its end.
 - Each run's entry also has `wall_clock`, from the same script: `seconds` is
   the time from the run's first log record to its last, without the gap before
-  each restart. Five runs were interrupted and restarted in a new session (GPT
-  6.1 Sol r00 and r01 twice, DeepSeek V4.1 Flash 1017 r00, r01 and r02 once).
+  each restart. Six runs were interrupted and restarted in a new session (GPT
+  6.1 Sol r00 and r01 twice, DeepSeek V4.1 Flash 1017 r00, r01 and r02 and
+  Kimi K3.1 Pro r01 once).
   Their folders hold nothing between the last record before a restart and the
   restart's first record, when the run was stopped or doing work on a day that
   the restart redid, so that gap is not counted; `restarts` and
-  `restart_wait_seconds` say how many there were and how long. No run is
-  silent for more than eight minutes anywhere else.
+  `restart_wait_seconds` say how many there were and how long. Elsewhere no
+  run is silent for more than eight minutes, except Kimi K3.1 Pro: its longest
+  silences, which are counted, are 13 minutes (r01), 8.5 (r02) and 10 (r03).
 - The agents ran in a sandbox (`/agent/workspace`) on a shared cluster, so a
   cluster path in their tool output belongs to someone else's job. The build
   passes `--hide-host-paths`: a line of tool output that names a cluster path
@@ -129,8 +152,8 @@ stays below GitHub Pages' 1 GB limit. After generating new summary overlays, pla
 `data/q2/summaries/`, align their dates and `trace_path` values with the Q2
 manifest, and refresh `data/q2/summaries/index.json`.
 
-With all three periods the built site is about 483 MB, of which the day shards
-are 323 MB (Q1 60, Q2 116, Q3 147) and the Q3 workspaces 66 MB. GitHub Pages
+With all three periods the built site is about 665 MB, of which the day shards
+are 413 MB (Q1 60, Q2 116, Q3 237) and the Q3 workspaces 149 MB. GitHub Pages
 allows 1 GB, which its deploy step counts as 1,073,741,824 bytes. Check the
 size of a Jekyll build before adding more trace data.
 
@@ -159,7 +182,8 @@ Every build leaves these out of the traces. The rules are in
   becomes `/Users/[redacted]/…`, in commands and messages as well as in output.
   The simulator's own checkout, `/fast/<name>/forecast-sim`, loses it the same
   way; Python names that path in every traceback that passes through its
-  packages.
+  packages. So does the same checkout under the home folders,
+  `/lustre/home/<name>/forecast-sim`, which two Kimi K3.1 Pro runs looked into.
 - In a row of `ls -l`, an owner or group that the cluster knows by name
   becomes `[redacted]`. Numeric ids, `root` and `nobody` stay.
 
@@ -183,7 +207,7 @@ workspace files are not in the zip.
 The "Download all <period> traces" button in the page header does the same for
 every run of the selected period (`futuresim-<period>-traces.zip`): one
 `README.txt` that lists the runs, then a folder `<agent>-<seed>/` for each run
-with its `run.json` and `days/`. The zips are 148 MB for Q3 (505 MB unpacked),
+with its `run.json` and `days/`. The zips are 237 MB for Q3 (809 MB unpacked),
 117 MB for Q2 (521 MB) and 61 MB for Q1 (241 MB), and the browser holds the
 whole zip in memory until it is saved. Only one zip is made at a time, so both
 buttons are off while either one works.

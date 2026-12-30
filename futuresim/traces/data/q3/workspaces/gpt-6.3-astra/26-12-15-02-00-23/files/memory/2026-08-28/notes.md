@@ -1,0 +1,34 @@
+# August 28
+
+All 252 rows reconciled with 65 earlier daily logs. No new or edited questions and no discrepancies. All 86 active questions covered. Submitted 21 revisions and verified the official receipts and exports of 86 forecasts, 21 revisions and two resolutions. New favorites are Bank of Ningbo, Atlético Madrid for Gabriel Jesus and the Netherlands for the Ramallah mission. Screened 2,698 local articles, 267 initial matches, then read relevant reports and some older stories. Article numbers below refer to the August 28 archive with zero-based indexing. Search keys in sources.json, 13 searches with 49 results, 165 searches left for the next 33 days. Use local articles first.
+
+## Results and calibration
+
+Haakon VIII was correct in the final forecast but long-held support for Harald V cost 77.39 TW. Erdoğan was the counterpart, not Xi or Modi, costing another 0.87. TW is now 3104.14, down 78.26. Mean market skill 0.253. 92 of 165 scored favorites correct vs 102.84 expected. 22/30 in the 90%+ bucket, which averaged 95%. Treat near-certain probabilities carefully. In particular, avoid relying on multiple versions of one report as independent confirmation. A seemingly obvious status quo can be undermined when an unusually specific question indicates a new development.
+
+## Politics, public affairs, health and law
+
+- 76365. CBS 2128. The Ninth Circuit ruled against Kalshi on Aug 28, before the window starting after Aug 31. Earlier Nevada ruling ineligible. Sixth Circuit argued consolidated Tennessee and Ohio cases July 30 with skeptical questioning per National Law Review and Forbes (39). Fourth Circuit argued Maryland May 7 with mixed reaction per Bloomberg Law, InGame and DeFi Rate (39b). Aug 13 CBS Baltimore 1507 confirms latter pending then. See appeals.py varying opinion timing and conditional probability of states prevailing. Sixth 50.9%, Fourth 42.8%.
+- 88025. Times of Israel 71,98 cites threats against UK officials in Kiryat Gat following Dutch and earlier Spanish removals. DutchNews and Volkskrant (65b) confirm a Dutch representative from Ramallah was affected, but the decision concerns the Gaza coordination center and departure orders were disputed. The Dutch settlement ban takes effect Sep 22. New leading candidate Netherlands at 37%, Ireland 18.6%. Consulates in Jerusalem differ from Ramallah offices. No qualifying September revocation yet.
+- 335239. Ynet (20) confirms Abbas was empowered to appoint in the top five, calls Segalovitz talks close and the second slot expected. No announcement yet, Taha still possible. 81.8% Segalovitz. 712131. Smotrich exploration of Feiglin merger after Ben Gvir rebuff, struggling in polls (37,53,431). Prior Negev and Galilee rollout (120) already included. Only modest increase to 47.9%. No qualifying announcement seen.
+- 174389. Ratcliffe's negotiation push (408) plus Erdoğan as SCO interlocutor raise Turkey modestly to 23.5%. No specific proposal identified. Switzerland still leads. 673971. MAGA Inc itself announced Vance in Sterling Heights with Mike Rogers Aug 31 per CBS 2103. Event is separate from ad commitment but reinforces earlier reporting on Michigan plans. Up to 36.7%.
+- 790870. Trump hints Chinese banks could be next (188,76). Banque Misr UAE proposal to cut off banking access dated Aug 28 (86), before Aug 31 window and subject to public comment. No specific named Chinese target. Bank of Ningbo only 6.1%, leave substantial probability for other institutions.
+- 490094. AP 1986 reports two newly affected zones both in North Kivu, 60 in total. Ituri still the cumulative center (210). North Kivu 53.7% given the question about a weekly surge, no mid-September assessment yet. 224345. BNPB via The Star, Bernama, Borneo Post and CNA (43), AFP 460. Indonesia exposure now over 5m and six hazardous locations including 835 in Pekanbaru. Malaysia Sri Aman at 211, highest regional alert, some 21 locations unhealthy. A formal national declaration for at least one locality is necessary. Narrow Malaysia lead 50.9% to 46.2%.
+
+## Football
+
+- 20480. ESPN and Globo (0) report player agreement for four years and exchange of drafts with price near €65m. Al-Hilal 97.8% conditional on a transfer. 127253. Moretto via El Desmarque and TuttoNapoli (9) describes an offer of Jesus to Atlético independent of Álvarez, plus player contacts. Asking price €18–20m. No accepted bid. Napoli still requires another sale. Atlético 34.7%, Everton 24.7%, Napoli 22.2%. Reports likely overlap.
+- 875467. Sky and Mirror (41) suggest prior £120m price may now need to be surpassed and Chelsea could ask £130m. Mail and Echo (41b) confirm reports of £100m plus £20m bonuses for Barcola. Fees.py uses scenarios, estimated 64.5% for Fernández, moderated to 60.4% due to conflicting reports and possible differences in bonus accounting. Check Al Jazeera Sport after close.
+- 546622. Catch-up from SportBusiness Aug 21 (45). Standard Chartered renewal window elapsed without offer and reported advanced discussions with other brands. Liverpool.com cites Mail saying Amazon not currently contemplated despite Bezos. Neither Borson's speculation nor minority investment names a new brand. Incumbent down from 38.1% to 11.7%, leave most weight unassigned.
+- 487575,5814. AJ 643,1025,1582 City 4–1 Palace with Cherki and Haaland doubles, AJ 642 Forest paid a reported £45m for Delap after poor start. football.py applies modest changes. City to 43.3% at United. Villa 42.6% vs Forest. No change Villa v Arsenal yet.
+
+## Other sports
+
+- 2260,409386. Canadian Running preview (1) says Lemma has only one 2026 start, a DNF, and Gebrhiwet is debuting after an elite half marathon. Cheptai second-fastest woman entered. Jepchirchir still without a race in 2026. Updated sydney.py. Simbu 25.9% and Jepchirchir 32.1%, debutant Gebrhiwet now in top five over Lemma.
+- 971366. Reuters and AFP 307,465. Second Test innings 4 wickets for Robinson, 3 Archer, 2 Tongue, none Atkinson with Imam unable to bat. England in control, series may be clinched before third Test. cricket.py allows more rotation. Robinson 30.7%.
+- 30434,695205. Hindustan Times 862,1034. Pathirage 92.07 in Zurich for 11th win in 12 in 2026, Peters 86.93. Chopra missed meet but qualified for Brussels. throws.py increases Pathirage for Budapest to 41.5% and for Asian Games to 62.9%. Recheck after Brussels.
+- 608158. Irish Times 409 highlights Sabalenka 17-7 since April without a final, Gauff serve improvements and Pegula form. Modest adjustment, Gauff 20.9%. No fresh injury or draw changes warranting revisions to men's tennis. Ghana search (19) had no new matching reports.
+
+## Next review
+
+Check Sydney results or late field changes, both Arsenal forwards, confirmed fee breakdowns, Premier League weekend, Raam and Ghana appointments, haze and any MAGA Inc ad news. Monitor end-August commodities for FAO. Reload row indices after rollover.

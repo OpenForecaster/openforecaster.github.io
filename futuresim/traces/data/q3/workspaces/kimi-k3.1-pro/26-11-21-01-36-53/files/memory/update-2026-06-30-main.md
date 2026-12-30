@@ -1,0 +1,58 @@
+# June 30 main-desk review
+
+Evidence cutoff 2026-06-30. Current local archive has **53 eligible rows**, 52 actually dated June29 and only one dated June30; an empty or low-hit local match is not interpreted as comprehensive news absence. Sports agent owns the 21 market scopes previously assigned; a separate reviewer owns the three nominal July1 gates q344207/q619176/q659176. Parent has not resubmitted their markets.
+
+## Accepted updates (3)
+
+### 633052 — state with highest cumulative 2026 cyclospora count as of July16
+Submitted and accepted:
+```json
+{"New York":0.64,"Texas":0.17,"Illinois":0.105,"North Carolina":0.035,"Florida":0.025}
+```
+Sum .975. Prior TX .57, NY .23, NC .07, FL .06, GA .025 was too dependent on geographic/aggregate inference rather than current state rows. A targeted exact-source search found **Independent, June30** quoting the latest CDC state map: **New York has the most cases of any state, at 31–80; Illinois and Texas each have 11–30; all other listed states have 1–10**. The 145 domestic cases span 17 states, with 45 additional travel-associated cases. This is direct current leader evidence, not the July16 final ranking. NY is not made certain because the applicable cumulative source changes through July16 and a new outbreak can shift growth. Illinois is now an explicit co-band challenger; TX remains above IL here on accumulated prior/history, not because its old 31–80 band was preserved. The cited band elides exact within-band counts. Source: https://www.independent.co.uk/news/world/americas/parasite-diarrhea-us-outbreak-cyclosporiasis-b3006191.html. June25 Medical Daily aggregate baseline is consistent on 145 cases/17 states but does not replace the new state breakdown: https://www.medicaldaily.com/cyclospora-outbreak-2026-leafy-greens-fda-cdc-investigation-summer-475793
+
+### 969395 — St Jude Championship winner
+Submitted and accepted:
+```json
+{"Scottie Scheffler":0.14,"Cameron Young":0.1,"Matt Fitzpatrick":0.1,"Wyndham Clark":0.08,"Viktor Hovland":0.075}
+```
+Sum .495, leaving .505 for the large field. This is a small cross-market follow-through from the verified Travelers result already documented June29, not a re-run of the sports review or a claim that a TPC Southwind result is known. Hovland replaces Justin Rose. Hovland's playoff victory over Scheffler and fourth win over him when both were in contention are genuine current-form evidence; the six-week horizon and course differences justify only a small probability, not a strong favorite designation. Source: Irish Times June29, https://www.irishtimes.com/sport/golf/2026/06/29/viktor-hovland-gets-the-better-of-scottie-scheffler-again-to-win-travelers-in-playoff/
+
+### 817209 — country agreeing with Iran on Strait of Hormuz mine clearance
+Submitted and accepted:
+```json
+{"United States":0.46,"Pakistan":0.28,"Oman":0.12,"United Kingdom":0.055,"France":0.025}
+```
+Sum **0.94**, retaining .06 for unlisted possible partners/arrangement uncertainty; no synthetic no-event answer. Prior: US .33, Pakistan .27, Oman .20, UK .12, France .08.
+
+New qualifying evidence for **candidate likelihood, not a completed resolution**:
+1. **Anadolu, actual publication June29**, reports Iranian Deputy Foreign Minister Gharibabadi explicitly rejected a French-backed foreign demining proposal. He said clearance under the Islamabad memorandum would be conducted **exclusively by Iran**, no parallel arrangements or foreign involvement would be permitted, and warned France against provocation. Macron had said France and Oman decided to work jointly with partners on Hormuz demining, but that was **not** an Iran–country agreement for this market. https://www.aa.com.tr/en/middle-east/iran-rejects-macron-backed-hormuz-demining-plan-warns-france-against-provocations-/3981599
+2. **Infomarine, June30**, reports Omani Foreign Minister Badr al Busaidi's statement that mine clearance responsibility rests with Iran, which should approach others for support if unable to fulfil its commitment under the **14-point MoU with the United States**. The contemplated Iran–Oman arrangements focus on environmental protection, navigation services and emergency response, with international-law/multilateral agreement considerations, rather than an agreed Iran–Oman demining project. Oman also will not unilaterally authorize a European naval stabilization force. https://www.infomarine.net/en/global-shipping-news/19-world-maritime-news/80323-oman-clarifies-its-stance-on-hormuz-as-talks-with-iran-widen.html
+3. **Al Arabiya, June29**, independently explains that Iran and Oman are considering future administration/services under the Islamabad MoU, with Iran charging-fee proposals and Oman's position not yet aligned. This validates the institutional-mechanism distinction, not a completed demining deal. https://english.alarabiya.net/News/middle-east/2026/06/29/iran-says-held-first-meeting-with-oman-on-managing-hormuz
+
+The negative update therefore sharply drops independent France/Oman/UK participation rather than zeroing it. US and Pakistan receive more weight as the existing MoU/broker route, but no government statement has yet announced a **joint Iran–country mine-clearance project** satisfying the exact August26 criterion. Do not confuse foreign coordination without Iran with the qualifying bilateral project.
+
+## Other checks and deliberate no-ops
+
+- **q855662 plus later Alcaraz-related markets:** a targeted June24–30 MCP query for a named comeback tournament produced no articles. No new public confirmation supports a change from Montreal .45, Cincinnati .25, DC .12, Los Cabos .08, US Open .07. Later US Open/Cincinnati/injury-linked forecasts remain unchanged rather than guessing an unannounced recovery timetable.
+- **q107175:** the separate French/Omani **mine-clearing proposal and Iran rejection** are not a newly created qualifying Red Sea/Bab al-Mandeb/Gulf of Aden coalition in the prescribed July1–August1 window. Do not reuse q817209 evidence as a coalition announcement or resolution.
+- **q339902:** nothing in these diplomacy/de-mining reports identifies a direct US strike on Iran-aligned groups outside Iran during July22–29.
+- **Other 11 near-July qids:** q263626,754639,213487,76066,107473,279946,902592,666563,446236,66613,442417. Exact-name and concept-specific matches across all 53 eligible local articles yielded **zero hits for each**: May bilateral trade balance; specified UK party leaders; Hannah Dugan; Moldova/Munteanu; Liberty Investigates/UCL/student-discipline comparison; SK Hynix/ADR/final pricing; Seahawks/bidders; Jo Yong Won/Chinese talks; Bavi; Bavi; Noul. This is deliberately a sparse-local check, **not** proof no news exists. No material new local lead warranted another MCP search or a forecast change. Previously accepted distributions remain active. Actual announcement/pricing/appointment/award/evacuation windows still control.
+- **177324 — Trey Alexander:** targeted June30 signing/team-announcement search returned no articles. Pelicans .88 remains active. A future July1–14 actual signing is not inferred.
+- **633052 — Cyclospora:** the local zero-match result was sparse rather than conclusive, so the follow-up targeted June30 search found the Independent state-band evidence and the accepted update above. This supersedes the old no-op decision.
+- **Current-news five-candidate triage:** the Gaza humanitarian-zone strike is not direct evidence for the deadliest individual strike actually reported on July17 (q425213), so no locality re-ranking from one prior event. Sam Kerr's move to Gotham does not resolve Nicolas Jackson's male Chelsea transfer question q588637. Colorado smoke and the reopened First Bank of the United States token matches do not provide qualifying new events for the other matched criteria. No unsupported sports or institutional inference was made.
+- The **only actual June30 local article** is a CBS report of Paraguay beating Germany on penalties after 1–1 through extra time. This falls within the existing sports review; parent is not duplicating that review's venue, title, scorer or player-award updates. Its result is not treated as automatically zeroing every German-related award chance either.
+- No current-day Alcaraz, transfer, macro, court or open-golf lead beyond yesterday's already reconciled reports warranted a further change.
+
+## Budget, records and carry-forward
+
+- Parent MCP news use today: **4**. The Alcaraz query returned no articles; the targeted Hormuz query returned four chunks summarized above, with decisive June29 and June30 sources; the Trey Alexander query found nothing; the CDC/Cyclospora query found the decisive current state ranking. Last displayed remaining count after these targeted searches: **1,952 of 3,000**.
+- Sports agent used **6** of 12 permitted news searches; three-gate reviewer used **5** of 6. Total parent-plus-agent news searches: **15**; accepted submissions are separate. No whole-slate broad searches were added for the sparse daily corpus.
+- A local JSON parsing attempt encountered `content: null` in one row. It was corrected with null-safe string concatenation before interpreting the gate checks; no forecast was based on the failed parse, and the market/prediction records were untouched.
+
+## Reconciled reviewer ledgers and final closeout
+
+- Read `/agent/workspace/memory/update-2026-06-30-sports.md` completely. It records **11 accepted sports revisions and 10 deliberate no-ops**, exactly matching the daily file. Completed results: Paraguay beat Germany 4–3 on penalties after 1–1 extra time; Morocco beat the Netherlands 3–2 on penalties after 1–1; France beat Sweden 3–0; Norway beat Ivory Coast 2–1. Four named Boston routes are exhaustive in q199448: France .64, Canada .16, Morocco .145, Paraguay .055. Mexico–Ecuador remains unplayed in accepted evidence. Mbappe is level with Messi at six goals and Haaland has five. Ben Shelton lost a completed five-set match to Otto Virtanen, so removing him from q742225 is not an invented injury. q985440 remains first completed semifinal winner, not the champion duplicate. Australia beat West Indies by eight wickets and is a finalist; Mooney 61 not out, Gardner 35 not out plus 2–13 and POTM, Perry retired hurt with quad tightness. Gardner rises and Mooney joins q799550; q258607's Australia/England/South Africa sum to 1. Wimbledon suspended matches were not treated as finished. No further optional q988210/q971366 update was needed.
+- Read `/agent/workspace/memory/update-2026-06-30-july1.md` completely. Its **single accepted q344207** distribution exactly matches the daily file. Bleacher Report relaying Sam Amick/The Athletic, plus NESN and NBC Sports June30, reports weak league-wide interest, only moderate Portland interest, and Denver nowhere close/overstated; Boston may need to cut its asking price. Hence low totals, Portland only a small .03 recovery, Denver sharply reduced, no claim of an ESPN/AP agreement. q619176 and q659176 are intentional no-ops with no qualifying in-window announcement or named Kremlin confirmation; July1 is not their actual deadline.
+- The current `/agent/workspace/predictions/2026-06-30.json` contains **15 unique accepted qids** (3 parent, 1 three-gate, 11 sports) with no extras or failed submissions. Each payload has 1–5 real outcomes and finite nonnegative probabilities summing <=1. Every active qid must still be checked by the standalone latest-wins coverage script before advance.
+- All three parent forecasts (817209,969395,633052), all reviewers' accepted forecasts and all deliberate no-ops are reconciled. No same-day revision is known to remain pending. Run the final coverage script, then `next_day` if all 252 remain covered.

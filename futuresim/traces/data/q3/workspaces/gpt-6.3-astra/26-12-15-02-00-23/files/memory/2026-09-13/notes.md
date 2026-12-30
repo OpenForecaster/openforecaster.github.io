@@ -1,0 +1,22 @@
+# September 13
+
+49 active of 252 markets. All covered, 13 accepted changes confirmed against logs. No new questions or changes to titles or dates. 5 of 7 favorites correct, Antonelli just behind Norris and the UAE third. Cumulative 4032.00, up 220.38 with rounding, Brier skill 0.319 and accuracy 45.2% over all markets. Calibration still suggests excess certainty on the highest-probability favorites. Scanned 2247 archive items and used 3 searches with 10 hits, leaving 26 searches for September 14–30. Archive numbers below index today's articles unless noted. See sources.json for search keys, updates.py and basketball.py for calculations.
+
+## Elections and awards
+
+- 81247. Key 37. Count the widely syndicated Infratest BerlinTrend survey just once. Linke 21 CDU 20 AfD 18 Greens 16 SPD 12 (1527, Sep 7–9). Forschungsgruppe Wahlen 23/21/17/16/10 (1053, Sep 7–10). Late movement plausible with 28% unsure whether or how to vote, and SPD candidate Krach news mostly since polling. New polls receive 72.7% in weighted mean. Vary tactical voting, SPD drift and spillover from Saxony-Anhalt, then retain 13% of previous forecast. Die Linke 54.1%, CDU 36.0%.
+- 216881, 440552, 873349. Key 0. Final Gold Derby forecasts Sep 11 list Widow's Bay 67.8%, Hacks 31.1%, Rhea Seehorn 84.5%, Keri Russell 13.1%, The Pitt 94.3%, Pluribus 4.9%. Kalshi via Covers Sep 10 gives the respective pairs 81/18, 84/12, 94/6. Deadline picks Hacks given farewell season, editing win and 24 nominations. Forbes picks Widow's Bay. Weight normalized market 40%, Derby 33%, prior 27% as sources overlap. Revised 72.2% Widow's Bay, 83.4% Seehorn, 91.6% The Pitt.
+- 816232. Key 5 returned no additional Sep 10–13 results. Retain Camp Nou 85.9%. 518392. No fresh athletics host evidence in archive. Check Sep 14 before the Sep 15 award.
+
+## Sports
+
+- 67348. Korea Times 362 and 388. South Korea 100–83 Japan, both advanced over Saudi Arabia and Indonesia. Added known result and conditioned on Japan winning vs Saudi Arabia, margin unknown. Korea is more likely to make final, nudging Japan ahead 20.4% to 19.5% for bronze. Seek other group results and quarterfinals, possibly via Team Pilipinas Sep 14–15. If obtaining Japan–Saudi score remove conditioning and replace simulated margin for (0,2) in basketball.py.
+- 695205. AJ 271 Reuters 710 AFP 1458. Pathirage 91.09 on last attempt, 4.91 clear of Peters. Rome 92.62 and Zurich 92.07 corroborate strong form. Allow for withdrawal, other competitors and different format, now 80.4% for Asian Games.
+- 447470. Reuters 138,706,745,787 and Irish Times 483. Antonelli won 8 of 14 and leads by 81. Virtual safety car and slow stop erased Norris's six-second lead. Verstappen second, Norris third, Hamilton brake retirement, Leclerc and Russell fourth and fifth. Modest changes for Baku with Antonelli 36.9%, Norris 15.2%. Check Russell penalty closer to Sep 26.
+- 158157. Irish Times 514, Collins out until break, likely absent from Ireland squad. Egan, Idah and Azaz domestic form offsets slightly. Israel 38.5%. 297571. AJ 294 Sep 13 archive and dated URL, inconsistent page metadata. Atlético 3–0 Sociedad only scoring from 84th minute. Álvarez and Barrios muscle injuries, uncertain for derby. Real Madrid to 48%. 753240. CBS 974, Messi's MLS tally at 19 with late equalizer vs Nashville. Miami 51.5%, check fresh prices Sep 15. 425800. Irish Times 509 still lists Van–Pantoja Sep 19. Reduced replacement probabilities, odds close to even. Revisit both UFC events before the weekend.
+
+## Public affairs and economic data
+
+- 56802. Arab News 406,478 via SPA on Saudi crown prince and Pakistan PM call on de-escalation. AJ 319 Arab News 445 Reuters 822 regional talks in Oman postponed. Pakistan 63.3%. No explicit confirmation of a new private request. 101639. AFP 805, AJ 337 on 85,818 displaced and disrupted aid. No matching joint appeal found.
+- 299105. Historical review in retrospective.py. AJ July 8 item 542 on persistent industrial closures and construction, logistics. July 14 item 535 on rebounding late June oil cargoes including floating stocks. Sep 3 item 457 and Sep 11 item 464 on exports around 1.85mb/d during Mar–Apr before blockade. Exports imperfect as a production proxy, worst declines may fall after reporting window, no directly comparable official figures. Modestly reduce oil and gas to 30.9%, raise industry to 25.5%.
+- Watch Nigeria NSCDC, aid appeal, athletics host, basketball and Qatar squash results. Keep 1–2 searches/day for late field and odds news.

@@ -1,0 +1,8 @@
+# Calibration — 2026-09-19
+
+- Opening: **252 total / 34 active and covered / 218 resolved**, verified from the immutable September 19 baseline.
+- Two UFC outcomes matched the leading branches: q425800 **Joshua Van** .63 resolved Joshua Van; q574553 **Arman Tsarukyan** .60 resolved Arman Tsarukyan. Smaller alternative branches were preserved rather than treating bounded non-discovery as impossible. Cumulative official performance is **accuracy .341, Brier Skill Score .183, TW-score 2605.38**.
+- Five metadata-dated September 20 questions receive priority review: Madrid derby, Berlin election, Iran official sector GDP, Copenhagen women's half marathon, and men's basketball bronze. A date is not a target result and bounded non-discovery is not worldwide absence.
+- The Korea Times semifinal report appeared for the first time in today's crawl with `date_publish=2026-09-18`; an exact all-corpus check found no earlier crawl. The late-discovery verification is not permission to rewrite yesterday's closed record or re-use known old evidence. Other updates still need eligible contemporaneous evidence and a source/body/date check.
+- Review tooling now permits explicitly parent-verified priority updates, requiring their maps, reasons, and sources to reconcile to actual accepted transport. It does not waive any probability, full-coverage, prefix/export, actor/action, immutable-history, or pre-transition requirement.
+- No external news search was attempted on September 19. The tool's previously exhausted quota is not evidence. No September 19 closing transition has been called; September 18 was closed exactly once after full independent verification.

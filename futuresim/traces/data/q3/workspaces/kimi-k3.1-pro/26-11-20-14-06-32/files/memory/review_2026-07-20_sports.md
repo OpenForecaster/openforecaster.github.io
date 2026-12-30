@@ -1,0 +1,70 @@
+# Official sports review — 2026-07-20
+
+Cutoff **2026-07-20**. Read daily brief lines 1–4 and Section E, `/agent/workspace/memory/DAILY_AGENT_PROTOCOL.md`, `/agent/workspace/memory/TRANSITION_PROTOCOL.md`, `/agent/workspace/memory/transition_2026-07-20.md`, exact `/agent/workspace/market.csv` rows, and prior relevant reviews. All four rows remain `is_resolved=False`, blank `ground_truth`; every old `my_prediction_date` was **2026-06-24**.
+Only the four assigned qids were handled. No `next_day`, spawning, native web, or market/prediction/shared-state writes. Publication cutoff was enforced; no future or undated scorecards/results were used.
+
+## q179451 — first West Indies individual five-wicket innings haul, opening Pakistan Test at Tarouba — UPDATED
+Row/contract: “Who will be the first West Indies bowler to take a five-wicket haul in the opening Test against Pakistan in Tarouba in July 2026?” Five wickets means at least five in **one innings**; match scorecard and contemporaneous reporting control; bowler's full name required. Row resolution date 2026-07-27.
+Old: Shamar Joseph .22 / Jayden Seales .20 / Alzarri Joseph .14 / Jomel Warrican .14 / Kemar Roach .07; named sum **.77**, unlisted residual **.23**.
+- ICC, **2026-07-05**: first Test is **July 25–29 at Brian Lara Cricket Academy, Tarouba**, not yet underway on July 20: https://www.icc-cricket.com/news/babar-back-as-captain-as-pakistan-name-upcoming-test-squads
+- CricThugs, **2026-07-13**, reported the West Indies Test eleven as Chase, Brathwaite, Louis, Athanaze, Hodge, Da Silva, Greaves, Motie, **Alzarri Joseph, Kemar Roach, Jayden Seales**; Shamar and Warrican were absent. This is a squad report, not treated as an official Test scorecard: https://cricthugs.com/west-indies-vs-pakistan-test-series-2026-complete-guide-schedule-venues-squads-playing-xi-where-to-watch/
+- IRIE FM, **2026-07-18**: Warrican instead captains the separate West Indies Select XI in Pakistan's **July 18–21 warm-up** at Queen's Park Oval: https://iriefm.net/ojay-shields-named-in-cricket-west-indies-squad-to-face-pakistan-in-4-day-warm-up/
+Thus there is **no opening-Test scorecard, innings wicket sequence or first five-wicket haul yet**. The four-day warm-up is not the Test and supplies no qualifying wicket event. Omission of Shamar and reassignment of Warrican are nevertheless material to candidate selection.
+New/accepted: **Jayden Seales .24 / Alzarri Joseph .20 / Gudakesh Motie .13 / Kemar Roach .12 / Justin Greaves .06**.
+Calculation: .24+.20+.13+.12+.06=**.75**; **unlisted residual=.25**, explicitly covering late/replacement or other bowlers and no qualifying haul, not a submitted answer key. Shamar and Warrican have no standalone listed allocation; the residual preserves late-squad-change uncertainty because the eleven above is a reported rather than official CWI roster.
+Accepted response: `Prediction recorded for question 179451: {'Jayden Seales': 0.24, 'Alzarri Joseph': 0.2, 'Gudakesh Motie': 0.13, 'Kemar Roach': 0.12, 'Justin Greaves': 0.06}`
+
+## q988210 — permanent England men's Test head coach successor — UPDATED
+Row/contract: first formal permanent successor to Brendon McCullum, by ECB announcement or reliable contemporaneous reporting; interim and limited-overs-only appointments do not count, and announcement resolves even if work starts later. Full name required; row date 2026-07-29.
+Old: Jonathan Trott .16 / Andy Flower .09 / Andrew Flintoff .08 / Kumar Sangakkara .05 / Gary Kirsten .04; named sum **.42**, unlisted residual **.58**.
+- BBC, **2026-07-12**: McCullum was sacked from red-ball role but retained white-ball duties; ECB began a targeted process and allowed that an interim might bridge the Pakistan series: https://www.bbc.com/sport/cricket/articles/c0ly317wg32o
+- Daily Mail, **2026-07-14**, reported nine names: Flower, Trott, Richard Dawson, Stephen Fleming, Justin Langer, Sangakkara, Tom Moody, Mike Hesson and Adi Birrell; it said Flintoff was not on that shortlist: https://www.dailymail.com/sport/cricket/article-15976805/england-brendon-mccullum-test-coach-replacement.html
+- Sky and ESPN, both **2026-07-17**: Flower explicitly ruled himself out after ECB conversations; ESPN named Fleming/Langer as remaining favourites, retained Trott/Dawson/Sangakkara among candidates, and said Flintoff was not a contender: https://www.skysports.com/cricket/news/12123/13564345/andy-flower-rules-himself-out-of-england-mens-test-head-coach-job-to-succeed-brendon-mccullum ; https://www.espn.com/cricket/story/_/id/49383139/andy-flower-rules-england-test-job-running
+- Hindustan Times, **2026-07-19**: Darren Lehmann had no ECB contact and merely guessed someone was preferred; this is neither an appointment nor inside confirmation. Langer/Trott/Fleming/Dawson remained linked: https://www.hindustantimes.com/cricket/former-australia-coach-dismisses-england-test-job-links-claims-ecb-has-already-got-someone-behind-the-scenes-101784430000122.html
+- AFP/France24, **2026-07-20**: McCullum spoke conditionally about working with the coach once installed; Langer and Trott were leading candidates, but **no appointment had been announced**: https://www.france24.com/en/live-news/20260720-mccullum-confident-he-can-work-with-new-england-test-coach
+The aging forecast missed the actual vacancy, reported shortlist, Flower's withdrawal and new leading candidates. Five-name cutoff used below; Flower/Flintoff/Kirsten are not promoted against current evidence.
+New/accepted: **Justin Langer .24 / Jonathan Trott .18 / Stephen Fleming .15 / Kumar Sangakkara .06 / Richard Dawson .05**.
+Calculation: .24+.18+.15+.06+.05=**.68**; **unlisted residual=.32**, explicitly including reported Hesson/Moody/Birrell, any other genuine appointee or late reversal, and no qualifying permanent announcement. No interim coach is treated as resolution.
+Accepted response: `Prediction recorded for question 988210: {'Justin Langer': 0.24, 'Jonathan Trott': 0.18, 'Stephen Fleming': 0.15, 'Kumar Sangakkara': 0.06, 'Richard Dawson': 0.05}`
+
+## Shared q970163/q449245 evidence — actual rosters and pre-Games form only
+- AFI, **2026-06-14**, provisionally selected Chopra subject to an 82.61m standard, alongside Rohit Yadav and Yashvir Singh: https://indianathletics.in/athletics-federation-of-india-announces-team-for-commonwealth-games-2026/
+- ETV Bharat, **2026-06-20**: Chopra met that standard and recorded **85.69m** on return; Pathirage won Doha with **88.68m**, Peters was second **86.38m**, Walcott seventh **81.47m**: https://www.etvbharat.com/en/sports/doha-diamond-league-neeraj-chopra-secures-commonwealth-games-qualification-enn26062002159
+- Peninsula, **2026-06-21**: Pathirage's current sequence also included world lead **92.62m Rome**, **86.57m Ostrava win**, then **88.68m Doha win**, with fatigue acknowledged: https://thepeninsulaqatar.com/article/21/06/2026/sri-lankas-pathirage-eyes-commonwealth-games-asian-record-after-doha-triumph
+- Outlook/PTI, **2026-07-12**: Chopra was still short of full pre-injury fitness, training in Switzerland and likely going directly to Glasgow; qualification is July 30 and final July 31: https://www.outlookindia.com/sports/others/neeraj-chopra-sets-up-commonwealth-games-2026-training-base-in-switzerland
+- The News, **2026-07-13**, and India Today, **2026-07-13**: Nadeem confirmed participation and said preparation was complete; he planned a Switzerland tune-up. Bounded searches returned no reliable completed Swiss result, so none is invented: https://www.thenews.pk/print/1425612-javelin-thrower-arshad-nadeem-confident-ahead-of-commonwealth-games ; https://www.indiatoday.in/sports/athletics/story/neeraj-chopra-vs-arshad-nadeem-commonwealth-games-2026-glasgow-javelin-final-2947112-2026-07-13
+- Sri Lanka named **P. Rumesh Tharanga** and **R.M. Sumedha Ranasinghe** for javelin on **2026-07-16**, and Newswire reported Tharanga as team captain: https://slsports.lk/sri-lanka-names-20-men-athletics-team-for-the-up-coming-commonwealth-games-2026/ ; https://www.newswire.lk/2026/07/16/sri-lanka-unveils-40-member-athlete-squad-for-2026-commonwealth-games/
+- ESPN, **2026-07-17**, confirmed Chopra, Rohit Yadav and Yash Vir Singh in India's final listed contingent: https://www.espn.com/commonwealth-games/story/_/id/49381668/cwg-2026-commonwealth-games-india-full-squad-list-athletes-glasgow
+- Pakistan's listed contingent on **2026-07-19** included Arshad Nadeem and Muhammad Yasir: https://khelnow.com/commonwealth-games/full-list-pakistan-contingent-commonwealth-games-202607
+- The Bridge's **2026-07-19** preview still expected Peters, Walcott and Julius Yego. No actual Peters/Walcott withdrawal was found, but neither is claimed to be on a verified official event start list: https://thebridge.in/commonwealth-games/2026-india-sport-wise-medal-hopefuls-56954
+These are national rosters, previews and pre-Games form—not official Glasgow qualification/final results. No Diamond League/Olympic performance is mislabeled as a future Commonwealth outcome. No Commonwealth qualification or final had occurred by July 20.
+
+## q970163 — overall qualification standings leader — UPDATED
+Row/contract: full name ranked first in **overall official men's javelin qualification** at Glasgow; row date/source target 2026-07-30, not the gold final.
+Old: Pathirage .44 / Neeraj Chopra .19 / Anderson Peters .17 / Arshad Nadeem .08 / Keshorn Walcott .07; sum **.95**, residual **.05**.
+New/accepted: **Rumesh Tharanga Pathirage .50 / Anderson Peters .17 / Neeraj Chopra .14 / Arshad Nadeem .10 / Keshorn Walcott .04**.
+Calculation: .50+.17+.14+.10+.04=**.95**; **unlisted residual=.05** for Rohit/Yashvir/Sumedha/Yasir/Yego/other actual entrants. Pathirage +.06, Chopra −.05, Nadeem +.02, Walcott −.03, Peters unchanged: superior current throwing and Chopra's incomplete recovery particularly affect the single-round leader contract.
+Accepted response: `Prediction recorded for question 970163: {'Rumesh Tharanga Pathirage': 0.5, 'Anderson Peters': 0.17, 'Neeraj Chopra': 0.14, 'Arshad Nadeem': 0.1, 'Keshorn Walcott': 0.04}`
+
+## q449245 — gold medallist in the final — UPDATED
+Row/contract: gold medallist at conclusion of the official final, by Games results or reliable contemporaneous reporting; later reallocations do not alter resolution. Full name required; row date 2026-07-31.
+Old: Pathirage .37 / Anderson Peters .19 / Neeraj Chopra .16 / Arshad Nadeem .12 / Keshorn Walcott .08; sum **.92**, residual **.08**.
+New/accepted: **Rumesh Tharanga Pathirage .42 / Anderson Peters .20 / Neeraj Chopra .14 / Arshad Nadeem .14 / Keshorn Walcott .04**.
+Calculation: .42+.20+.14+.14+.04=**.94**; **unlisted residual=.06** for the other actual entrants named above/field. Pathirage +.05, Peters +.01, Chopra −.02, Nadeem +.02, Walcott −.04; net +.02. Final gold is less Pathirage-heavy than qualification (.42 vs .50) because championship variability and Peters/Nadeem medal-round upside matter more than simply leading one qualifying round.
+Accepted response: `Prediction recorded for question 449245: {'Rumesh Tharanga Pathirage': 0.42, 'Anderson Peters': 0.2, 'Neeraj Chopra': 0.14, 'Arshad Nadeem': 0.14, 'Keshorn Walcott': 0.04}`
+
+## Actual search/error/cap ledger — 9/9 calls
+Every call used `mcp__forecast__search_news`, `max_results=10`, explicit `to_date=2026-07-20`; counts below are returned article chunks, not articles independently verified beyond cited passages. No search-tool errors or empty-result calls. Final tool notice reported **1,221 of 3,000 searches remaining**; that global counter is not misrepresented as this cluster's usage.
+1. q179451, from **2026-06-20**: `West Indies Pakistan opening first Test Tarouba July 2026 dates squad Shamar Joseph Jayden Seales Alzarri Joseph Jomel Warrican Kemar Roach` — **3**.
+2. q179451, from **2026-06-25**: `West Indies squad named Pakistan Test series July 2026 Shamar Joseph absent Jomel Warrican Kemar Roach Jayden Seales Alzarri Joseph Cricket West Indies` — **3**.
+3. q179451, from **2026-06-20**: `"Roston Chase" "Mikyle Louis" West Indies squad Pakistan July 2026 Test Shamar Joseph Warrican selected omitted injury scorecard` — **1**.
+4. q988210, from **2026-07-11**: `England men's Test head coach Brendon McCullum permanent successor appointment ECB shortlist July 2026 Justin Langer Jonathan Trott Andy Flower Andrew Flintoff Kumar Sangakkara Gary Kirsten` — **10**.
+5. q988210, from **2026-07-17**: `July 19 2026 Justin Langer dismisses England Test coach job links ECB already got someone behind scenes appointed successor latest Trott Fleming Langer Flintoff` — **10**.
+6. Shared javelin, from **2026-06-01**: `Glasgow 2026 Commonwealth Games men's javelin entries squad Neeraj Chopra Arshad Nadeem Rumesh Tharanga Pathirage Anderson Peters Keshorn Walcott roster athletes` — **8**.
+7. Shared javelin, from **2026-06-20**: `Commonwealth Games Glasgow 2026 javelin Rumesh Tharanga Pathirage Anderson Peters Keshorn Walcott selected squad withdrawn injury entry July Sri Lanka Grenada Trinidad Tobago` — **5**.
+8. Shared javelin, from **2026-06-20**: `"Anderson Peters" "Keshorn Walcott" Glasgow Commonwealth Games 2026 squad Grenada Trinidad selected entry withdraw July` — **1**.
+9. Shared javelin, from **2026-07-01**: `Arshad Nadeem Neeraj Chopra Rumesh Pathirage Anderson Peters Keshorn Walcott recent form injury fitness July 2026 Commonwealth Games Glasgow javelin qualification final` — **5**.
+Free local discovery screened July 1–20 archives for named West Indies/javelin terms and July 19–20 for all assigned terms; it added no qualifying Test/Games outcome. Queries returning only previews, warm-up material, candidate comments or old external competitions were not converted into completed contract events.
+
+## Final disposition
+**4 reviewed / 4 material updates accepted / 0 unchanged / 0 submission errors / 0 retries / 9 searches / 0 search errors.** Accepted once each, in call order: **988210, 179451, 970163, 449245**. Every payload had five real names, sum <=1, and the unlisted residual documented above; no placeholder outcome was sent.

@@ -1,0 +1,51 @@
+# Parent execution record — 2026-07-28
+
+## Daily initialization
+
+- Advanced only after the July 27 checkpoint was closed. The harness reported q339902 resolved **Iraq**, a last-day Brier contribution of `+0.14` and TW contribution of `+15.18`; cumulative metrics were accuracy 9.5%, Brier 0.061 and TW 783.75. No historical forecast was edited after this revelation.
+- Read the refreshed market: **252 total / 191 active / 61 resolved**. Initialized the July 28 registry only from the finalized July 27 registry, removing exactly q339902 and introducing no new qid.
+- Audited July 27 registry SHA-256: `ad1883e3b9e8a537e4ec9312835b2d4fddfcb8b146540d90c234394ad1f66c8c`.
+- July 28 initialized registry SHA-256: `ee9a4515492081b78e65b5a2b5385b35e89d2ff65779e44fa3ee39a4c2f9c6da`.
+- Built the article index through July 28 with `python -I /agent/workspace/scripts/search_articles.py --build --to-date 2026-07-28`: **93,198 eligible articles**, with **134 future/undated records excluded**. Publication/body dates, not crawl metadata, control evidence eligibility.
+
+## Reviewed changes — nine
+
+Each row is a real conditional/unconditional answer under its question's literal criteria, not a generic no-event placeholder. Complete source links, dates and detailed reasoning are in the five same-day evidence files.
+
+1. **q817209 — Oman mine-clearance partner.** Oman .500, UK .020, France .017, China .015, UAE .012 (sum .564). Iran's deputy foreign minister said Tehran had blocked Oman's third-party southern-Strait plan, lowering Oman from .710. A separate GCC-backed regional proposal remains unfinished. European warship threats reduce UK/France and displace the small Russia display with UAE. Qualification requires an announced joint Iran-government project by August 26; no mediation or technical package was upgraded to completion.
+2. **q243962 — Rodri completing a 2026 summer-window transfer.** Real Madrid .120, Atletico Madrid .022, Barcelona .017, Bayern Munich .010, PSG .008 (sum .177). Marca/BBC reported an intended formal Real offer, not an official move. Goal's back-surgery, City renewal and conflicting PSG/account information constrained the update. No prepared bid, willingness to negotiate or preference was treated as a completed transfer.
+3. **q920782 — second West Indies–Pakistan Test.** West Indies .470, Pakistan .300, Draw .230 (sum 1.0). July 28 cricket.com.au reporting confirmed the first Test completed as a 90-run West Indies victory, with Seales taking 5-20 in the final innings. Used as evidence about the second Test, not mistaken for its result or mechanically assuming a repeat. A July 29 body-date copy was excluded even though its local/search date was July 28.
+4. **q810891 — Mohamed Salah's next club.** Besiktas .250, Fenerbahce .250, Al Hilal .120, Al-Ittihad .100, Chicago Fire .065 (sum .785). Added omitted realistic candidate Besiktas after three meetings and an offer were disclosed, while negotiations concerning image rights/fees had been shelved. Fenerbahce fell from .360 amid informal-interest and wage-gap reporting. Al-Ittihad fell from .250 as its route depended on Diaby leaving. Al Hilal replaced San Diego FC in the five-club display; Al Ahli, Juventus, other MLS teams and other destinations remain residual.
+5. **q709570 — first international organization accessing Aung San Suu Kyi.** No organization qualified .650, ASEAN .120, ICRC .105, UN .080, EU .012 (sum .967). The literal criterion explicitly provides **resolve that no organization qualified** if there is no qualifying completed in-person visit confirmed by December 31, 2026. It is therefore a valid answer, not a banned generic placeholder. ASEAN access requests had been denied and RFA's July 22 Kim Aris interview reported continuing lack of independent contact. No completed future visit was assumed.
+6. **q683823 — next complete nuclear-plant shutdown in Europe.** Romania .420, Hungary .150, Slovenia .090, Bulgaria .012, Armenia .006 (sum .678). Hungary rose from .125 because Paks Unit 3 joined Unit 1 in curtailment. Four-unit Paks remains partial, not a qualifying complete shutdown. Cernavoda Unit 1 was disconnected, but Unit 2 was only conditionally discussed; Slovenia remains mitigation/full-power operation. One reactor does not equal a sole-operating-reactor plant or all units shutting down.
+7. **q805635 — Skubal acquirer conditional on a trade.** Tampa Bay Rays .225, Milwaukee Brewers .180, Los Angeles Dodgers .140, Atlanta Braves .110, Philadelphia Phillies .075 (sum .730). Fresh Passan/Feinsand reports supported the Rays/Brewers/Dodgers group; Philadelphia replaced the Cubs in the visible five. Cubs, Yankees and other acquirers remain in residual. The entire .270 residual is exclusively for **other acquiring teams**; no-trade remains VOID and is neither an outcome nor included in residual.
+8. **q356778 — Washington ATP champion.** Ben Shelton .220, Taylor Fritz .205, Alex de Minaur .190, Lorenzo Musetti .085, Rafael Jodar .075 (sum .775). Removed actual losers Tiafoe and Tien; Fils was also eliminated. Fritz beat Bergs 6-3, 6-4, Musetti advanced after Arnaldi retired at 6-0, 3-1, and Jodar beat Fils 7-6(5), 6-3. At the cited cutoff, de Minaur–Tsitsipas and Shelton–Damm were upcoming; no unverified loss was inferred.
+9. **q443143 — Washington WTA champion.** Jessica Pegula .225, Elina Svitolina .185, Naomi Osaka .155, Diana Shnaider .120, Leylah Fernandez .100 (sum .785). Madison Keys lost 3-6, 6-4, 6-4 to Samsonova and Zheng lost to Eala. Pegula and Shnaider received only modest gains; all displayed players remain live. Samsonova, Eala, Kalinskaya, Navarro and the remaining live field retain residual probability.
+
+## Twelve exact holds after fresh review
+
+- **q942650:** No qualifying FOMC members .090; Hammack/Logan .500; Hammack/Kashkari/Logan .130; Hammack/Kashkari/Logan/Warsh .040; Cook/Hammack/Logan .040. Fresh BofA/CityIndex previews lean 10-2 with Hammack/Logan dissenting, but do not prove the complete voter set. Every surname set is alphabetized and the sum remains .800.
+- **q107175:** Saudi Arabia .260, Egypt .095, UK .070, France .055, Turkey .045. Saudi calls, the already-existing CTF-150 command transfer and existing ASPIDES/CTF-153 operations do not create a new qualifying coalition across all three required waterways.
+- **q238968:** Grossi .380, Grynspan .280, Bachelet .110, Carolyn Rodrigues Birkett .090, Macky Sall .050. No first encourage poll has occurred. Front-runner coverage and surveys are not the official ballot.
+- **q971524:** Thailand .240, Malaysia .170, Bangladesh .140. Screening, detention/enforcement reporting, internal Rohingya movement, unfinished naval-detainee negotiations and programme drafting do not establish a finalized August voluntary programme for at least 1,000 Myanmar refugees.
+- **q108618:** Arsenal .205, Manchester United .055, Manchester City .025. Negotiation claims conflicted with Newcastle/BBC denial of talks; no official completed transfer.
+- **q883794:** Haley Stevens .520, Abdul El-Sayed .475. The new Michigan polling concerned November general-election matchups, not primary preference. Aligned-sponsor polls and the final debate did not establish a new primary result or reliable preference shift.
+- **q874628:** Andy Ogles .670, Charlie Hatcher .300. Trump's tele-town-hall support still offsets Hatcher's cash and nearly $1 million outside support; no reliable new ballot evidence.
+- **q481741:** July .630, June .305, January .035, February .010, March .005. Kocher's July 28 figures use actual data only through July 11 and estimate the rest of July. ICE-only arithmetic: June about 39,570; early July about 16,214; remaining 20-day threshold about 1,167.8/day. The complete monthly figure is not yet observed.
+- **q988210:** Jonathan Trott .325, Richard Dawson .275, Stephen Fleming .100, Tom Moody .060, Justin Langer .020. Interviews are ongoing and an appointment could follow next week, but no permanent Test coach has yet been appointed. Possible interim roles are not answers.
+- **q992842:** Cameron Young .125, Xander Schauffele .080, Chris Gotterup .075, Si Woo Kim .060, Wyndham Clark .055. The five displayed players remain eligible; Koepka's withdrawal did not remove a displayed contender. Koivun remains a meaningful omitted contender in the .605 residual.
+- **q970163:** Pathirage .250, Peters .190, Chopra .150, Rohit Yadav .100, Cameron McEntyre .080. Qualification occurs July 30, with 83m automatic qualification and the top 12 advancing. No actual overall qualification leader exists yet.
+- **q449245:** Pathirage .300, Peters .220, Chopra .160, Rohit Yadav .090, Arshad Nadeem .080. Nadeem is preparing/adjusting, not withdrawn. Walcott and McEntyre remain live residual threats for the separate final gold market.
+
+## Evidence handling
+
+- Five same-day evidence files: `updates_general` (4), `updates_sports_secondary` (7), `updates_august_priority` (5), `parent_secondary` (3), `updates_transfers` (2). They contain **21 unique reviewed questions: nine changes and twelve exact holds**.
+- Completed file contents were loaded and independently reviewed; file/task readiness was not treated as a substitute for evidence correctness, and agent wording was not treated as a forecast result.
+- Search silence is not proof that a qualifying event has not occurred. Previews, odds, personal terms, talks, bids, bars on access and candidate shortlists are not completed events.
+- All source dates recorded for this day's evidence are July 28 or earlier; future body-date reporting was excluded.
+
+## Receipt reconciliation and closure
+
+- Read the complete `predictions/2026-07-28.json` receipt file after dispatch. Exactly **nine unique qids** are present: `243962`, `356778`, `443143`, `683823`, `709570`, `805635`, `810891`, `817209`, `920782`.
+- All nine receipt dictionaries exactly match the reviewed distributions and merged registry. No resolved qid was dispatched, no duplicate receipt was overwritten, and MCP status string
+[...truncated]

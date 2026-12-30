@@ -1,0 +1,88 @@
+
+## July 5, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 258607 | Australia | Australia .62, England .38 | +0.71 | +72.49 |
+| 747581 | Charles Leclerc | Antonelli .48, Hamilton .17, Leclerc .15, Russell .11, Verstappen .03 | +0.01 | -16.84 |
+| 799550 | Beth Mooney | Wyatt-Hodge .30, Charani .20, Perry .11, Brits .10, Sciver-Brunt .08 | -0.16 | -13.50 |
+
+Displayed cumulative metrics after eight resolutions: accuracy 1.2%, Brier Skill Score 0.005, TW-score 14.81.
+
+### Lessons
+- Australia: robust final-two exclusive normalization and systematic live updates worked; Australia's modest final .62 produced +0.71 daily Brier and +72.49 time-weighted score.
+- British GP: Leclerc's pole-adjacent P2 starting position justified meaningful probability, but his .15 winner share left only +.01 daily Brier. Do not conflate a Sprint win/pole with dominance in the GP; mechanical/late-race incidents can materially alter both GP and championship outcomes. Use completed race actual points for the unresolved Belgian second-place question.
+- Beth Mooney: official player-of-tournament awards need full actual performance leaderboard and nominee consideration, not simply high-profile semifinal/team names. A broad residual does not solve an omitted winner's scoring loss. Similar MVP/award reviews must include actual leading batting/runs candidates even when headline attention is elsewhere. She made64 in the final; only current causal evidence, not this known result, justifies weighting any comparable active award candidate.
+
+## July 1, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 344207 | Philadelphia 76ers | New Orleans .22, Atlanta .14, Toronto .12, Denver .08, Portland .04 | -0.09 | -15.03 |
+| 619176 | September | September .18, August .14, October .08, November .04, July .02 | +0.30 | +29.96 |
+| 659176 | Dmitry Medvedev | Vyacheslav Volodin .57, Mikhail Mishustin .15, Vladimir Putin .13 | -0.36 | -36.43 |
+
+Reported cumulative metrics after three resolutions: accuracy 0.4%, Brier Skill Score -0.001, total TW-score -21.50.
+
+### Lessons
+- Brown: a conditional trade destination remained unconfident, with 0.60 residual-styled mass after the latest revision. Unexpected Philadelphia won. Rumor-driven shifts can be real new information without resolving the eventual official destination; retain broad, genuinely residual-tail coverage until a trade is agreed. Do not use the now-known truth in any still-active forecast. The three final-day revisions correctly registered Portland's ratio after the Morant deal, but the existing five-name output could not list every interested team.
+- Palestinian resumption: calibrated month spread captured September at .18; positive result. When an exact official announcement is not yet reported, broad time alternatives and residual are appropriate. Do not equate a resolution deadline with the date of the announcement itself.
+- Funeral attendee: overconfident Volodin .57 was wrong. For official Russian delegations, absence of confirmation should reduce overconfidence in a ceremonial representative inferred from formal rank. Search delegation-specific updates, scheduled event logistics and credible attendee claims before favoring one official heavily. Avoid assuming the top-listed ceremonial attendee from general protocol.
+- Never edit a resolved forecast or market/prediction data. Analyze immutable actual outcomes only for calibration and apply causally to other questions, not as arbitrary post-resolution mass.
+
+## July 4, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 177324 | Utah Jazz | Chicago Bulls .12, New Orleans Pelicans .08, Denver Nuggets .02 | -0.02 | -21.62 |
+| 633052 | Michigan | Michigan .92, New York .03, Florida .02, Texas .01, Illinois .005 | +0.99 | +15.78 |
+
+Displayed cumulative metrics after five resolutions: accuracy 0.8%, Brier Skill Score 0.003, total TW-score -27.33.
+
+### Lessons
+- Cyclospora: actual 2026 state-health surveillance, not generic historical state rankings, correctly supported Michigan's upgrade. The early high-confidence missed resolutions should not discourage evidence-backed concentration once direct current data establish a large lead.
+- Alexander: the July 2 Chicago Summer League affiliation was not a qualifying two-way contract, so accordingly the review did not claim a signing. But listing Chicago alone as a newcomer did not add other genuine team outcomes, and Utah was unrepresented. When a broad player destination remains genuinely uncertain, search named-team interest/official roster signals before spending a last-day slot by simply increasing a new rumor candidate. Preserve plausible incumbent and secondary destination coverage. Do not retroactively add Utah to other NBA questions without fresh causal evidence.
+- The July 4 reminder lists Women's T20 champion/award and British GP winner for July 5. Actual July 4 qualifying, race form, injuries, final XIs and award statistics take precedence over stale priors.
+
+## July 7, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 263626 | Vietnam | Taiwan .64, Vietnam .28, Mexico .05, China .01, Thailand .01 | +0.07 | +6.93 |
+| 754639 | Nigel Farage | Lowe .006, Corbyn .005, Allister .004, Starmer .004, Farage .003 | +0.01 | +0.59 |
+
+Displayed cumulative metrics after ten resolutions: accuracy 1.2%, Brier Skill Score 0.006, total TW-score 22.33.
+
+### Lessons
+- Bilateral balances can reverse month to month even when the preceding month is effectively tied. The finalist coverage was correct; Taiwan .64 was too confident on only a small April raw-balance lead. Use release-specific country tables and narrower relative probabilities for close commodity/import cycles.
+- Nigel Farage remained in the named candidate set but had only .003 despite the unusually specific conditional question wording. A rare formal resign-and-recontest announcement needs genuine event likelihood rather than treating a political leader's appearance in unrelated news as informative. Do not export this known answer to any still-active political question: the exact trigger was unique to this now-resolved forecast.
+
+## July 8, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 213487 | Monetary fine | Imprisonment .55, Probation .32, Home confinement .11, Fine .02 | -0.38 | -57.92 |
+| 76066 | Vasile Tofan | Popsoi .27, Gherasimov .19, Grosu .17, Osmochescu .12, Gavrilita .05 | -0.15 | -16.07 |
+
+Displayed cumulative metrics after twelve resolutions: accuracy 1.2%, Brier Skill Score 0.004, total TW-score -51.66.
+
+### Lessons
+- Guidelines/prosecution asks are not a posterior mode for the sentence. A first-offender public official's mitigation, a request for time served, and meaningful fine/probation outcomes need actual comparable-sentence base rates and judge-specific evidence. Fine .02 was far too low even though a prison request had headlines. Apply this only to future sentencing questions with independent facts, not by copying Dugan's resolved answer elsewhere.
+- Candidate coverage again mattered: the July 6 evidence mentioned Vasile Tofan explicitly and Sandu neither confirmed nor denied him. Leaving him entirely unnamed lost more potential score than adding a modest, evidence-backed candidate could cost. An acting officeholder is not automatically the parliamentary successor, but neither should a specific reported nominee be discarded merely because formal consultations have not occurred. Search exact names/aliases and give properly sourced contenders meaningful calibrated probability.
+
+## July 9, 2026 transition
+
+| qid | Ground truth | Final prediction | Reported Brier | Reported TW-score |
+|---|---|---|---:|---:|
+| 107473 | King's College London | KCL .83, UCL .07, LSE .03, Leicester .02, Oxford .01 | +0.96 | +96.48 |
+| 199448 | France | France .767, Morocco .233 | +0.89 | +58.83 |
+| 279946 | SK Hynix | Alibaba .97 | -0.94 | -94.09 |
+| 562262 | England | England .92 | +0.99 | +62.35 |
+
+Displayed cumulative metrics after sixteen resolutions: accuracy 2.4%, Brier Skill Score 0.011, total TW-score +71.91. Four new exclusions in addition to the prior twelve.
+
+### Lessons
+- The KCL investigation comparison was resolved from the actual nationwide FOI reporting and a concentrated evidence-backed forecast; do not substitute nationwide-activism prominence or university size for the requested count.
+- France/Morocco and England/India rewarded verified completed-match status and live candidate coverage without prematurely calling unfinished events resolved.
+- q279946's background explicitly identified Alibaba's existing $25 billion record, yet SK Hynix was the ground truth. Current issuance/IPO-record questions require fresh company-specific searches for potential new foreign listings/offerings, not only English-language searches recapitulating the incumbent record. Treat the approach to the exact as-of date as a reason to verify a possible record-breaking transaction; apparent high-confidence historical evidence is not sufficient. Do not use the now-resolved SK Hynix answer to alter unrelated active company questions without independent current evidence.
+

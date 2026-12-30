@@ -1,0 +1,18 @@
+# Shared research budget and review cadence
+
+## Actual accounting
+- 3,000 news searches shared across all agents over the entire run; the baseline agent-log count included failed calls.
+- 914 calls logged before June 28 reviews.
+- June 28: 60 (12 + 16 + 16 + 16).
+- June 29: 67 (11 + 8 + 16 + 16 + 16).
+- Cumulative count after June 29 reviews: **1,041**. Remaining budget at that point: **1,959** (slight errors/duplicate agent-log searches may make this conservative).
+- June 30: 35 (10 + 10 + 8 + 7). Cumulative **1,076**, remaining **1,924**.
+- Local `articles/` searches are free and useful for discovery. Use current-date-capped news searches to verify material claims.
+
+## Cadence from June 30
+- Do not fill a cluster's search cap just because it exists. One adequate recent authoritative source or corroborating pair suffices for a no-change check. Reuse results across qids in the same cluster.
+- Target roughly **32 shared searches per active day through the World Cup/Wimbledon climax**, then roughly **16** when those frequent-event clusters finish. This preserves capacity for later market questions without missing actual results.
+- Most frequent checks: World Cup actual knockout outcomes (through July 19); Wimbledon actual rounds (through July 12); Women's T20 semifinals/final (through July 5); verge-of-event appointments/releases in current criteria windows. Motor sport: verification after a session or credible injury/penalty/announcement, not speculative weekday re-reporting.
+- Rotate two or three less-imminent question groups with 6–10 shared searches instead of repeatedly giving every political question a separate full search. Questions with no qualifying event in a future window do not necessarily need a daily full refresh. Carry-forward forecasts remain active.
+- If cumulative usage reaches 2,400: focus fresh searches on actual completed results, qualifying official events, imminent releases, and credible material-source changes. Keep 200 calls for contingencies. No uncovered qid receives a bogus `Unknown` or `Other` merely to economize: its last substantive forecast remains active.
+- Avoid using post-cutoff undated pages even during the simulated later months. A mid-July agent correctly excluded an undated PGA page exposing future Open scores on June 29.

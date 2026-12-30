@@ -1,0 +1,11 @@
+# Initial forecast protocol (2026-06-24)
+
+For every assigned question in `/agent/workspace/memory/questions.json`:
+1. Read its exact background and resolution criteria, not just the title. Treat current simulated date as 2026-06-24, regardless of actual runtime date.
+2. Use `mcp__forecast__search_news` to get date-capped current evidence (to_date=2026-06-24). Broaden or simplify searches if no results. Local `/agent/workspace/articles/2026/06/24/articles.jsonl` is supplementary. Do not access future information. Budget at most 3 news searches per question (5 for imminent known events); local keyword search is free. Do not indefinitely research marginal details: make the calibrated initial forecast once the current leaders and context are clear, to conserve the shared 3000-search run budget.
+3. Consider named active candidates, scheduled opponents, form/rankings, incumbents, recent reports and absence of evidence. Conditional questions can be void if no triggering event, but list only concrete allowed answers. Draw is a valid match outcome where criteria allow it.
+4. Form a calibrated probability distribution over at most 5 specific outcomes, with total probability <=1.0. A remainder represents unlisted outcomes. For difficult speculative questions use modest probabilities and 3-5 plausible alternatives, rather than forced high confidence. For established/scheduled sports favorites, prior probabilities near .4-.8 may be suitable. Exact names/no accents per usual reporting accepted. Do not use Unknown, Other, TBD, N/A or placeholder outcomes.
+5. Submit independently for every assigned qid via `mcp__forecast__submit_forecasts` exactly one forecast. Verify qid matches the title. Do not modify market.csv. You may write per-question research notes under memory/research_qid.md containing most useful dated sources, key evidence, forecasts and next-watch triggers.
+6. Return a compact per-qid submission list and important evidence; do not merely recommend probabilities without submitting.
+
+Forecast quality and calibration matter much more than assertiveness. Search on present-tense events, recent dates and official titles. Avoid mistaking unrelated events or hypothetical/speculative reports for confirmed decisions.

@@ -12,7 +12,8 @@ mask_futuresim_trace_shards.py applies it to day shards that are already publish
     folder for every place the account has run Claude Code in, so most entries are other runs'.
   - A home folder on someone's own computer, /Users/<name>, loses the name wherever it is written.
     So does the simulator's own checkout, /fast/<name>/forecast-sim, which Python names in every
-    traceback that passes through its packages.
+    traceback that passes through its packages, and the same checkout under the home folders,
+    /lustre/home/<name>/forecast-sim.
   - In a row of ls -l, an owner or group that the cluster knows by name loses the name.
 
 Where lines are left out, a note in their place says how many and why.
@@ -48,7 +49,7 @@ PROJECT_ENTRY_RE = re.compile(
     re.M,
 )
 HOME_NAME_RE = re.compile(r"(?<![\w.-])/Users/[A-Za-z][\w.-]*")
-CHECKOUT_NAME_RE = re.compile(r"(?<=/fast/)[\w.-]+(?=/forecast-sim(?![\w.-]))")
+CHECKOUT_NAME_RE = re.compile(r"(?<=/fast/|/home/)[\w.-]+(?=/forecast-sim(?![\w.-]))")
 # drwxrwxr-x+ 3 owner group 4096 May  2 17:31 name: a row of ls -l, up to the group.
 LS_OWNER_RE = re.compile(r"^([-dlcbps][-rwxsStT]{9}[+.@]?[ \t]+\d+[ \t]+)(\S+)([ \t]+)(\S+)(?=[ \t]+\d)", re.M)
 # Not an account on the cluster: an id the machine has no name for, or a name every machine has.

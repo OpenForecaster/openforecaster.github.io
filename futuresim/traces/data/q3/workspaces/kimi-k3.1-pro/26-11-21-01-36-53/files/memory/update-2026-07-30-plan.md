@@ -1,0 +1,26 @@
+# July 30 close and July 31 working plan
+
+## Current close state
+- 184 active/68 resolved/252 lineage; all active covered by the authoritative chronological predictions archive at today's open.
+- Five accepted parent API calls, four distinct active questions: **q449245 (twice),q805635,q772343,q817209**.
+- `accepted-2026-07-30.json` holds exactly the **latest-wins** q449245 map plus the other three accepted maps. The earlier July30 q449245 with Rohit was superseded by replacing the fifth slot with KeshornWalcott. Exact validation establishes that today's authoritative file has **four unique qid records; the later same-day call replaces the earlier current record rather than producing a fifth daily row**. No archive backfill is needed.
+- All previous accepted manifests, resolution postmortems and sources are historical notes, not a license to rewrite predictions. Today-only resolved resubmissions must be empty: q238968,q970163,q683823.
+- No background research reliance, native web, market or archive modifications. Parent-only advance after exact and independent checks.
+
+## July31 research priorities
+1. **q449245 actual Commonwealth men's javelin final**: Friday Jul31 **20:15local/19:15GMT** at Scotstoun. Do not infer the final winner or use yesterday's midday IST time error. Check actual six-attempt medal results, then forecast next event fields only if still active; if resolved never resubmit this qid. Pathirage .44-led latest map with world champion Walcott now named.
+2. **q108618 Bruno/Arsenal**: BBC Jul30 multi-source expectation/no-new-proposal/no-club-club-talks versus ESPN Brazil reported improved£70m+£5m offer still below Newcastle valuation. Recheck officialArsenal/Newcastle/BBC/Reuters each day for completed permanent signing. Intermediary talks, expected move, medical scheduling and player preference are not completion. NominalJul31 metadata isn't automatically the summer window end.
+3. **q805635 Skubal**: daily live trade reporting through **MondayAug3 18:00ET**, nominalAug1 is not actual deadline. Keep Dodgers leadRays/Brewers close and rival tail; a future void-if-no-trade is not a normal no-trade outcome.
+4. **q772343 operational timing**: new actual country announcement must occur **Aug1–13 inclusive**. Last-reactor initiation qualifies; a partial step alone does not. If Paks's whole closure announcement isJul31, q772's conditional should fall materially, not copyq683's whole-country result. Verify whether Romania'sUnit2 actually stays connected after reassessment. Weather-project-dependent24–72h estimates are mutable; do not resolve from forecast. Today5-callRw/Hr map and residual are calibrated to this timing uncertainty.
+5. **q817209 Iran project**: joint project needs **both governments' statement byAug26**, not Gharibabadi's Iran-only mine-clearance rejection or Pakistan diplomacy alone. Search Pakistan/Oman/US bilateral maritime statements and Chinese/alternative mediator announcements, but preserve honest residual for no event/unlisted actor.
+6. **q356778/q443143 Mubadala**: exact five-person/latest-day searches returned zero even in wide variants, which proves nothing. Check individual live brackets and completed player results next session, using actual actual eliminations to refresh winner probabilities.
+7. **q992842 Rocket**: update only after meaningful completed Round1 scoring/cut relevant evidence; early Jul30 coverage confirmed pairings and entry, not a winner. Koivun's recent3MOpenwin and the coming tee-time groups confirm live unlisted alternatives.
+8. **q920782 PakistanWestIndiessecondTest**, **q874628 Tennessee**, **q883794 Michigan**, **q716751 Kansas**: one targeted actual-status inquiry each next day; fixtures/polls/endorsements matter but do not age-rewrite with no new data.
+9. **q946660 Khalifa actual court verdict**, **q709570 actual completed detention visit**, **q202511 completed foreign visit**, **q576510 Aug1–10 Minnawi announcement**, **q33659 archive recipient**, **q723378 UKAD reason**: all require direct qualifying evidence. Do not convert prosecution requests, advocacy theories, domestic meetings, announced plans or generic government activity into the question's result.
+10. **q481741 ICE monthly**: July31 month-end does not itself create a full-month release; wait for official complete counts byAug26, while tracking partial developments. The latest forecast remains prior based onJune >December and strongJuly pace.
+
+## Closing gates
+1. Run `python -I scripts/validate_daily_close.py --today 2026-07-30 --expected memory/accepted-2026-07-30.json` with absolute script path.
+2. Independently read today's daily archive and full chronological latest-wins map. Require **four total records/four unique qids today**, exact latest-visible equality with manifest, all184activecovered, all updated active,68resolved,252totalqids,37datedpredictionfiles. Count the five API calls separately from the four current records.
+3. Check all latest today outcomes nonempty/non-placeholder, finite/nonnegative, one–five, fsum<=1. Require resolved qids never included today.
+4. Append validation receipt to daily ledger; only when both pass call next_day exactly once as parent. No question forecast is regarded as finished merely because it was submitted yesterday.

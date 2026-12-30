@@ -1,0 +1,15 @@
+# August 19 final checkpoint — adjudication complete; ready for one transition
+
+- Actual market: 252 unique questions, **121 active / 131 resolved**. Newly resolved q770763 = Arsenal; q903565 = Volodymyr Zhuravlev. No new questions. `market.csv` remains unmodified.
+- All 121 active questions have valid forecasts. Four genuine updates, 117 unchanged carried forecasts. Actual receipts are exactly `248237,260735,372528,461239`.
+- Final registry: `memory/submissions_2026-08-19.json`, SHA-256 `0b49550bfc5fcbbd4cf2e885f717b15348055ee7889c3d7506f9ae29009ac099`.
+- Final receipt ledger: `predictions/2026-08-19.json`, SHA-256 `c99869a3c69da208ccf6cc1aed4e0c4d4d466640921e86e73e7303d682c94ec4`.
+- Parent review: `memory/research/parent_review_2026-08-19.json`. Lincoln update q461239: United States .62, Oman .09, United Kingdom .07, UAE .055, Singapore .05. An imminent return-home report is not misrepresented as a confirmed port arrival.
+- Sports delegate report fully inspected: `memory/research/agent_sports_2026-08-19.json`, all 14 expected qids present. Parent adjudication `memory/research/sports_parent_validation_2026-08-19.json`, SHA-256 `b6af6428ba6b638af7e542824b72db4167bb03767df67e8b2a558c8ec98014cd`; 28 source-body/date checks and 61 exact quote checks passed.
+- Three sports updates adopted after full-body parent review: q248237 Manchester United .48 / Liverpool .035; substantial residual because the opening bid is not a completed signing. q260735 Sabalenka .27 / Świątek .21 / Rybakina .17 / Andreeva .12 / Gauff .08; Pegula remains alive in residual. q372528 Zverev .34 / Shelton .14 / Auger-Aliassime .15 / de Minaur .08 / Nakashima .09; defeated Medvedev omitted, residual preserved for other live contenders.
+- Eleven sports questions held unchanged after individual report review: `225772,767460,187330,48050,72132,97251,974146,22056,222955,354508,669987`. No transfer is inferred from negotiations, and no result from previews, friendlies, capability claims or other events.
+- Parent-scoped holds remain: five questions resolving August 20 (`764491,855662,846721,916964,720892`), Ebola `490094`, Moscow visit `874244`, Eurovision `964047`, Elias `388162`, Hadjam `623398`. Bounded no-hit searches are not treated as proof of nonoccurrence.
+- Corpus: 148,015 eligible articles through August 19; zero future-index records. No external-news quota workaround used. Research cutoff and initial membership in `memory/research/initialization_2026-08-19.json` and `scope_2026-08-19.json`.
+- Final audit: `memory/research/audit_2026-08-19.json`, status PASS, SHA-256 `1f31df9b2af66d67fbbdddd58bd47e99ce124e1e7d339db519c49da36ee80bca`; actual receipts exactly match the current registry. Reusable reconciliation script: `scripts/audit_daily.py`.
+- Prior-day registries, receipts and closures are frozen. No August 20 transition has been made. The final one-shot closure must verify the final state above, including the completed sports parent review and absence of an August 20 ledger, before `mcp__forecast__next_day` is called exactly once.
+- After transition, prioritize the five August 20 questions: `225772,764491,855662,846721,916964`.
