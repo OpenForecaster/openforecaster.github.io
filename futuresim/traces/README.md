@@ -38,6 +38,34 @@ this rule a note read back on a later day put that day's work under the note's
 day; it also moved 822 entries of Inkling 2 Small r00, whose day text was
 redone for the 24 days that changed.
 
+A `next_day` call that fails, with the forecast server's "Expecting value"
+error or because the tool is missing from a turn, leaves the day where it is.
+A result too long for Claude Code, which the agent gets as a
+`<persisted-output>` note with a preview, still counts as a `next_day` result.
+Before these two rules every failed call moved the day one ahead, and the work
+up to the next successful call went under the next day. The next successful
+call names the day after the one the failure happened on, so the server had
+not moved. These two rules and the one above moved entries under the right
+day in 17 published runs:
+- Q1: DeepSeek V4 Pro r00 (2) and r02 (128), GLM 5.1 r00 (2), Opus 4.6 r01
+  (26), Opus 4.7 r00 (4) and r01 (10), Opus 4.8 r01 (3).
+- Q2: GLM 5.2 r03 (2), DeepSeek V4 Flash 0731 r02 (2) and r03 (58).
+- Q3: Opus 5.5 r00 (30), DeepSeek V4.1 Flash 1017 r01 (2), GLM 5.3 Flash r00
+  (4) and r02 (2), Inkling 2 Small r00 (4), Kimi K3.1 Pro r01 (301) and r02
+  (224).
+
+Kimi K3.1 Pro and Opus 5.5 kept working for a while after a failed call. The
+Q1 runs were not rebuilt, because a build today masks and cuts text
+differently from the published Q1 shards. Their published entries were moved
+to the new days instead, and the rule-based summaries were redone for the days
+that changed. Q2's written summaries were rewritten for the eight days that
+changed. Q3's day text was redone for the 20 days that changed. In Q2
+DeepSeek V4 Flash 0731 r03 the tool was missing for three turns. The harness
+then moved the simulation to 2026-06-07 between two turns without a word in
+the transcript, so 18 entries from the turn after that are under 2026-06-06.
+The simulator's record (`actions.jsonl`) dates that turn's forecast to
+2026-06-07.
+
 That one script writes the shards, the workspaces and the summaries. Q3 starts
 on `2026-06-24` and caps raw text fields at 10,000 characters, as Q2 does. It
 differs from Q1 and Q2 in seven ways:

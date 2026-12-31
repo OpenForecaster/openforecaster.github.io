@@ -25,8 +25,13 @@ from futuresim_trace_masks import mask_blocks
 
 START_SIM_DATE = date(2025, 12, 24)
 DAY_ADVANCED_RE = re.compile(r"Day advanced to (20\d{2}-\d{2}-\d{2})")
-# The result of a next_day call starts with the sentence, on its own or as {"result": "..."}.
-NEXT_DAY_RESULT_RE = re.compile(r'\s*(?:\{"result":\s*")?Day advanced to 20\d{2}-\d{2}-\d{2}')
+# The result of a next_day call starts with the sentence, on its own or as {"result": "..."}. A result
+# over Claude Code's size limit is saved to a file, and the agent gets a note that starts with
+# "<persisted-output>" and ends with a preview of the result.
+NEXT_DAY_RESULT_RE = re.compile(
+    r'\s*(?:<persisted-output>.*?Preview \(first 2KB\):\s*)?(?:\{"result":\s*")?Day advanced to 20\d{2}-\d{2}-\d{2}',
+    re.S,
+)
 SECRET_RE = re.compile(
     r"(?i)(sk-[A-Za-z0-9_-]{20,}|[A-Za-z0-9_-]*(?:api|token|key)[A-Za-z0-9_-]*[=:][A-Za-z0-9_.-]{16,})"
 )
@@ -126,6 +131,7 @@ def build_run(
         )
         current_day = segment_start
         pending_next_day = False
+        next_day_calls: set[str] = set()
         if is_session_log(source_path):
             # The session log states each record's simulation day, so nothing is inferred here.
             records, notes = read_session_log(source_path, segment_start)
@@ -160,8 +166,10 @@ def build_run(
                 event = normalize_event(raw, event_idx, current_day.isoformat(), turn, process_calls)
                 event_idx += 1
                 annotate_forecast_history(event, forecast_history)
-                if any(block.get("type") == "tool_use" and "next_day" in block.get("name", "") for block in event["blocks"]):
-                    pending_next_day = True
+                for block in event["blocks"]:
+                    if block.get("type") == "tool_use" and "next_day" in block.get("name", ""):
+                        pending_next_day = True
+                        next_day_calls.add(block.get("id"))
 
                 if should_keep_event(event):
                     if event["kind"] == "assistant":
@@ -179,7 +187,11 @@ def build_run(
                     current_day = date.fromisoformat(advanced.group(1))
                     pending_next_day = False
                 elif pending_next_day and event_has_tool_result(event):
-                    if "When your memory updates are complete" not in line:
+                    # A next_day call that failed (an error from the forecast server, or the tool
+                    # missing for a while) leaves the day where it was.
+                    if is_failed_call(event, next_day_calls):
+                        pending_next_day = False
+                    elif "When your memory updates are complete" not in line:
                         current_day += timedelta(days=1)
                         pending_next_day = False
                 if max_days and len(days) > max_days:
@@ -651,6 +663,14 @@ def preview_from_blocks(blocks: list[dict[str, Any]]) -> str:
 
 def event_has_tool_result(event: dict[str, Any]) -> bool:
     return any(block.get("type") == "tool_result" for block in event["blocks"])
+
+
+def is_failed_call(event: dict[str, Any], calls: set[str]) -> bool:
+    """Whether the event is the error result of one of the given tool calls."""
+    return any(
+        block.get("type") == "tool_result" and block.get("is_error") and block.get("tool_use_id") in calls
+        for block in event["blocks"]
+    )
 
 
 def is_next_day_result(event: dict[str, Any]) -> bool:
