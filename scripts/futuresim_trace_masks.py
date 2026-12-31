@@ -11,9 +11,11 @@ mask_futuresim_trace_shards.py applies it to day shards that are already publish
   - An entry of a listing of Claude Code's projects folder is left out. That folder holds one
     folder for every place the account has run Claude Code in, so most entries are other runs'.
   - A home folder on someone's own computer, /Users/<name>, loses the name wherever it is written.
-    So does the simulator's own checkout, /fast/<name>/forecast-sim, which Python names in every
-    traceback that passes through its packages, and the same checkout under the home folders,
-    /lustre/home/<name>/forecast-sim.
+    So does an account's folder on the cluster, /home/<name> or /fast/<name> (also under /lustre
+    and /is/cluster): the runs' own folders are under one, the simulator's checkout is another,
+    which Python names in every traceback that passes through its packages, and some agents print
+    the home folder they run in. Claude Code names a folder of its own after such a path
+    (~/.claude/projects/-lustre-fast-fast-<name>-...), and that name loses it too.
   - In a row of ls -l, an owner or group that the cluster knows by name loses the name.
 
 Where lines are left out, a note in their place says how many and why.
@@ -48,8 +50,24 @@ PROJECT_ENTRY_RE = re.compile(
     r"|-(?:lustre|fast|scratch|is-cluster|local-condor-execute|home)(?:-[A-Za-z0-9]*){2,})[ \t]*$",
     re.M,
 )
-HOME_NAME_RE = re.compile(r"(?<![\w.-])/Users/[A-Za-z][\w.-]*")
-CHECKOUT_NAME_RE = re.compile(r"(?<=/fast/|/home/)[\w.-]+(?=/forecast-sim(?![\w.-]))")
+# Where a path starts: not in the middle of a word, but maybe after an escaped line break (\n) in
+# JSON that a tool printed.
+PATH_START = r"(?:(?<![\w.-])|(?<=\\[nrt]))"
+HOME_NAME_RE = re.compile(PATH_START + r"/Users/[A-Za-z][\w.-]*")
+# /home/user and the like are the agents' guesses at their own home folder, and /fast/fast is a mount.
+NOT_A_FOLDER_NAME = r"(?:user|claude|agent|ubuntu|root|fast)"
+# An absolute path, so not the /home/ in a URL: /lustre/fast/fast/<name>/..., /is/cluster/fast/<name>,
+# /home/<name>, also after a colon (PATH=...:/home/<name>/bin) or in file:///home/<name>.
+ACCOUNT_FOLDER_RE = re.compile(
+    PATH_START + r"((?:/is/cluster|/lustre)?(?:/fast){1,2}/|(?:/lustre)?/home/)"
+    r"(?!" + NOT_A_FOLDER_NAME + r"(?![\w.-]))[\w.-]+"
+)
+# The same path in the name of a folder of Claude Code's, which has a dash for every character that
+# is not a letter or a digit: /tmp/claude-3646/-lustre-fast-fast-<name>-forecasting-...
+DASHED_ACCOUNT_FOLDER_RE = re.compile(
+    r"(?<=/-)((?:is-cluster-|lustre-)?(?:fast-){1,2}|(?:lustre-)?home-)"
+    r"(?!" + NOT_A_FOLDER_NAME + r"(?![A-Za-z0-9]))[A-Za-z0-9]+(?![A-Za-z0-9])"
+)
 # drwxrwxr-x+ 3 owner group 4096 May  2 17:31 name: a row of ls -l, up to the group.
 LS_OWNER_RE = re.compile(r"^([-dlcbps][-rwxsStT]{9}[+.@]?[ \t]+\d+[ \t]+)(\S+)([ \t]+)(\S+)(?=[ \t]+\d)", re.M)
 # Not an account on the cluster: an id the machine has no name for, or a name every machine has.
@@ -188,7 +206,9 @@ def without_owner_names(text: str) -> str:
 
 def without_account_names(value: Any) -> Any:
     if isinstance(value, str):
-        return CHECKOUT_NAME_RE.sub("[redacted]", HOME_NAME_RE.sub("/Users/[redacted]", value))
+        value = HOME_NAME_RE.sub("/Users/[redacted]", value)
+        value = ACCOUNT_FOLDER_RE.sub(r"\1[redacted]", value)
+        return DASHED_ACCOUNT_FOLDER_RE.sub(r"\1[redacted]", value)
     if isinstance(value, dict):
         return {key: without_account_names(item) for key, item in value.items()}
     if isinstance(value, list):

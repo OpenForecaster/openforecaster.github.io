@@ -210,18 +210,29 @@ Every build leaves these out of the traces. The rules are in
   place the account has run Claude Code in, so most entries are other runs'.
 - A home folder on someone's own computer loses the name: `/Users/<name>/…`
   becomes `/Users/[redacted]/…`, in commands and messages as well as in output.
-  The simulator's own checkout, `/fast/<name>/forecast-sim`, loses it the same
-  way; Python names that path in every traceback that passes through its
-  packages. So does the same checkout under the home folders,
-  `/lustre/home/<name>/forecast-sim`, which two Kimi K3.1 Pro runs looked into.
+  So does an account's folder on the cluster, `/home/<name>` and
+  `/fast/<name>` (also under `/lustre` and `/is/cluster`): the runs' own
+  folders are under one, so is the simulator's checkout, which Python names in
+  every traceback that passes through its packages, and some agents print the
+  home folder they run in. Claude Code names folders of its own after such a
+  path (`~/.claude/projects/-lustre-fast-fast-<name>-…`), and the name goes
+  there too. `/home/user`, `/home/claude`, `/home/agent` and `/home/ubuntu` are
+  the agents' guesses at their own home, not accounts, and stay. The workspace
+  export does the same to the files it copies and to the folder it records
+  each workspace came from (`workspace_source` in the workspace's manifest).
 - In a row of `ls -l`, an owner or group that the cluster knows by name
   becomes `[redacted]`. Numeric ids, `root` and `nobody` stay.
 
 A note such as `[18 lines left out: processes on the shared cluster]` stands
 where lines were left out. The published shards were built before these rules
-existed, and `scripts/mask_futuresim_trace_shards.py` applied them in place (43
-events in 30 shards, over two passes). Run it without `--write` to list what a
-new rule would change in published data.
+existed, and `scripts/mask_futuresim_trace_shards.py` applied them in place
+(43 events in 30 shards, over two passes). The account folders were added in
+December 2026 and changed 2,884 events in 1,217 shards, seven summaries and
+the 68 workspace manifests; until then the two account names behind these runs
+were in the clear 5,453 times, mostly in the runs' own paths. The script looks
+at the summaries and workspace manifests as well as the shards, since they
+quote the agents' text. Run it without `--write` to list what a new rule would
+change in published data.
 
 Every build also puts `[redacted]` in place of an API key, and the workspace
 export does the same in the files it copies: `sk-` and 20 or more letters and

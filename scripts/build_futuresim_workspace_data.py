@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import glob
 import gzip
 import json
 import re
@@ -11,8 +12,12 @@ import shutil
 from pathlib import Path
 from typing import Any
 
+from futuresim_trace_masks import without_account_names
 
-WORKSPACE_RE = re.compile(r"(/[A-Za-z0-9_./-]+?/workspace)")
+
+# A workspace path in a trace has lost the account name (futuresim_trace_masks.py):
+# /lustre/fast/fast/[redacted]/forecasting/.../workspace.
+WORKSPACE_RE = re.compile(r"(/(?:[A-Za-z0-9_./-]|\[redacted\])+?/workspace)")
 # An API key: "sk-" and a run of 20 or more letters and digits, or "sk-" and a provider's prefix
 # ("sk-proj-", "sk-ant-api03-", "sk-or-v1-"); or a value given to a name with api, token or key in it.
 # "sk-" inside a word is not a key: news URLs have "elon-musk-...", "at-risk-of-..." and
@@ -93,11 +98,20 @@ def find_workspace(data_dir: Path, run: dict[str, Any], roots: list[Path], root_
     for day in run.get("days", []):
         text = read_shard(data_dir / day["path"])
         for match in WORKSPACE_RE.findall(text):
-            path = Path(match)
-            if path.exists():
+            path = unmasked_path(match)
+            if path:
                 return path
 
     return under_roots()
+
+
+def unmasked_path(text: str) -> Path | None:
+    """The folder a path from a trace names, if it exists. A masked account name is looked up as
+    a wildcard, and taken only when one folder fits."""
+    if "[redacted]" not in text:
+        return Path(text) if Path(text).exists() else None
+    found = glob.glob(glob.escape(text).replace(glob.escape("[redacted]"), "*"))
+    return Path(found[0]) if len(found) == 1 else None
 
 
 def read_shard(path: Path) -> str:
@@ -164,7 +178,7 @@ def export_workspace(
         "agent_name": run["agent_name"],
         "run_id": run["run_id"],
         "seed_label": run.get("seed_label", ""),
-        "workspace_source": str(workspace),
+        "workspace_source": without_account_names(str(workspace)),
         "files": files,
     }
     if left_out:
@@ -224,7 +238,7 @@ def export_trace_workspace_versions(data_dir: Path, files_root: Path, run: dict[
     for (date, rel), content in sorted(written_by_day.items(), key=lambda item: (item[0][0], str(item[0][1]))):
         target = files_root / "history" / date / rel
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(SECRET_RE.sub("[redacted]", content), encoding="utf-8")
+        target.write_text(SECRET_RE.sub("[redacted]", without_account_names(content)), encoding="utf-8")
         meta = meta_by_day[(date, rel)]
         files.append({
             "label": str(rel),
@@ -308,7 +322,7 @@ def apply_edit(current: str | None, edit: dict[str, Any]) -> str | None:
 
 def copy_redacted(source: Path, target: Path) -> None:
     text = source.read_text(encoding="utf-8", errors="replace")
-    target.write_text(SECRET_RE.sub("[redacted]", text), encoding="utf-8")
+    target.write_text(SECRET_RE.sub("[redacted]", without_account_names(text)), encoding="utf-8")
 
 
 def file_kind(path: Path) -> str:

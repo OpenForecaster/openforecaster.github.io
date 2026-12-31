@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the trace masks to day shards that are already published.
+"""Apply the trace masks to day shards, summaries and workspace manifests that are already published.
 
   mask_futuresim_trace_shards.py futuresim/traces/data futuresim/traces/data/q2 futuresim/traces/data/q3
   mask_futuresim_trace_shards.py --write futuresim/traces/data futuresim/traces/data/q2 futuresim/traces/data/q3
@@ -10,8 +10,10 @@ does not have to be rebuilt from its run folders. Without --write it only lists 
 
 A shard that changes is written the way the builder writes it, and the others are not touched.
 The manifest and the summaries hold counts of events and tool calls, which the masks do not
-change. Lines that name a path on the shared cluster are not looked for here: that is the
-builder's --hide-host-paths, a choice made for each period when it is built.
+change. The summaries and the workspace manifests also hold text (the agents' messages, the
+folder a workspace was exported from), and the account names are taken out of that text too.
+Lines that name a path on the shared cluster are not looked for here: that is the builder's
+--hide-host-paths, a choice made for each period when it is built.
 """
 import argparse
 import gzip
@@ -43,6 +45,32 @@ def main():
                 shards += 1
                 events += len(indexes)
     print(f"{events} events in {shards} day shards {'rewritten' if args.write else 'would change'}")
+    files = 0
+    for data in args.data_dir:
+        data = data.resolve()
+        for path in sorted([*data.glob("summaries/*.json"), *data.glob("workspaces/*/*/manifest.json")]):
+            if mask_text_file(path, args.write):
+                print(f"{path}: account names")
+                files += 1
+    print(f"{files} summaries and workspace manifests {'rewritten' if args.write else 'would change'}")
+
+
+def mask_text_file(path, write):
+    """Take the account names out of a JSON file's strings. Returns whether it changes."""
+    text = path.read_text(encoding="utf-8")
+    payload = json.loads(text)
+    masked = without_account_names(payload)
+    if masked == payload:
+        return False
+    # Q1's summaries escape non-ASCII characters, the other files do not; keep each as it is.
+    for ensure_ascii in (False, True):
+        if json.dumps(payload, ensure_ascii=ensure_ascii, indent=2) + "\n" == text:
+            break
+    else:
+        raise SystemExit(f"{path} is not written as json.dumps(indent=2), so it is left to its own script")
+    if write:
+        path.write_text(json.dumps(masked, ensure_ascii=ensure_ascii, indent=2) + "\n", encoding="utf-8")
+    return True
 
 
 def mask_run(job):
