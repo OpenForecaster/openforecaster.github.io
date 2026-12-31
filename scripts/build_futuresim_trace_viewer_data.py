@@ -32,8 +32,13 @@ NEXT_DAY_RESULT_RE = re.compile(
     r'\s*(?:<persisted-output>.*?Preview \(first 2KB\):\s*)?(?:\{"result":\s*")?Day advanced to 20\d{2}-\d{2}-\d{2}',
     re.S,
 )
+# An API key: "sk-" and a run of 20 or more letters and digits, or "sk-" and a provider's prefix
+# ("sk-proj-", "sk-ant-api03-", "sk-or-v1-"); or a value given to a name with api, token or key in it.
+# "sk-" inside a word is not a key: news URLs have "elon-musk-...", "at-risk-of-..." and
+# "/sk-hynix-...". Nor is a value of digits only, such as a news site's "?key=20260706..." article id.
 SECRET_RE = re.compile(
-    r"(?i)(sk-[A-Za-z0-9_-]{20,}|[A-Za-z0-9_-]*(?:api|token|key)[A-Za-z0-9_-]*[=:][A-Za-z0-9_.-]{16,})"
+    r"(?i)((?<![A-Za-z0-9])sk-(?:(?:proj|svcacct|admin|or-v\d+|ant-[a-z]+\d*)-[A-Za-z0-9_-]{20,}|[A-Za-z0-9_]{20,}[A-Za-z0-9_-]*)"
+    r"|[A-Za-z0-9_-]*(?:api|token|key)[A-Za-z0-9_-]*[=:](?=[0-9.-]*[A-Za-z_])[A-Za-z0-9_.-]{16,})"
 )
 DROP_KEYS = {"thinking", "signature"}
 MAX_STRING_CHARS = 20000

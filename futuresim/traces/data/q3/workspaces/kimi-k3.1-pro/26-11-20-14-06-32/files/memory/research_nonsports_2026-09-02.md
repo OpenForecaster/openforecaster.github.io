@@ -4,7 +4,7 @@ Bounded review used `date_publish <= 2026-09-02`, emphasizing September 1–2 ma
 
 - **q205592 — FAO August commodity category:** **No fresh qualifying evidence; hold.** The September 1–2 local scan found no September FAO Food Price Index release or August category figures establishing which category had the largest July-to-August percentage rise. No qualifying date or URL is available.
 
-- **q224345 — Southeast Asian haze emergency:** **September 2:** https://www.straitstimes.com/asia/se-asia/haze-triggers-ma[redacted] and https://www.straitstimes.com/asia/se-asia/critically-low-water-reserves-in-haze-hit-sarawak-due-to-prolonged-dry-spell  
+- **q224345 — Southeast Asian haze emergency:** **September 2:** https://www.straitstimes.com/asia/se-asia/haze-triggers-mask-buying-frenzy-in-sarawaks-capital-kuching and https://www.straitstimes.com/asia/se-asia/critically-low-water-reserves-in-haze-hit-sarawak-due-to-prolonged-dry-spell  
   Kuching recorded API 374 on September 1; readings above 500 *could prompt consideration* of a local emergency. Mask shortages and water rationing were reported, while Sarawak cloud seeding was scheduled for September 3–5. These are impacts, precautions, a conditional threshold, and a scheduled response—not a completed qualifying national-authority emergency declaration. **No probability move; hold.**
 
 - **q790870 — Treasury Iran-related bank sanction:** **September 2:** https://www.hindustantimes.com/world-news/us-china-agree-on-iran-treasury-chief-scott-bessent-claims-trump-admin-held-private-talks-with-beijing-101788322762723.html  

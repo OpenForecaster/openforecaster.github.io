@@ -40,7 +40,7 @@ Research cutoff: **2026-06-24**. The local archive `/agent/workspace/articles/20
 - The requested nationwide Al Jazeera/Liberty update covering October 2023-November 2025 had not been found by the cutoff.
 
 ## 279946 — Largest foreign firm's US IPO
-- **2026-06-24, Straits Times (local archive):** SK hynix targeted up to $29.4B, exceeding Alibaba's approximately $25B record. https://www.straitstimes.com/business/[redacted]
+- **2026-06-24, Straits Times (local archive):** SK hynix targeted up to $29.4B, exceeding Alibaba's approximately $25B record. https://www.straitstimes.com/business/sk-hynix-targets-38b-us-listing-as-ai-demand-surges
 - **2026-06-24, SEC F-1:** formal filing by the issuer. https://www.sec.gov/Archives/edgar/data/2120882/000119312526280172/d32785df1.htm
 - **2026-06-24, The Elec:** expected effectiveness around July 6 and pricing/trading arrangements around July 10. https://www.thelec.net/news/articleView.html?idxno=11651
 - Pricing or an announced sale qualifies before trading, making July 10 execution central to the SK hynix forecast.

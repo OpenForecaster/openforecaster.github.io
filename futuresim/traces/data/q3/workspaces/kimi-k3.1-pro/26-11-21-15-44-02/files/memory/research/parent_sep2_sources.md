@@ -1,7 +1,7 @@
 
 ## Haze triggers mask-buying frenzy in Sarawak’s capital Kuching
 
-{"published": "2026-09-02", "source": "www.straitstimes.com", "url": "https://www.straitstimes.com/asia/se-asia/haze-triggers-ma[redacted]"}
+{"published": "2026-09-02", "source": "www.straitstimes.com", "url": "https://www.straitstimes.com/asia/se-asia/haze-triggers-mask-buying-frenzy-in-sarawaks-capital-kuching"}
 
 KUCHING, Sarawak – Face masks have been flying off the shelves in Sarawak state capital Kuching over the past week as worsening air quality prompts residents to take extra precautions.
 Most major pharmacies and stores are now reporting that they have run out of the protective gear.

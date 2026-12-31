@@ -472,7 +472,7 @@ Vice President JD Vance said Thursday he's not concerned if Republicans would ra
 
 ## america: Elon Musk’s super PAC wades into US midterms with more than $1m for Republicans in close races
 
-{"published": "2026-09-04", "source": "www.straitstimes.com", "url": "https://www.straitstimes.com/world/united-states/mu[redacted]"}
+{"published": "2026-09-04", "source": "www.straitstimes.com", "url": "https://www.straitstimes.com/world/united-states/musk-super-pac-wades-into-us-midterms-with-800000-for-republicans-in-close-races"}
 
 – SpaceX founder Elon Musk has spent more than US$800,000 (S$1 million) in recent days on over a dozen key congressional races through his super Political Action Committee (PAC), funding direct-mail and other campaign materials for Republican candidates who face close races in the midterm elections.
 Musk’s America PAC, which has been sitting on a US$50 million war chest funded by the world’s richest man, reported its first spending for the 2026 election in a filing late on Sept 2 , with a focus on races in Texas and other battleground states.

@@ -69,7 +69,7 @@ All 59 question IDs were accepted and the latest submissions are in auglate.json
 - 173 [modernghana.com](https://www.modernghana.com/sports/1487997/2026-world-cup-gfa-retains-three-technical-staff.html)
 - 174 [middleeasteye.net](https://www.middleeasteye.net/news/israeli-officials-discuss-renewed-push-expel-palestinians-gaza)
 - 175 [bnnbloomberg.ca](https://www.bnnbloomberg.ca/business/economics/2026/06/05/world-food-prices-slip-in-may-still-near-three-year-high-fao-says/)
-- 176 [channelnewsasia.com](https://www.channelnewsasia.com/singapore/severe-haze-ri[redacted])
+- 176 [channelnewsasia.com](https://www.channelnewsasia.com/singapore/severe-haze-risk-southeast-asia-el-nino-indonesia-prabowo-subianto-6203041)
 - 176 [theguardian.com](https://www.theguardian.com/world/2005/aug/12/malaysia)
 - 181 [who.int](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608)
 - 183 [footyheadlines.com](https://www.footyheadlines.com/2026/04/lfc-new-sponsor.html)

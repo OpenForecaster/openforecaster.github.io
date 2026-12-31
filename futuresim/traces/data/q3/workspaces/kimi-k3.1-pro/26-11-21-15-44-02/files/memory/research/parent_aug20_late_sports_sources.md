@@ -42,7 +42,7 @@ CELTIC PLC
 Durán on the double as Celtic see off LASK in opening Champions League playoff
 Published: 2026-08-19
 Source: www.irishtimes.com
-URL: https://www.irishtimes.com/sport/soccer/2026/08/19/duran-on-the-double-as-celtic-see-off-la[redacted]/
+URL: https://www.irishtimes.com/sport/soccer/2026/08/19/duran-on-the-double-as-celtic-see-off-lask-in-opening-champions-league-playoff/
 Characters: 3224
 Body SHA-256: 4f56775294b95cc16c4f353defd647d2c788d8dcf121b8679b59dca44e254a7d
 

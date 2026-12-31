@@ -61,7 +61,7 @@ All `PUBLISHED` dates below are tool metadata; result wording counts are quoted 
    - [S4.6] Mundiario, 2026-07-16, `Aragón alerta del “gran potencial de destrucción”...`: https://www.mundiario.com/articulo/sociedad/aragon-evacua-pueblos-fuego-ores-gobierno-alerta-gran-potencial-destruccion/20260716032017394254.html
    - [S4.7] El País, 2026-07-15, live fire/risk update: https://elpais.com/espana/2026-07-15/ultimas-noticias-de-los-incendios-forestales-en-directo.html
    - [S4.8] New Kerala, 2026-07-07, “Portugal Wildfire Area Quadruples Amid Extreme Heat”: https://www.newkerala.com/news/a/portugals-wildfire-burned-area-nearly-quadruples-every-year-amid-624.htm
-   - [S4.9] MitKat Advisory, 2026-07-15, Valencia regional wildfire alert: https://mitkatadvisory.com/extreme-wildfire-ri[redacted]/
+   - [S4.9] MitKat Advisory, 2026-07-15, Valencia regional wildfire alert: https://mitkatadvisory.com/extreme-wildfire-risk-in-the-comunitat-valenciana-spain/
 5. **S5 q927**, `from_date=2026-07-13`, `to_date=2026-07-16`, `max_results=10`; query: `site:sana.sy حسين سلامة جهاز الأمن القومي مكتب الأمن الوطني رئاسة الجمهورية مرسوم تعيين 16 تموز يوليو 2026`. Response: **`No articles found matching your query.`** No error; this is a bounded-search result, not proof no SANA announcement exists anywhere.
 6. **S6 q126**, `from_date=2026-07-10`, `to_date=2026-07-16`, `max_results=10`; query: `Syria chemical weapons destruction began completed first operation OPCW verified destroyed rockets bombs July 2026 سوريا إتلاف أسلحة كيميائية ذخائر القطيفة تحقق`. Response: **`Found 2 relevant article chunk(s)`**.
    - [S6.1] Nabd/Syria TV, 2026-07-14, `استعادة سوريا حقوقها المؤسسية في منظمة حظر الأسلحة الكيميائية`: https://nabd.com/s/175270091-72b9bc/

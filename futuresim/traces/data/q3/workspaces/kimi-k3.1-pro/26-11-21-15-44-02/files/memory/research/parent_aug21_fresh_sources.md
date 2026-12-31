@@ -1105,7 +1105,7 @@ ROW 5
 DATE 2026-08-13
 SOURCE www.motherjones.com
 TITLE Elon Musk’s DOGE Promised Savings, But It’s Cost Us a Fortune
-URL https://www.motherjones.com/politics/2026/08/gao-report-doge-elon-mu[redacted]/
+URL https://www.motherjones.com/politics/2026/08/gao-report-doge-elon-musk-overstated-savings-wall-receipts-waste-fraud-cost/
 CHARACTERS 11133
 
 The US government doesn’t have many watchdogs left. Donald Trump fired a whole bunch of them shortly after returning to power, and many others have been pushed out since. We do still have a Government Accountability Office (GAO), for what it’s worth, and one week ago, that office published a report detailing the remarkable lack of transparency in how Elon Musk’s Department of Government Efficiency conducted its affairs and how the savings DOGE reported fell far short of its claims.

@@ -61,7 +61,7 @@ No new June 26 nationwide Al Jazeera/Liberty Investigates comparison supplied st
 ### 279946 — Record foreign-firm US IPO on July 10: NO CHANGE
 
 - **Wealth Professional/Reuters, 2026-06-26:** bookbuilding is still scheduled to start **July 6**, with final offer pricing **July 9** and Nasdaq debut **July 10**; no final price/proceeds yet: https://www.wealthprofessional.ca/investments/equity-markets/a-chipmakers-shares-have-quadrupled-this-year-and-now-wall-street-gets-a-turn/392838.
-- **Korea Times, 2026-06-26:** final deal size still depends on overseas institutional demand, and up to 17.79m shares are planned: https://www.koreatimes.co.kr/economy/others/20260626/[redacted].
+- **Korea Times, 2026-06-26:** final deal size still depends on overseas institutional demand, and up to 17.79m shares are planned: https://www.koreatimes.co.kr/economy/others/20260626/sk-hynix-nasdaq-adr-listing-seen-as-potential-support-for-won-amid-prolonged-weakness.
 - **Yonhap, 2026-06-26:** SK Hynix fell **8.36% to 2.673m won** amid the broad chip selloff: https://en.yna.co.kr/view/AEN20260626006952320. That close remains above the June 23 indicative reference of 2.555m won, and there is no announced delay, failed bookbuild, or reduced offering. The schedule and large indicated record buffer were already incorporated in the prior 86%; the one-day move is not a material new basis to change it. Retain **SK Hynix .86, Alibaba Group .11**, with the final pricing gate still outstanding.
 
 ### 902592 — NFL-approved Seahawks purchaser: NO CHANGE

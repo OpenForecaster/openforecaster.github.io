@@ -195,4 +195,20 @@ Displayed metrics after 35 resolutions: accuracy 5.6%, Brier Skill Score .037, T
 
 For an actual outcome outside the submitted list, the scoring includes a unit loss for that absent actual outcome, so Brier is `-sum(named_probability^2)` (e.g. Tour q24813 `-0.3487`, displayed `-.35`; Open q32938 `-0.045325`, displayed `-.05`). An <1 named total does not automatically provide a safe floor. If a named outcome has probability `p` and others are zero, the score is `1-(1-p)^2`; the useful quantity is real candidate probability, not an unpriced residual.
 
+## July 18, 2026 transition — response error but confirmed state change
+
+| qid | Ground truth | Final prediction | Reconstructed Brier |
+|---|---|---|---:|
+| 26225 | Chelsea | Arsenal .80, Manchester United .065, Chelsea .05, Manchester City .03, Liverpool .015 | -.54785 |
+| 592683 | England | France .64, England .36 | .1808 |
+| 674079 | Dricus du Plessis | du Plessis .658, Usman .322 | .779352 |
+| 906651 | Josh Kerr | El Guerrouj .79, Kerr .12, Nuguse .07, Kessler .01 | -.4035 |
+
+Sole transition `a054d85556cc28144` called once; next_day returned `Expecting value: line 1 column 1 (char 0)` but market/articles advanced to July 18. Four target resolutions and 213/213 active coverage verified; no server TW/cumulative metrics were returned or invented. These four are permanently excluded.
+- Rogers completed Chelsea despite sustained Arsenal-favorite reports. Chelsea .05 prevented total omission but gave a strongly negative result; do not let planned bid/player-side reports crowd out credible rivals in conditional destination fields.
+- du Plessis's weigh-in and win rewarded price calibration. Kerr's actual record is a reminder that a specifically prepared record attempt can succeed; incumbent is not certain before the event.
+- For two complete outcomes summing 1, true candidate probability p gives BSS `1-2(1-p)^2`, not `1-[p²+(1-p)²]`. Independent reconstruction must canonicalize resolution-label aliases such as Nuseirat/Nuseirat refugee camp.
+- Partial mutation also left later MCP submissions/search dates at July 17. Two July 18 updates were appended to that immutable July 17 file; their exact suffix was audited rather than creating or editing an 18 export. See DAILY_2026-07-18.md and verify_offset_export.py. Never assume a failed return means no state changed.
+
+
 

@@ -55,16 +55,18 @@ day in 17 published runs:
   (224).
 
 Kimi K3.1 Pro and Opus 5.5 kept working for a while after a failed call. The
-Q1 runs were not rebuilt, because a build today masks and cuts text
-differently from the published Q1 shards. Their published entries were moved
-to the new days instead, and the rule-based summaries were redone for the days
-that changed. Q2's written summaries were rewritten for the eight days that
-changed. Q3's day text was redone for the 20 days that changed. In Q2
-DeepSeek V4 Flash 0731 r03 the tool was missing for three turns. The harness
-then moved the simulation to 2026-06-07 between two turns without a word in
-the transcript, so 18 entries from the turn after that are under 2026-06-06.
-The simulator's record (`actions.jsonl`) dates that turn's forecast to
-2026-06-07.
+Q1 runs were not rebuilt, because a build today cuts long text fields, which
+the published Q1 shards do not. Their published entries were moved to the new
+days instead, and the rule-based summaries were redone for the days that
+changed. Q2's written summaries were rewritten for the eight days that
+changed. Q3's day text was redone for the 20 days that changed. The workspace
+export files what the agent wrote under the day it wrote it, so it was redone
+for the three runs where that changed: DeepSeek V4 Pro r02 in Q1, and Kimi
+K3.1 Pro r01 and r02 in Q3. In Q2 DeepSeek V4 Flash 0731 r03 the tool was
+missing for three turns. The harness then moved the simulation to 2026-06-07
+between two turns without a word in the transcript, so 18 entries from the
+turn after that are under 2026-06-06. The simulator's record (`actions.jsonl`)
+dates that turn's forecast to 2026-06-07.
 
 That one script writes the shards, the workspaces and the summaries. Q3 starts
 on `2026-06-24` and caps raw text fields at 10,000 characters, as Q2 does. It
@@ -220,6 +222,24 @@ where lines were left out. The published shards were built before these rules
 existed, and `scripts/mask_futuresim_trace_shards.py` applied them in place (43
 events in 30 shards, over two passes). Run it without `--write` to list what a
 new rule would change in published data.
+
+Every build also puts `[redacted]` in place of an API key, and the workspace
+export does the same in the files it copies: `sk-` and 20 or more letters and
+digits, `sk-` and a provider's prefix (`sk-proj-`, `sk-ant-api03-`,
+`sk-or-v1-`), or a value given to a name with api, token or key in it
+(`EXA_API_KEY=…`). Until December 2026 the rule also took `sk-` inside a word
+and values of digits only, so it hid parts of news URLs: `elon-musk-…` became
+`elon-mu[redacted]`, and so did `at-risk-of-…`, `/sk-hynix-…` and a news
+site's `?key=2026…` article id. That text was put back from the runs. Q2 and
+Q3 were rebuilt, and a file was replaced only where a build with the old rule
+gave the published file byte for byte: 244 shards in Q2; 382 shards, 170
+workspace files and one summary in Q3. Q1's 27 such URLs, in 18 shards of GPT
+5.5 and Qwen 3.6 Plus, were looked up in the runs' stdout one by one. A name
+with key in it that is given a long value is still taken for a key when it is
+not one: MSN links end in `?gemSnapshotKey=…`, and five lines of the agents'
+Python have `key=vals.__getitem__` and the like. The rebuild also found one Q2
+shard that had missed the home-folder rule above (GPT 5.5 r01 on 2026-03-25,
+four events); it is masked now.
 
 The "Download trace" button beside the run selector saves the selected run as
 one zip (`futuresim-<period>-<agent>-<seed>.zip`): a `README.txt`, `run.json`

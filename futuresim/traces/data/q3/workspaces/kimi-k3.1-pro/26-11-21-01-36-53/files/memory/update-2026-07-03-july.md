@@ -43,14 +43,14 @@ Sum **.97**.
 
 - **Korea Times, 2026-07-03**, “KOSPI snaps back to 8,000 as Samsung, SK hynix rally,” reports SK Hynix's exact close at **2,425,000 won, +10.88%**, and USD/KRW at **1,525.6**, a 30.2-won strengthening of the won: https://www.koreatimes.co.kr/economy/20260703/kospi-snaps-back-to-8000-as-samsung-sk-hynix-rally
 - **Korea Herald/Yonhap, 2026-07-03**, independently reports approximately 2.42m won, +10.88%, and USD/KRW **1,525.6** at 3:30 p.m.: https://www.koreaherald.com/article/10797635
-- The unchanged preliminary maximum of **17.79m underlying shares** and the fact that price, offering volume, and ADS/common ratio were blank remain anchored in **Korea Times, 2026-07-01**: https://www.koreatimes.co.kr/business/tech-science/20260701/[redacted]
+- The unchanged preliminary maximum of **17.79m underlying shares** and the fact that price, offering volume, and ADS/common ratio were blank remain anchored in **Korea Times, 2026-07-01**: https://www.koreatimes.co.kr/business/tech-science/20260701/sk-hynix-finishes-filing-for-us-depositary-share-offering
 
 At the unchanged maximum, the July 3 close mechanically implies:
 `2,425,000 * 17,790,000 / 1,525.6 = $28.2779bn`, approximately **13.11% above Alibaba's $25bn proceeds record**. This compares with the July 2 calculation of about **$25.0075bn**, only .03% above the record. The one-day implied-proceeds increase is about **13.08%**, caused by both the equity rebound and FX move. It supports lifting SK Hynix from near parity to .65 while retaining substantial discount, further market-move, share-count, pricing, and execution risk for Alibaba.
 
 This remains a **conditional spot-price calculation, not an announced offering price, actual proceeds, or resolution**. **Korea Herald, 2026-07-03** still describes a planned July 10 listing aiming to raise “as much as” $30bn, rather than final proceeds: https://www.koreaherald.com/article/10797774 . The market remains unresolved until actual offering pricing/share sales establish the proceeds record by July 10.
 
-**Rejected hypothesis:** the sole July 3 MCP result, **International Business Times Australia**, repeats a possible $29.4bn raise but calls all 17.79m units ADSs and gives an approximately $166 expected ADS price. Those quantities multiply to about $2.95bn, not $29.4bn, so its unit/arithmetic description was not accepted as new actual terms. It also uses $21.8bn for Alibaba rather than this market's specified $25bn record. Source logged but rejected for the calculation: https://www.ibtimes.com.au/[redacted] (2026-07-03).
+**Rejected hypothesis:** the sole July 3 MCP result, **International Business Times Australia**, repeats a possible $29.4bn raise but calls all 17.79m units ADSs and gives an approximately $166 expected ADS price. Those quantities multiply to about $2.95bn, not $29.4bn, so its unit/arithmetic description was not accepted as new actual terms. It also uses $21.8bn for Alibaba rather than this market's specified $25bn record. Source logged but rejected for the calculation: https://www.ibtimes.com.au/sk-hynix-nasdaq-listing-29-billion-offering-1871780 (2026-07-03).
 
 ## Priority Moldova review: deliberate no-op
 
